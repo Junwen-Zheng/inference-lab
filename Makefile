@@ -10,7 +10,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -20,6 +20,8 @@ test:
 	$(PYTHON) -m unittest discover -s tests -v
 
 ci:
+	bash -n verify-day18.command
+	bash -n retry-day18.command
 	bash -n deploy/docker/run.sh
 	bash -n scripts/deploy.sh
 	$(MAKE) check PYTHON="$(PYTHON)"
@@ -63,6 +65,8 @@ quality-report:
 	$(PYTHON) -m inference_lab.quality_report "$(QUALITY_REFERENCE)" "$(QUALITY_CANDIDATE)" --output-dir "$(QUALITY_REPORT_DIR)"
 
 unit:
+	bash -n verify-day18.command
+	bash -n retry-day18.command
 	bash -n deploy/docker/run.sh
 	bash -n scripts/deploy.sh
 	$(PYTHON) -m unittest discover -s tests -p 'test_metrics.py' -v
@@ -78,3 +82,12 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_gpu_workload.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_gpu_evidence.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_lambda_deadline.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_colab_notebook.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_local_inference.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_local_launcher.py' -v
+
+local-prepare:
+	$(PYTHON) scripts/local-inference.py prepare
+
+local-verify:
+	$(PYTHON) scripts/local-inference.py verify

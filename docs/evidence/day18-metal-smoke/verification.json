@@ -1,0 +1,30 @@
+{
+  "action": "verify",
+  "status": "pass",
+  "started_at": "20261207T164110760666Z",
+  "launcher_sha256": "2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13",
+  "host": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "macos": "27.0.1",
+    "python": "3.12.14"
+  },
+  "results_directory": "<PROJECT_ROOT>/results/local-verify-20261207T164110760666Z",
+  "evidence": {
+    "completed_profiles": [
+      "f16-serial",
+      "f16-batched",
+      "q4-batched"
+    ],
+    "request_count": 12,
+    "warmup_count": 3,
+    "scope": "Native Apple Metal streaming compatibility smoke, not a performance or quality study",
+    "unverified": [
+      "NVIDIA/CUDA",
+      "AWQ",
+      "GPU Kubernetes",
+      "repeated performance comparisons"
+    ]
+  },
+  "finished_at": "2026-12-07T16:41:26.930638+00:00"
+}

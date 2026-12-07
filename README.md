@@ -2,13 +2,15 @@
 
 An LLM serving project for comparing latency and throughput as batching and
 quantisation settings change. The target is an open model served by vLLM on
-Kubernetes; GPU measurements are still pending.
+Kubernetes. Day 18 verified native Metal serving on an Apple M4 across F16
+serial, F16 batched and Q4_K_M profiles. [Saved evidence](docs/evidence/day18-metal-smoke/README.md)
+contains the successful run. CUDA, AWQ and Kubernetes validation remain pending.
 
 Implemented so far: streaming HTTP client, latency metrics, a synthetic server,
 a concurrent benchmark runner, repeated sweeps, offline HTML/CSV reports, and
 pinned local vLLM launch profiles. Kubernetes baseline, batching, and AWQ profiles render locally;
 they have not been deployed to a cluster. Optional Prometheus monitoring includes
-serving metrics and alert rules. No GPU performance results have been collected.
+serving metrics and alert rules. Repeated GPU performance comparisons remain pending.
 
 The [experiment writeup](docs/experiment.md) records the comparison design,
 collection commands, current evidence and pending results.
@@ -119,6 +121,24 @@ refused; missing metrics remain unavailable. See
 
 ## Serve a real model
 
+On an Apple Silicon Mac, double-click `verify-day18.command`, or run:
+
+```bash
+make local-prepare PYTHON=python3.12
+make local-verify PYTHON=python3.12
+```
+
+This builds pinned llama.cpp locally, downloads the official Qwen 1.5B F16 GGUF
+and derives Q4_K_M from it. It checks three native Metal profiles with small
+streamed requests and saves logs, responses and a PASS/FAIL evidence archive.
+See [Day 18 verification](docs/day18-local.md) for prerequisites and acceptance.
+The first download is about 3.56 GB; no account, subscription or cloud GPU is needed.
+The recorded run passed all 15 requests, including warmups. This is a
+compatibility check; a repeated performance comparison remains pending.
+
+The [Colab attempt](docs/colab.md) is retained as history. It disconnected without
+recoverable measurements; it is superseded by the local route.
+
 ```bash
 make gpu-plan
 ```
@@ -140,10 +160,10 @@ See [Kubernetes serving](docs/kubernetes.md) for the profile differences,
 switching deployments, and recording comparable runs. Rendering is offline;
 `PROFILE` also selects the Docker command shown by `make gpu-plan`.
 
-The [rented GPU runbook](docs/cloud-gpu.md) prepares a single-node K3s session
+The archived [rented GPU runbook](docs/cloud-gpu.md) describes a single-node K3s session
 on a cloud A10 VM, with a cost proposal, deadline guard, runtime evidence,
-larger fixed workload and export/termination steps. Nothing has been rented or
-measured yet. `configs/gpu-experiment.json` plans 120 requests per run with a
+larger fixed workload and export/termination steps. This paid route is parked;
+Day 18 uses existing local hardware. `configs/gpu-experiment.json` plans 120 requests per run with a
 192-token ceiling; the original `configs/gpu.json` remains a smoke configuration.
 
 ## Monitor serving
@@ -207,9 +227,8 @@ report generation, sweep summaries and quality-check orchestration. Launcher tes
 and kubectl commands.
 `make unit` also checks Bash syntax. The recorded hosted CI run passed the Python tests and the
 synthetic HTTP smoke check on Python 3.10 and 3.12, all four manifest renders,
-Prometheus configuration validation and seven rule scenarios. Real GPU serving,
-cluster deployment, live metric scraping and model-quality measurements remain
-pending. CI's synthetic checks cannot establish inference performance.
+Prometheus configuration validation and seven rule scenarios. Native Metal serving has separate real-run evidence. NVIDIA serving, cluster
+deployment, live metric scraping and model-quality measurements remain pending. CI's synthetic checks cannot establish inference performance.
 
 Real experiments will record GPU hardware, runtime and model revisions, then
 compare a baseline, larger batching budgets, and quantised weights on a fixed

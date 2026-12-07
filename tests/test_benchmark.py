@@ -25,6 +25,17 @@ def successful_result(request_id):
     )
 
 
+def local_environment(profile="f16-serial"):
+    return {
+        "runtime_kind": "native_metal", "accelerator": "Apple Metal",
+        "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF", "model_revision": "a" * 40,
+        "model_sha256": "b" * 64, "runtime_commit": "c" * 40,
+        "profile": profile, "quantization": "Q4_K_M" if profile == "q4-batched" else "F16",
+        "slots": 1 if profile == "f16-serial" else 4,
+        "context_per_slot": 2048, "cache_prompt": False,
+    }
+
+
 class BenchmarkTests(unittest.TestCase):
     def setUp(self):
         self.directory = tempfile.TemporaryDirectory()
@@ -149,6 +160,121 @@ class BenchmarkTests(unittest.TestCase):
         self.assertNotIn("workload_sha256", self.config)
         json.dumps(result, allow_nan=False)
 
+    def test_local_profiles_are_real_and_disable_prompt_cache_including_warmups(self):
+        config = {**self.config, "backend": "llama_cpp"}
+        for profile in ("f16-serial", "f16-batched", "q4-batched"):
+            calls = []
+
+            def sender(base, model, prompt, tokens, timeout, request_id, ignore_eos, **options):
+                calls.append((request_id, options))
+                return successful_result(request_id)
+
+            with self.subTest(profile=profile):
+                environment = local_environment(profile)
+                result = self.run_offline(sender, config, environment)
+                self.assertFalse(result["synthetic"])
+                self.assertEqual(result["backend"], "llama_cpp")
+                self.assertEqual(result["environment"]["profile"], profile)
+                self.assertEqual(len(calls), config["num_requests"] + config["warmup_requests"])
+                self.assertEqual([row[0] for row in calls[:2]], [-1, -2])
+                self.assertTrue(all(options == {"cache_prompt": False} for _, options in calls))
+
+    def test_local_metadata_is_required_and_checked_before_io(self):
+        metadata = local_environment()
+        invalid = [None, {}, *({key: value for key, value in metadata.items() if key != missing}
+                              for missing in metadata)]
+        changes = [
+            {"runtime_kind": "vllm"}, {"accelerator": "NVIDIA T4"},
+            {"model_id": "unknown"}, {"model_id": "org/model/extra"},
+            {"model_revision": "main"}, {"model_sha256": "b" * 63},
+            {"runtime_commit": "c" * 39}, {"model_revision": "A" * 40},
+            {"profile": []}, {"profile": "baseline"}, {"quantization": "AWQ"},
+            {"quantization": "Q4_K_M"}, {"slots": 4}, {"slots": True},
+            {"context_per_slot": 0}, {"context_per_slot": True},
+            {"cache_prompt": True}, {"cache_prompt": 0},
+        ]
+        invalid.extend({**metadata, **change} for change in changes)
+        with patch.object(benchmark, "load_workload") as load, \
+                patch.object(benchmark, "check_backend") as health, \
+                patch.object(benchmark, "request_completion") as sender:
+            for environment in invalid:
+                with self.subTest(environment=environment), self.assertRaises(ValueError):
+                    benchmark.run_benchmark({**self.config, "backend": "llama_cpp"}, environment)
+        load.assert_not_called()
+        health.assert_not_called()
+        sender.assert_not_called()
+
+    def test_request_observer_sees_warmup_and_failed_results(self):
+        observed = []
+
+        def sender(base, model, prompt, tokens, timeout, request_id, ignore_eos):
+            return (RequestResult(request_id=request_id, error="fixture failure", e2e_s=.01)
+                    if request_id == 3 else successful_result(request_id))
+
+        with patch.object(benchmark, "request_completion", side_effect=sender), \
+                patch.object(benchmark, "check_backend"):
+            result = benchmark.run_benchmark(self.config, on_result=observed.append)
+        self.assertEqual([row.request_id for row in observed[:2]], [-1, -2])
+        self.assertEqual(sorted(row.request_id for row in observed[2:]), list(range(8)))
+        self.assertFalse(next(row for row in observed if row.request_id == 3).success)
+        self.assertEqual(result["summary"]["failed"], 1)
+
+    def test_invalid_observer_is_rejected_before_io(self):
+        with patch.object(benchmark, "load_workload") as load, self.assertRaisesRegex(ValueError, "callable"):
+            benchmark.run_benchmark(self.config, on_result=True)
+        load.assert_not_called()
+
+    def test_prompt_formatter_wraps_tags_inside_user_turn_for_all_requests(self):
+        formatted = []
+        received = {}
+        lock = threading.Lock()
+        prefix = "<|im_start|>user\n"
+        suffix = "<|im_end|>\n<|im_start|>assistant\n"
+
+        def formatter(prompt):
+            with lock:
+                formatted.append(prompt)
+            return prefix + prompt + suffix
+
+        def sender(base, model, prompt, tokens, timeout, request_id, ignore_eos, **options):
+            with lock:
+                received[request_id] = prompt
+            self.assertEqual(options, {"cache_prompt": False})
+            self.assertFalse(ignore_eos)
+            return successful_result(request_id)
+
+        config = {**self.config, "backend": "llama_cpp"}
+        with patch.object(benchmark, "check_backend"), \
+                patch.object(benchmark, "request_completion", side_effect=sender):
+            result = benchmark.run_benchmark(
+                config, local_environment(), prompt_formatter=formatter,
+            )
+        expected = {
+            -i - 1: self.rows[i % len(self.rows)]["prompt"] + f"\nWarmup tag: {i}"
+            for i in range(config["warmup_requests"])
+        }
+        rng = random.Random(config["seed"])
+        expected.update({
+            i: rng.choice(self.rows)["prompt"] + f"\nRequest tag: {rng.getrandbits(64):016x}"
+            for i in range(config["num_requests"])
+        })
+        self.assertCountEqual(formatted, expected.values())
+        self.assertEqual(received, {key: prefix + prompt + suffix for key, prompt in expected.items()})
+        self.assertTrue(all(prompt.endswith(suffix) for prompt in received.values()))
+        self.assertEqual(result["summary"]["attempted"], config["num_requests"])
+        self.assertEqual(result["config"]["workload_sha256"], hashlib.sha256(self.raw_workload).hexdigest())
+
+    def test_invalid_prompt_formatter_is_rejected_before_io(self):
+        with patch.object(benchmark, "load_workload") as load, \
+                patch.object(benchmark, "check_backend") as health, \
+                patch.object(benchmark, "request_completion") as sender:
+            for formatter in (True, "format", {}):
+                with self.subTest(formatter=formatter), self.assertRaisesRegex(ValueError, "prompt_formatter.*callable"):
+                    benchmark.run_benchmark(self.config, prompt_formatter=formatter)
+        load.assert_not_called()
+        health.assert_not_called()
+        sender.assert_not_called()
+
     def test_failed_warmup_aborts_before_measurement(self):
         with patch.object(benchmark, "check_backend"), \
                 patch.object(benchmark, "request_completion", return_value=RequestResult(
@@ -185,6 +311,7 @@ class BenchmarkTests(unittest.TestCase):
         for backend, marker, accepted in (
             ("mock", "mock", True), ("vllm", None, True),
             ("mock", None, False), ("vllm", "mock", False),
+            ("llama_cpp", None, True), ("llama_cpp", "mock", False),
         ):
             with self.subTest(backend=backend, marker=marker):
                 connection = MagicMock()

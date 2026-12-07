@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "runtime": {
+    "repository": "https://github.com/ggml-org/llama.cpp.git",
+    "version": "1.1.1",
+    "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "cmake_flags": [
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_OSX_ARCHITECTURES=arm64",
+      "-DBUILD_SHARED_LIBS=OFF",
+      "-DGGML_METAL=ON",
+      "-DGGML_METAL_EMBED_LIBRARY=ON",
+      "-DLLAMA_BUILD_TESTS=OFF",
+      "-DLLAMA_BUILD_EXAMPLES=OFF",
+      "-DLLAMA_BUILD_APP=OFF",
+      "-DLLAMA_BUILD_SERVER=ON",
+      "-DLLAMA_BUILD_UI=OFF",
+      "-DLLAMA_USE_PREBUILT_UI=OFF",
+      "-DLLAMA_OPENSSL=OFF"
+    ]
+  },
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "filename": "qwen2.5-1.5b-instruct-fp16.gguf",
+    "sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+    "bytes": 3560416288,
+    "quantization": "Q4_K_M",
+    "provenance": "Official Qwen F16 GGUF; Q4_K_M is derived locally from this exact file. Original safetensors conversion revision was not independently established."
+  },
+  "serving": {
+    "alias": "inference-model",
+    "context_per_slot": 2048,
+    "threads": 4,
+    "batch_size": 512,
+    "ubatch_size": 128
+  },
+  "profiles": [
+    {"name": "f16-serial", "slots": 1, "quantization": "F16"},
+    {"name": "f16-batched", "slots": 4, "quantization": "F16"},
+    {"name": "q4-batched", "slots": 4, "quantization": "Q4_K_M"}
+  ],
+  "budgets_s": {
+    "git": 180,
+    "configure": 120,
+    "build": 600,
+    "download": 1800,
+    "quantize": 300,
+    "startup": 120,
+    "request": 30,
+    "case": 120,
+    "verify": 600
+  }
+}

@@ -1,8 +1,9 @@
 # Batching and quantisation experiment
 
-The serving and measurement tools are implemented. GPU deployment, performance
-and answer-quality measurements are pending. This document records the design
-and the evidence collected so far; the table below contains no simulated scores.
+The original experiment below targets vLLM on NVIDIA GPUs and Kubernetes; that
+comparison remains pending. Day 18 completed a separate [native Metal smoke
+check](evidence/day18-metal-smoke/README.md) on an Apple M4, with real request
+records and server logs. It does not complete the NVIDIA/AWQ experiment.
 
 ## Questions and controls
 
@@ -121,13 +122,18 @@ GitHub website, copy the complete selected sweeps, their indexes, quality JSON,
 reports and reviewed environment/manifest records into `docs/evidence/SESSION/`
 in your local checkout. Upload that folder under `docs` and add its real links
 below. Include failed attempts and explain exclusions. Artifacts contain prompt
-and answer text; review them and metadata before publishing. No evidence folder
-is supplied yet because real runs have not been collected.
+and answer text; review them and metadata before publishing. The [Day 18 Metal evidence](evidence/day18-metal-smoke/README.md) records the
+local compatibility run; repeated sweeps and quality comparisons remain pending.
 
 ## Recorded results
 
-As of 2026-11-26, the hardware and runtime evidence needed for a performance
-comparison has not been collected. The concurrency-4 summary remains pending:
+On 2026-12-08, native Metal verification passed across F16 serial, F16 batched
+and Q4_K_M batched: 12 measured requests and three warmups, all successful.
+The [saved run](evidence/day18-metal-smoke/README.md) includes small-sample timing
+observations, weight hashes and 29/29-layer offload logs. It is a compatibility
+check, with no claim of stable speedup or answer-quality parity.
+
+For the original NVIDIA/vLLM study, the concurrency-4 summary remains pending:
 
 | Profile | Output tokens/s | p95 TTFT / E2E (ms) | Goodput (requests/s) | Errors / attempts | Quality passes / 8 |
 | --- | --- | --- | --- | --- | --- |
@@ -151,6 +157,7 @@ expected labels; production recording and alert rules are unchanged. The
 [fixture](../tests/test_prometheus_rules.yml) now passes in hosted CI. This was
 a test precision issue, with no evidence of a serving throughput regression.
 
-The next evidence needed is a successful completion on the chosen GPU, followed
-by matched sweeps and answer checks. Until those artifacts exist, batching gains
-and quantisation tradeoffs remain open questions.
+For the original NVIDIA study, a successful completion on the chosen hardware
+and matched sweeps and answer checks remain necessary. The next local steps are
+separately verified Kubernetes serving and repeated controlled measurements.
+Batching gains and quantisation tradeoffs remain open questions.

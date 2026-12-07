@@ -1,0 +1,7 @@
+{
+  "completed_profiles": [
+    "f16-serial",
+    "f16-batched",
+    "q4-batched"
+  ]
+}

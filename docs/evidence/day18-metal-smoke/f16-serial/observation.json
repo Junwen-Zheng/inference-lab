@@ -1,0 +1,8 @@
+{
+  "total_slots": 1,
+  "context_per_slot": 2048,
+  "offloaded_layers": 29,
+  "model_layers": 29,
+  "alias": "inference-model",
+  "accelerator": "Apple Metal"
+}

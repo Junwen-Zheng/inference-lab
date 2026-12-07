@@ -1,0 +1,26 @@
+{
+  "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+  "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+  "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+  "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+  "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+  "runtime_version": "version: 1.1.1-dev (build 1, commit 1579b02)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+  "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+  "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "model_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "quantization": {
+    "parent_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+    "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+    "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "quantization": "Q4_K_M",
+    "argv": [
+      "<PROJECT_ROOT>/.cache/local-inference/build/bin/llama-quantize",
+      "<PROJECT_ROOT>/.cache/local-inference/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "<PROJECT_ROOT>/.cache/local-inference/models/qwen2.5-1.5b-instruct-q4_k_m.part.gguf",
+      "Q4_K_M",
+      "4"
+    ],
+    "sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f"
+  }
+}

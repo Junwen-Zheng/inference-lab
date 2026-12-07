@@ -140,7 +140,8 @@ class QualityTests(unittest.TestCase):
                                    "model": "fixture-model", "prompt": case["prompt"],
                                    "max_tokens": self.config["max_tokens"],
                                    "timeout_s": self.config["timeout_s"],
-                                   "request_id": index, "ignore_eos": False})
+                                   "request_id": index, "ignore_eos": False,
+                                   "cache_prompt": None})
         self.assertEqual(result["kind"], "quality_check")
         self.assertEqual(result["schema_version"], 1)
         self.assertEqual(result["status"], "completed")

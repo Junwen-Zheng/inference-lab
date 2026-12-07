@@ -72,6 +72,26 @@ class ClientTests(unittest.TestCase):
         self.assertEqual(result.output_tokens, 5)
         self.assertEqual(result.chunk_gaps_s, [])
 
+    def test_pinned_llama_completion_final_choice_carries_usage_without_text(self):
+        metadata = {"id": "cmpl-local", "object": "text_completion",
+                    "model": "inference-model", "system_fingerprint": "b1-1579b02"}
+        stream = frames(
+            {**metadata, "choices": [{"text": "The Moon", "index": 0,
+                                       "logprobs": None, "finish_reason": None}]},
+            {**metadata, "choices": [{"text": " orbits Earth.", "index": 0,
+                                       "logprobs": None, "finish_reason": None}]},
+            {**metadata, "choices": [{"text": "", "index": 0,
+                                       "logprobs": None, "finish_reason": "length"}],
+             "usage": {"prompt_tokens": 23, "completion_tokens": 7, "total_tokens": 30,
+                       "prompt_tokens_details": {"cached_tokens": 0}}},
+            "[DONE]",
+        )
+        result, _ = self.call(stream, cache_prompt=False)
+        self.assertTrue(result.success, result.error)
+        self.assertEqual(result.text, "The Moon orbits Earth.")
+        self.assertEqual((result.prompt_tokens, result.output_tokens), (23, 7))
+        self.assertEqual(len(result.chunk_gaps_s), 1)
+
     def test_single_token_has_no_tpot(self):
         result, _ = self.call(valid_stream(tokens=1))
         self.assertTrue(result.success, result.error)
@@ -127,6 +147,7 @@ class ClientTests(unittest.TestCase):
         updates = [{"timeout_s": v} for v in (0, -1, math.nan, math.inf)]
         updates += [{"max_tokens": v} for v in (0, -1, True, 1.5)]
         updates += [{"base_url": "ftp://localhost"}, {"base_url": "http://localhost/wrong"}]
+        updates += [{"cache_prompt": value} for value in (0, 1, "false", [])]
         for update in updates:
             with self.subTest(update=update), \
                     patch("inference_lab.client.http.client.HTTPConnection") as factory:
@@ -134,6 +155,17 @@ class ClientTests(unittest.TestCase):
                 result = request_completion(**arguments)
                 self.assertFalse(result.success)
                 factory.assert_not_called()
+
+    def test_prompt_cache_is_explicit_only_when_requested(self):
+        for value in (None, False, True):
+            with self.subTest(cache_prompt=value):
+                result, connection = self.call(valid_stream(), cache_prompt=value)
+                self.assertTrue(result.success, result.error)
+                payload = json.loads(connection.request.call_args.args[2])
+                if value is None:
+                    self.assertNotIn("cache_prompt", payload)
+                else:
+                    self.assertIs(payload["cache_prompt"], value)
 
     def test_ttft_e2e_tpot_and_chunk_gaps_use_client_clock(self):
         clock = [0.0]

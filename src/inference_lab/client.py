@@ -31,7 +31,8 @@ def iter_sse_data(lines):
 
 def request_completion(base_url: str, model: str, prompt: str, max_tokens: int = 64,
                        timeout_s: float = 60.0, request_id: int = 0,
-                       ignore_eos: bool = False) -> RequestResult:
+                       ignore_eos: bool = False,
+                       cache_prompt: bool | None = None) -> RequestResult:
     result = RequestResult(request_id=request_id)
     started = time.perf_counter()
     connection = None
@@ -44,6 +45,8 @@ def request_completion(base_url: str, model: str, prompt: str, max_tokens: int =
             raise ValueError("timeout_s must be finite and positive")
         if not isinstance(model, str) or not model.strip() or not isinstance(prompt, str):
             raise ValueError("model must be nonempty text and prompt must be text")
+        if cache_prompt is not None and not isinstance(cache_prompt, bool):
+            raise ValueError("cache_prompt must be boolean when supplied")
         url = urlsplit(base_url)
         if url.scheme not in ("http", "https") or not url.hostname or url.query or url.fragment:
             raise ValueError("base URL must be an http(s) origin, optionally ending in /v1")
@@ -72,6 +75,8 @@ def request_completion(base_url: str, model: str, prompt: str, max_tokens: int =
                    "temperature": 0, "stream": True, "stream_options": {"include_usage": True}}
         if ignore_eos:
             payload["ignore_eos"] = True
+        if cache_prompt is not None:
+            payload["cache_prompt"] = cache_prompt
         headers = {"Content-Type": "application/json", "Accept": "text/event-stream"}
         api_key = os.environ.get("INFERENCE_API_KEY")
         if api_key:
