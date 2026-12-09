@@ -1,0 +1,171 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "Namespace",
+      "metadata": {
+        "name": "day19-20261209t181404487142z"
+      }
+    },
+    {
+      "apiVersion": "apps/v1",
+      "kind": "Deployment",
+      "metadata": {
+        "name": "day19-model",
+        "namespace": "day19-20261209t181404487142z"
+      },
+      "spec": {
+        "replicas": 1,
+        "selector": {
+          "matchLabels": {
+            "app": "day19-model"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "day19-model"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "securityContext": {
+              "runAsNonRoot": true,
+              "runAsUser": 1000,
+              "runAsGroup": 1000,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "server",
+                "image": "inference-lab-day19:cpu-21b9ec03acb5",
+                "imagePullPolicy": "Never",
+                "command": [
+                  "/app/llama-server"
+                ],
+                "args": [
+                  "--model",
+                  "/models/model.gguf",
+                  "--alias",
+                  "inference-model",
+                  "--host",
+                  "0.0.0.0",
+                  "--port",
+                  "8000",
+                  "--parallel",
+                  "1",
+                  "--ctx-size",
+                  "2048",
+                  "--kv-unified-per-slot",
+                  "2048",
+                  "--threads",
+                  "3",
+                  "--threads-batch",
+                  "3",
+                  "--batch-size",
+                  "512",
+                  "--ubatch-size",
+                  "128",
+                  "--device",
+                  "none",
+                  "--gpu-layers",
+                  "0",
+                  "--fit",
+                  "off",
+                  "--no-cont-batching",
+                  "--cache-ram",
+                  "0",
+                  "--slots",
+                  "--no-webui",
+                  "--log-verbosity",
+                  "4"
+                ],
+                "ports": [
+                  {
+                    "containerPort": 8000
+                  }
+                ],
+                "resources": {
+                  "requests": {
+                    "cpu": "1",
+                    "memory": "1Gi"
+                  },
+                  "limits": {
+                    "cpu": "3",
+                    "memory": "3Gi"
+                  }
+                },
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "readOnlyRootFilesystem": true,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "volumeMounts": [
+                  {
+                    "name": "model",
+                    "mountPath": "/models/model.gguf",
+                    "readOnly": true
+                  }
+                ],
+                "startupProbe": {
+                  "httpGet": {
+                    "path": "/health",
+                    "port": 8000
+                  },
+                  "periodSeconds": 2,
+                  "failureThreshold": 90,
+                  "timeoutSeconds": 2
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "path": "/health",
+                    "port": 8000
+                  },
+                  "periodSeconds": 2,
+                  "timeoutSeconds": 2
+                }
+              }
+            ],
+            "volumes": [
+              {
+                "name": "model",
+                "hostPath": {
+                  "path": "/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+                  "type": "File"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "name": "day19-model",
+        "namespace": "day19-20261209t181404487142z"
+      },
+      "spec": {
+        "type": "ClusterIP",
+        "selector": {
+          "app": "day19-model"
+        },
+        "ports": [
+          {
+            "port": 8000,
+            "targetPort": 8000
+          }
+        ]
+      }
+    }
+  ]
+}

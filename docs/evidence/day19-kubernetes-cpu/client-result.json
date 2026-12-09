@@ -1,0 +1,231 @@
+{
+  "status": "pass",
+  "scope": "CPU Kubernetes Service streaming smoke",
+  "base_url": "http://day19-model:8000",
+  "expected_model": "inference-model",
+  "observations": {
+    "health": {
+      "status": "ok"
+    },
+    "models": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1796840274,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 1111370240,
+            "ftype": "Q4_K - Medium"
+          }
+        }
+      ]
+    },
+    "props": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 4294967295,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 1,
+      "model_alias": "inference-model",
+      "model_ftype": "Q4_K - Medium",
+      "model_path": "/models/model.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_DT4rTqDLQRmkEW53kIw5iKiYvqraIEHk__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": false,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02545274244eb159d204218d8dfab37baf0",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    }
+  },
+  "requests": [
+    {
+      "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with one sentence about the Moon.\nRequest tag: day19-0<|im_end|>\n<|im_start|>assistant\n",
+      "max_tokens": 16,
+      "temperature": 0,
+      "cache_prompt": false,
+      "result": {
+        "request_id": 0,
+        "success": true,
+        "status_code": 200,
+        "error": null,
+        "prompt_tokens": 45,
+        "output_tokens": 13,
+        "ttft_s": 0.8406171160000042,
+        "e2e_s": 1.197724834000013,
+        "tpot_s": 0.029758976500000738,
+        "chunk_gaps_s": [
+          0.040561841999988246,
+          0.04972928099999763,
+          0.02945965900002534,
+          0.027073260999998183,
+          0.027550697999998874,
+          0.026187262999997074,
+          0.02889438399998312,
+          0.02602500500000815,
+          0.025604278000002978,
+          0.02520313400000873,
+          0.025036501999977645
+        ],
+        "text": "The Moon is Earth's natural satellite that orbits our planet."
+      }
+    },
+    {
+      "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with one sentence about the Moon.\nRequest tag: day19-1<|im_end|>\n<|im_start|>assistant\n",
+      "max_tokens": 16,
+      "temperature": 0,
+      "cache_prompt": false,
+      "result": {
+        "request_id": 1,
+        "success": true,
+        "status_code": 200,
+        "error": null,
+        "prompt_tokens": 45,
+        "output_tokens": 14,
+        "ttft_s": 0.8161864730000161,
+        "e2e_s": 1.1485904140000116,
+        "tpot_s": 0.025569533923076575,
+        "chunk_gaps_s": [
+          0.025889063999983364,
+          0.025668429000006654,
+          0.02601636200000712,
+          0.025718764999993482,
+          0.02569763900001476,
+          0.025796934999988252,
+          0.0258053519999919,
+          0.0258238110000093,
+          0.025643261999988454,
+          0.025996444000014662,
+          0.025367332000001852,
+          0.024525586999999405
+        ],
+        "text": "The Moon is Earth's natural satellite that orbits around our planet."
+      }
+    }
+  ]
+}

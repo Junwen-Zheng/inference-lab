@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "started_at": "2026-12-09T18:14:04.487517+00:00",
+  "scope": "Q4_K_M CPU Kubernetes Service compatibility; separate from Day 18 Metal measurements",
+  "observation": {
+    "namespace": "day19-20261209t181404487142z",
+    "model_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+    "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+    "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "base_image_digest": "ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd",
+    "image_tag": "inference-lab-day19:cpu-21b9ec03acb5",
+    "image_id": "sha256:a86803996386ffbfbf176682cf7c0dcad235834c375905dd6c9d7270bb5a4f12",
+    "pod_image_id": "docker-pullable://inference-lab-day19@sha256:a86803996386ffbfbf176682cf7c0dcad235834c375905dd6c9d7270bb5a4f12",
+    "service_type": "ClusterIP",
+    "successful_requests": 2,
+    "cpu_observation": {
+      "accelerator": "CPU",
+      "offloaded_layers": 0,
+      "model_layers": null
+    },
+    "scope": "Q4_K_M CPU Kubernetes Service compatibility; separate from Day 18 Metal measurements"
+  },
+  "vm_stopped": true,
+  "finished_at": "2026-12-09T18:18:16.200066+00:00"
+}

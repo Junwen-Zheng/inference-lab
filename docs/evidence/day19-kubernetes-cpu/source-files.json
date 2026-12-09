@@ -1,0 +1,8 @@
+{
+  "scripts/local-kubernetes.py": "0fa3b00a2a0149e36215e4a0f4076bfae2fbc941d77a518003276f5ecd73086b",
+  "scripts/k8s-client.py": "21b9ec03acb5f8897b1c04ba9f779ad1b979a111b7a4301754657cebe90628fc",
+  "deploy/local-k8s/Dockerfile": "94962444f7a3a591ef9a0aa01ea791c913427de7f427ff92194bbbed79b4e1d8",
+  "deploy/local-k8s/install-packages.sh": "66eeb2e100b9e196780cb682fe68b368e33132bec4b53fcdd718473c5330ad56",
+  "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+  "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98"
+}

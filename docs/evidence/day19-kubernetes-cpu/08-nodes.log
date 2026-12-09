@@ -1,0 +1,201 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Node",
+            "metadata": {
+                "annotations": {
+                    "alpha.kubernetes.io/provided-node-ip": "192.168.5.1",
+                    "flannel.alpha.coreos.com/backend-data": "{\"VNI\":1,\"VtepMAC\":\"<VM_FLANNEL_MAC>\"}",
+                    "flannel.alpha.coreos.com/backend-type": "vxlan",
+                    "flannel.alpha.coreos.com/kube-subnet-manager": "true",
+                    "flannel.alpha.coreos.com/public-ip": "192.168.5.1",
+                    "k3s.io/hostname": "colima-inference-lab-day19",
+                    "k3s.io/internal-ip": "192.168.5.1",
+                    "k3s.io/node-args": "[\"server\",\"--write-kubeconfig-mode\",\"644\",\"--disable\",\"traefik\",\"--docker\",\"--flannel-iface\",\"eth0\",\"--https-listen-port\",\"61453\"]",
+                    "k3s.io/node-config-hash": "<NODE_CONFIG_HASH>",
+                    "k3s.io/node-env": "{}",
+                    "node.alpha.kubernetes.io/ttl": "0",
+                    "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+                },
+                "creationTimestamp": "2026-12-09T18:05:08Z",
+                "finalizers": [
+                    "wrangler.cattle.io/node"
+                ],
+                "labels": {
+                    "beta.kubernetes.io/arch": "arm64",
+                    "beta.kubernetes.io/instance-type": "k3s",
+                    "beta.kubernetes.io/os": "linux",
+                    "kubernetes.io/arch": "arm64",
+                    "kubernetes.io/hostname": "colima-inference-lab-day19",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "true",
+                    "node.kubernetes.io/instance-type": "k3s"
+                },
+                "name": "colima-inference-lab-day19",
+                "resourceVersion": "503",
+                "uid": "4b88a95f-349e-4cb9-b204-aa65e326ca00"
+            },
+            "spec": {
+                "podCIDR": "10.42.0.0/24",
+                "podCIDRs": [
+                    "10.42.0.0/24"
+                ],
+                "providerID": "k3s://colima-inference-lab-day19"
+            },
+            "status": {
+                "addresses": [
+                    {
+                        "address": "192.168.5.1",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "address": "colima-inference-lab-day19",
+                        "type": "Hostname"
+                    }
+                ],
+                "allocatable": {
+                    "cpu": "4",
+                    "ephemeral-storage": "18698430040",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "hugepages-32Mi": "0",
+                    "hugepages-64Ki": "0",
+                    "memory": "6053352Ki",
+                    "pods": "110"
+                },
+                "capacity": {
+                    "cpu": "4",
+                    "ephemeral-storage": "19221248Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "hugepages-32Mi": "0",
+                    "hugepages-64Ki": "0",
+                    "memory": "6053352Ki",
+                    "pods": "110"
+                },
+                "conditions": [
+                    {
+                        "lastHeartbeatTime": "2026-12-09T18:14:42Z",
+                        "lastTransitionTime": "2026-12-09T18:05:08Z",
+                        "message": "kubelet has sufficient memory available",
+                        "reason": "KubeletHasSufficientMemory",
+                        "status": "False",
+                        "type": "MemoryPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-09T18:14:42Z",
+                        "lastTransitionTime": "2026-12-09T18:05:08Z",
+                        "message": "kubelet has no disk pressure",
+                        "reason": "KubeletHasNoDiskPressure",
+                        "status": "False",
+                        "type": "DiskPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-09T18:14:42Z",
+                        "lastTransitionTime": "2026-12-09T18:05:08Z",
+                        "message": "kubelet has sufficient PID available",
+                        "reason": "KubeletHasSufficientPID",
+                        "status": "False",
+                        "type": "PIDPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-09T18:14:42Z",
+                        "lastTransitionTime": "2026-12-09T18:05:10Z",
+                        "message": "kubelet is posting ready status",
+                        "reason": "KubeletReady",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "daemonEndpoints": {
+                    "kubeletEndpoint": {
+                        "Port": 10250
+                    }
+                },
+                "images": [
+                    {
+                        "names": [
+                            "rancher/klipper-helm@sha256:9fbadb1e55ea0030dacc82d7c8c744f350b4be82305df3757950348a25393533",
+                            "rancher/klipper-helm:v0.9.12-build20251215"
+                        ],
+                        "sizeBytes": 240425580
+                    },
+                    {
+                        "names": [
+                            "rancher/mirrored-library-traefik@sha256:c56901603318ee375477ee5c3f50d175d3ec42dc102efc2f1158f0756ba4dffa",
+                            "rancher/mirrored-library-traefik:3.5.1"
+                        ],
+                        "sizeBytes": 215095151
+                    },
+                    {
+                        "names": [
+                            "ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd",
+                            "ubuntu:26.04"
+                        ],
+                        "sizeBytes": 181215832
+                    },
+                    {
+                        "names": [
+                            "rancher/mirrored-metrics-server@sha256:89258156d0e9af60403eafd44da9676fd66f600c7934d468ccc17e42b199aee2",
+                            "rancher/mirrored-metrics-server:v0.8.0"
+                        ],
+                        "sizeBytes": 103627404
+                    },
+                    {
+                        "names": [
+                            "rancher/mirrored-coredns-coredns@sha256:9b9128672209474da07c91439bf15ed704ae05ad918dd6454e5b6ae14e35fee6",
+                            "rancher/mirrored-coredns-coredns:1.13.1"
+                        ],
+                        "sizeBytes": 97925839
+                    },
+                    {
+                        "names": [
+                            "rancher/local-path-provisioner@sha256:9289da488b07912cb4128eb96928a331a5f3e60c28c5cfc5790f354a4ad0cc68",
+                            "rancher/local-path-provisioner:v0.0.32"
+                        ],
+                        "sizeBytes": 81829454
+                    },
+                    {
+                        "names": [
+                            "rancher/klipper-lb@sha256:7eb86d5b908ec6ddd9796253d8cc2f43df99420fc8b8a18452a94dc56f86aca0",
+                            "rancher/klipper-lb:v0.4.13"
+                        ],
+                        "sizeBytes": 25878154
+                    },
+                    {
+                        "names": [
+                            "rancher/mirrored-library-busybox@sha256:101b4afd76732482eff9b95cae5f94bcf295e521fbec4e01b69c5421f3f3f3e5",
+                            "rancher/mirrored-library-busybox:1.37.0"
+                        ],
+                        "sizeBytes": 6019609
+                    },
+                    {
+                        "names": [
+                            "rancher/mirrored-pause@sha256:74c4244427b7312c5b901fe0f67cbc53683d06f4f24c6faee65d4182bf0fa893",
+                            "rancher/mirrored-pause:3.6"
+                        ],
+                        "sizeBytes": 741244
+                    }
+                ],
+                "nodeInfo": {
+                    "architecture": "arm64",
+                    "bootID": "<VM_BOOT_ID>",
+                    "containerRuntimeVersion": "docker://29.5.2",
+                    "kernelVersion": "6.8.0-117-generic",
+                    "kubeProxyVersion": "",
+                    "kubeletVersion": "v1.35.0+k3s1",
+                    "machineID": "<VM_MACHINE_ID>",
+                    "operatingSystem": "linux",
+                    "osImage": "Ubuntu 24.04.4 LTS",
+                    "systemUUID": "<VM_SYSTEM_UUID>"
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

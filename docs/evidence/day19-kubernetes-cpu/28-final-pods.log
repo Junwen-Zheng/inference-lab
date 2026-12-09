@@ -1,0 +1,470 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-09T18:17:53Z",
+                "generateName": "day19-client-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "9d455198-223d-447a-808d-8c849a71eb26",
+                    "batch.kubernetes.io/job-name": "day19-client",
+                    "controller-uid": "9d455198-223d-447a-808d-8c849a71eb26",
+                    "job-name": "day19-client"
+                },
+                "name": "day19-client-8jjp2",
+                "namespace": "day19-20261209t181404487142z",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "day19-client",
+                        "uid": "9d455198-223d-447a-808d-8c849a71eb26"
+                    }
+                ],
+                "resourceVersion": "691",
+                "uid": "2dea5851-da03-4389-9fb4-8ddc49ac133b"
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "command": [
+                            "python3",
+                            "/app/scripts/k8s-client.py",
+                            "--model-path",
+                            "/models/model.gguf",
+                            "--timeout",
+                            "120"
+                        ],
+                        "image": "inference-lab-day19:cpu-21b9ec03acb5",
+                        "imagePullPolicy": "Never",
+                        "name": "client",
+                        "resources": {
+                            "limits": {
+                                "cpu": "1",
+                                "memory": "256Mi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            },
+                            "readOnlyRootFilesystem": true
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File"
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "colima-inference-lab-day19",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "runAsGroup": 1000,
+                    "runAsNonRoot": true,
+                    "runAsUser": 1000,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:57Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:53Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:56Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:56Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:53Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "100m",
+                            "memory": "64Mi"
+                        },
+                        "containerID": "docker://64799d3f2ef78d46a8e64bdde655eb491ddafa7739d6271f259a8e919607777b",
+                        "image": "inference-lab-day19:cpu-21b9ec03acb5",
+                        "imageID": "docker-pullable://inference-lab-day19@sha256:a86803996386ffbfbf176682cf7c0dcad235834c375905dd6c9d7270bb5a4f12",
+                        "lastState": {},
+                        "name": "client",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "1",
+                                "memory": "256Mi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "docker://64799d3f2ef78d46a8e64bdde655eb491ddafa7739d6271f259a8e919607777b",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-09T18:17:56Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-09T18:17:54Z"
+                            }
+                        }
+                    }
+                ],
+                "hostIP": "192.168.5.1",
+                "hostIPs": [
+                    {
+                        "ip": "192.168.5.1"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.0.6",
+                "podIPs": [
+                    {
+                        "ip": "10.42.0.6"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-09T18:17:53Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-09T18:17:50Z",
+                "generateName": "day19-model-6d48949c6d-",
+                "generation": 1,
+                "labels": {
+                    "app": "day19-model",
+                    "pod-template-hash": "6d48949c6d"
+                },
+                "name": "day19-model-6d48949c6d-d2cfh",
+                "namespace": "day19-20261209t181404487142z",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "ReplicaSet",
+                        "name": "day19-model-6d48949c6d",
+                        "uid": "e243b5f2-58ea-443b-ad01-e63899957260"
+                    }
+                ],
+                "resourceVersion": "669",
+                "uid": "f0f02f37-7a94-41bd-8f97-2b1dcdb05288"
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "args": [
+                            "--model",
+                            "/models/model.gguf",
+                            "--alias",
+                            "inference-model",
+                            "--host",
+                            "0.0.0.0",
+                            "--port",
+                            "8000",
+                            "--parallel",
+                            "1",
+                            "--ctx-size",
+                            "2048",
+                            "--kv-unified-per-slot",
+                            "2048",
+                            "--threads",
+                            "3",
+                            "--threads-batch",
+                            "3",
+                            "--batch-size",
+                            "512",
+                            "--ubatch-size",
+                            "128",
+                            "--device",
+                            "none",
+                            "--gpu-layers",
+                            "0",
+                            "--fit",
+                            "off",
+                            "--no-cont-batching",
+                            "--cache-ram",
+                            "0",
+                            "--slots",
+                            "--no-webui",
+                            "--log-verbosity",
+                            "4"
+                        ],
+                        "command": [
+                            "/app/llama-server"
+                        ],
+                        "image": "inference-lab-day19:cpu-21b9ec03acb5",
+                        "imagePullPolicy": "Never",
+                        "name": "server",
+                        "ports": [
+                            {
+                                "containerPort": 8000,
+                                "protocol": "TCP"
+                            }
+                        ],
+                        "readinessProbe": {
+                            "failureThreshold": 3,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": 8000,
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 2,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 2
+                        },
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "3Gi"
+                            },
+                            "requests": {
+                                "cpu": "1",
+                                "memory": "1Gi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            },
+                            "readOnlyRootFilesystem": true
+                        },
+                        "startupProbe": {
+                            "failureThreshold": 90,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": 8000,
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 2,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 2
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/models/model.gguf",
+                                "name": "model",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "colima-inference-lab-day19",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Always",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "runAsGroup": 1000,
+                    "runAsNonRoot": true,
+                    "runAsUser": 1000,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "hostPath": {
+                            "path": "/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+                            "type": "File"
+                        },
+                        "name": "model"
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:51Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:50Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:53Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:53Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-09T18:17:50Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "1",
+                            "memory": "1Gi"
+                        },
+                        "containerID": "docker://bc9693d4363a2ac65a4ade20133df6b6d990277291f0b6807c920a3bc2a3a669",
+                        "image": "inference-lab-day19:cpu-21b9ec03acb5",
+                        "imageID": "docker-pullable://inference-lab-day19@sha256:a86803996386ffbfbf176682cf7c0dcad235834c375905dd6c9d7270bb5a4f12",
+                        "lastState": {},
+                        "name": "server",
+                        "ready": true,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "3Gi"
+                            },
+                            "requests": {
+                                "cpu": "1",
+                                "memory": "1Gi"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": true,
+                        "state": {
+                            "running": {
+                                "startedAt": "2026-12-09T18:17:51Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/models/model.gguf",
+                                "name": "model",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "192.168.5.1",
+                "hostIPs": [
+                    {
+                        "ip": "192.168.5.1"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Running",
+                "podIP": "10.42.0.5",
+                "podIPs": [
+                    {
+                        "ip": "10.42.0.5"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-09T18:17:50Z"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "profile": "inference-lab-day19",
+  "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+  "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+  "model_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+  "model_bytes": 1117320736,
+  "base_image": "ubuntu:26.04",
+  "vm": {"cpus": 4, "memory_gib": 6, "disk_gib": 20},
+  "scope": "Q4_K_M CPU Kubernetes Service compatibility; separate from Day 18 Metal measurements"
+}

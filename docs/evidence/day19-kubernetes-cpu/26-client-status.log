@@ -1,0 +1,123 @@
+{
+    "apiVersion": "batch/v1",
+    "kind": "Job",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"name\":\"day19-client\",\"namespace\":\"day19-20261209t181404487142z\"},\"spec\":{\"activeDeadlineSeconds\":150,\"backoffLimit\":0,\"template\":{\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"command\":[\"python3\",\"/app/scripts/k8s-client.py\",\"--model-path\",\"/models/model.gguf\",\"--timeout\",\"120\"],\"image\":\"inference-lab-day19:cpu-21b9ec03acb5\",\"imagePullPolicy\":\"Never\",\"name\":\"client\",\"resources\":{\"limits\":{\"cpu\":\"1\",\"memory\":\"256Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"64Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]},\"readOnlyRootFilesystem\":true}}],\"restartPolicy\":\"Never\",\"securityContext\":{\"runAsGroup\":1000,\"runAsNonRoot\":true,\"runAsUser\":1000,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}}}}}}\n"
+        },
+        "creationTimestamp": "2026-12-09T18:17:53Z",
+        "generation": 1,
+        "labels": {
+            "batch.kubernetes.io/controller-uid": "9d455198-223d-447a-808d-8c849a71eb26",
+            "batch.kubernetes.io/job-name": "day19-client",
+            "controller-uid": "9d455198-223d-447a-808d-8c849a71eb26",
+            "job-name": "day19-client"
+        },
+        "name": "day19-client",
+        "namespace": "day19-20261209t181404487142z",
+        "resourceVersion": "692",
+        "uid": "9d455198-223d-447a-808d-8c849a71eb26"
+    },
+    "spec": {
+        "activeDeadlineSeconds": 150,
+        "backoffLimit": 0,
+        "completionMode": "NonIndexed",
+        "completions": 1,
+        "manualSelector": false,
+        "parallelism": 1,
+        "podReplacementPolicy": "TerminatingOrFailed",
+        "selector": {
+            "matchLabels": {
+                "batch.kubernetes.io/controller-uid": "9d455198-223d-447a-808d-8c849a71eb26"
+            }
+        },
+        "suspend": false,
+        "template": {
+            "metadata": {
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "9d455198-223d-447a-808d-8c849a71eb26",
+                    "batch.kubernetes.io/job-name": "day19-client",
+                    "controller-uid": "9d455198-223d-447a-808d-8c849a71eb26",
+                    "job-name": "day19-client"
+                }
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "command": [
+                            "python3",
+                            "/app/scripts/k8s-client.py",
+                            "--model-path",
+                            "/models/model.gguf",
+                            "--timeout",
+                            "120"
+                        ],
+                        "image": "inference-lab-day19:cpu-21b9ec03acb5",
+                        "imagePullPolicy": "Never",
+                        "name": "client",
+                        "resources": {
+                            "limits": {
+                                "cpu": "1",
+                                "memory": "256Mi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            },
+                            "readOnlyRootFilesystem": true
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File"
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "runAsGroup": 1000,
+                    "runAsNonRoot": true,
+                    "runAsUser": 1000,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "terminationGracePeriodSeconds": 30
+            }
+        }
+    },
+    "status": {
+        "completionTime": "2026-12-09T18:17:58Z",
+        "conditions": [
+            {
+                "lastProbeTime": "2026-12-09T18:17:58Z",
+                "lastTransitionTime": "2026-12-09T18:17:58Z",
+                "message": "Reached expected number of succeeded pods",
+                "reason": "CompletionsReached",
+                "status": "True",
+                "type": "SuccessCriteriaMet"
+            },
+            {
+                "lastProbeTime": "2026-12-09T18:17:58Z",
+                "lastTransitionTime": "2026-12-09T18:17:58Z",
+                "message": "Reached expected number of succeeded pods",
+                "reason": "CompletionsReached",
+                "status": "True",
+                "type": "Complete"
+            }
+        ],
+        "ready": 0,
+        "startTime": "2026-12-09T18:17:53Z",
+        "succeeded": 1,
+        "terminating": 0,
+        "uncountedTerminatedPods": {}
+    }
+}

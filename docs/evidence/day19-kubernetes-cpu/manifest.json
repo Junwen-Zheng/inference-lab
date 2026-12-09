@@ -1,0 +1,154 @@
+{
+  "session": "day19-kubernetes-20261209T181404487142Z",
+  "original_archive_sha256": "4911c299991185bccb2a431df0b5172974bc57e0e6faca407e8f3a0af1c1bce3",
+  "original_archive_bytes": 73188,
+  "original_file_count": 72,
+  "published_original_files": 27,
+  "selection": "Keep runtime/build/model, node/Pod/Service/client and cleanup evidence; omit duplicate polling, setup commands and duplicate response logs. Originals retained locally.",
+  "redactions": "Only local project/home paths and VM machine/boot/system identifiers, flannel MAC and node-config fingerprint are replaced. Private cluster addresses and Kubernetes resource IDs remain to correlate objects. Answers, numeric measurements, settings and model/source/image hashes are unchanged.",
+  "executed_source_sha256": {
+    "scripts/local-kubernetes.py": "0fa3b00a2a0149e36215e4a0f4076bfae2fbc941d77a518003276f5ecd73086b",
+    "scripts/k8s-client.py": "21b9ec03acb5f8897b1c04ba9f779ad1b979a111b7a4301754657cebe90628fc",
+    "deploy/local-k8s/Dockerfile": "94962444f7a3a591ef9a0aa01ea791c913427de7f427ff92194bbbed79b4e1d8",
+    "deploy/local-k8s/install-packages.sh": "66eeb2e100b9e196780cb682fe68b368e33132bec4b53fcdd718473c5330ad56",
+    "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+    "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98"
+  },
+  "files": {
+    "verification.json": {
+      "original_path": "verification.json",
+      "original_sha256": "17ca6697032d8f786cd8414bb2eb85357914c605a97ceaffc0d0a7f5ccd64840",
+      "published_sha256": "17ca6697032d8f786cd8414bb2eb85357914c605a97ceaffc0d0a7f5ccd64840"
+    },
+    "lock.json": {
+      "original_path": "lock.json",
+      "original_sha256": "5977fb746928dd2a4429c8d241178a869cd8ff226b21f485cff195f67fc98c18",
+      "published_sha256": "5977fb746928dd2a4429c8d241178a869cd8ff226b21f485cff195f67fc98c18"
+    },
+    "source-files.json": {
+      "original_path": "source-files.json",
+      "original_sha256": "75031ed42a83c52a3b25b31d6f888a895773cb3fd4bd3052bdaf70f8bee49f6e",
+      "published_sha256": "75031ed42a83c52a3b25b31d6f888a895773cb3fd4bd3052bdaf70f8bee49f6e"
+    },
+    "workload.json": {
+      "original_path": "workload.json",
+      "original_sha256": "c8a72448d96896bf2cc5593ba721290f01e7821f834c12c7eacdf159fcf03b2e",
+      "published_sha256": "c8a72448d96896bf2cc5593ba721290f01e7821f834c12c7eacdf159fcf03b2e"
+    },
+    "client-job.json": {
+      "original_path": "client-job.json",
+      "original_sha256": "cd6d3a03cb206cd69f8afc3e623b4b0a98296e25d04632c6b0979f27af849d56",
+      "published_sha256": "cd6d3a03cb206cd69f8afc3e623b4b0a98296e25d04632c6b0979f27af849d56"
+    },
+    "client-result.json": {
+      "original_path": "client-result.json",
+      "original_sha256": "3c5c0360c5a9ccd0b3dcc244cb6fa6632dc0bbe2a07bcb3e01399e26212f22e2",
+      "published_sha256": "3c5c0360c5a9ccd0b3dcc244cb6fa6632dc0bbe2a07bcb3e01399e26212f22e2"
+    },
+    "02-colima-version.log": {
+      "original_path": "02-colima-version.log",
+      "original_sha256": "a52ddfb02453989309468ff0fd2a554f272af80f6df6d7b3f720901b6edfa376",
+      "published_sha256": "a52ddfb02453989309468ff0fd2a554f272af80f6df6d7b3f720901b6edfa376"
+    },
+    "03-docker-version.log": {
+      "original_path": "03-docker-version.log",
+      "original_sha256": "33efd9f13c5a6e3bc9a101881109f52b810991d9c90c92ac313ace7a8c02fde8",
+      "published_sha256": "33efd9f13c5a6e3bc9a101881109f52b810991d9c90c92ac313ace7a8c02fde8"
+    },
+    "04-kubectl-version.log": {
+      "original_path": "04-kubectl-version.log",
+      "original_sha256": "ab436e17e9d26458ba1cc58317f493f4c98a8cc3f93683f138a3a7dfbde214a0",
+      "published_sha256": "ab436e17e9d26458ba1cc58317f493f4c98a8cc3f93683f138a3a7dfbde214a0"
+    },
+    "06-start-kubernetes.command.json": {
+      "original_path": "06-start-kubernetes.command.json",
+      "original_sha256": "432ab358d1fb5537a4a3f234dcbbea3d7bc3771e19ff2a536a5c255cc94fa2b0",
+      "published_sha256": "e164fd16e847072e3f742b12b1dca867744f7c1c3e355d7d446d76fd0fe027e8"
+    },
+    "06-start-kubernetes.log": {
+      "original_path": "06-start-kubernetes.log",
+      "original_sha256": "ab835999971ac287d50120a807ed219ab583be9d1a7e7744100670a00028931a",
+      "published_sha256": "9df86cae62dce6aa870feb8d5c40ec625367b4c8e40e4d2062da2d4404b46b7c"
+    },
+    "07-wait-node.log": {
+      "original_path": "07-wait-node.log",
+      "original_sha256": "fa612baa257fd016ac55ec1f9367c404bae0e2cd0e07bb08bcc7d9bd48ec2811",
+      "published_sha256": "fa612baa257fd016ac55ec1f9367c404bae0e2cd0e07bb08bcc7d9bd48ec2811"
+    },
+    "08-nodes.log": {
+      "original_path": "08-nodes.log",
+      "original_sha256": "3fd68ed60e65e74637260cf871c22d1e37e539027402436370e8c581e41d06f9",
+      "published_sha256": "4ed2a3f25ed77419f47361638d46e1d1bbb30fa01904ee0c6d09ec546e9347cf"
+    },
+    "09-vm-model-hash.log": {
+      "original_path": "09-vm-model-hash.log",
+      "original_sha256": "8cc887e985511c5786ea616988d73a246669701f8fe5da996f98ce6a8af1bc83",
+      "published_sha256": "8cc887e985511c5786ea616988d73a246669701f8fe5da996f98ce6a8af1bc83"
+    },
+    "11-base-image.log": {
+      "original_path": "11-base-image.log",
+      "original_sha256": "911659a3f7843ec2408ee587eedb458665d3d3e386a41f3cd48dd64f895e928c",
+      "published_sha256": "911659a3f7843ec2408ee587eedb458665d3d3e386a41f3cd48dd64f895e928c"
+    },
+    "12-build-image.log": {
+      "original_path": "12-build-image.log",
+      "original_sha256": "a6dc46e0cdcf7d9badf556cd90688dae678a4fd8ddbc715f90f953f1f031486e",
+      "published_sha256": "df0152306b9eb80a89c16e5345122d80ed2b8a8b241dc8a45c62613dd07d47f9"
+    },
+    "13-built-image.log": {
+      "original_path": "13-built-image.log",
+      "original_sha256": "8c8e4e34435bfdc60a9a5971f3bbf0e41ae5382f4984db0404278994428d5f6c",
+      "published_sha256": "8c8e4e34435bfdc60a9a5971f3bbf0e41ae5382f4984db0404278994428d5f6c"
+    },
+    "14-server-version.log": {
+      "original_path": "14-server-version.log",
+      "original_sha256": "4f021b1e0a20ae060c943c8e1495d3971001217d3931258aaf02ca17167453d5",
+      "published_sha256": "4f021b1e0a20ae060c943c8e1495d3971001217d3931258aaf02ca17167453d5"
+    },
+    "16-wait-model.log": {
+      "original_path": "16-wait-model.log",
+      "original_sha256": "3cfc2471a5ce4da233fa9ef5b12a6f64dc8741d68883bed8ac9774360182abf0",
+      "published_sha256": "3cfc2471a5ce4da233fa9ef5b12a6f64dc8741d68883bed8ac9774360182abf0"
+    },
+    "18-running-container.log": {
+      "original_path": "18-running-container.log",
+      "original_sha256": "b542386101b30e3d09ff6b8039547b8446ceb2c5188dbf003c3f8a3469f91cdf",
+      "published_sha256": "b542386101b30e3d09ff6b8039547b8446ceb2c5188dbf003c3f8a3469f91cdf"
+    },
+    "20-service.log": {
+      "original_path": "20-service.log",
+      "original_sha256": "7aecc486c72c8083a8105efb58378796cbcb25f3c4624ba3ae1a0b80753cb705",
+      "published_sha256": "7aecc486c72c8083a8105efb58378796cbcb25f3c4624ba3ae1a0b80753cb705"
+    },
+    "21-service-endpoints.log": {
+      "original_path": "21-service-endpoints.log",
+      "original_sha256": "caacc7fe2588479d1d579383160cef25527dbe2912415a9f6c5149998a9369bb",
+      "published_sha256": "caacc7fe2588479d1d579383160cef25527dbe2912415a9f6c5149998a9369bb"
+    },
+    "26-client-status.log": {
+      "original_path": "26-client-status.log",
+      "original_sha256": "7b78dbfd4992bd7c9b98a045d53e01aa30077742ecdee7271d8ebc3094f1f73c",
+      "published_sha256": "7b78dbfd4992bd7c9b98a045d53e01aa30077742ecdee7271d8ebc3094f1f73c"
+    },
+    "28-final-pods.log": {
+      "original_path": "28-final-pods.log",
+      "original_sha256": "fbf08e145e58b605b9682ccdcb9a2edac76203edf554815c205ae8879f152469",
+      "published_sha256": "fbf08e145e58b605b9682ccdcb9a2edac76203edf554815c205ae8879f152469"
+    },
+    "30-final-server-log.log": {
+      "original_path": "30-final-server-log.log",
+      "original_sha256": "bc568e9d7853cdf7e7a5e7cd8f4707de7cf0b460dfc8b4a5f20953839d789bee",
+      "published_sha256": "bc568e9d7853cdf7e7a5e7cd8f4707de7cf0b460dfc8b4a5f20953839d789bee"
+    },
+    "32-cleanup-namespace.log": {
+      "original_path": "32-cleanup-namespace.log",
+      "original_sha256": "c01dbe8b8ae3014ad3e2d85817b02c1f7b901fc1021d2ce074db121f6e6cd24d",
+      "published_sha256": "c01dbe8b8ae3014ad3e2d85817b02c1f7b901fc1021d2ce074db121f6e6cd24d"
+    },
+    "33-stop-vm.log": {
+      "original_path": "33-stop-vm.log",
+      "original_sha256": "cdb96c720e13e518d205e45087000d296940cad2d72b03cd7288def07fa21ab5",
+      "published_sha256": "c44752654948842849fcfe99f62df21531bc13a7135d8e6760c3b0999c13b0e8"
+    }
+  }
+}

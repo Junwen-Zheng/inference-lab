@@ -1,0 +1,66 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "addressType": "IPv4",
+            "apiVersion": "discovery.k8s.io/v1",
+            "endpoints": [
+                {
+                    "addresses": [
+                        "10.42.0.5"
+                    ],
+                    "conditions": {
+                        "ready": true,
+                        "serving": true,
+                        "terminating": false
+                    },
+                    "nodeName": "colima-inference-lab-day19",
+                    "targetRef": {
+                        "kind": "Pod",
+                        "name": "day19-model-6d48949c6d-d2cfh",
+                        "namespace": "day19-20261209t181404487142z",
+                        "uid": "f0f02f37-7a94-41bd-8f97-2b1dcdb05288"
+                    }
+                }
+            ],
+            "kind": "EndpointSlice",
+            "metadata": {
+                "annotations": {
+                    "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-09T18:17:53Z"
+                },
+                "creationTimestamp": "2026-12-09T18:17:50Z",
+                "generateName": "day19-model-",
+                "generation": 3,
+                "labels": {
+                    "endpointslice.kubernetes.io/managed-by": "endpointslice-controller.k8s.io",
+                    "kubernetes.io/service-name": "day19-model"
+                },
+                "name": "day19-model-pkgpv",
+                "namespace": "day19-20261209t181404487142z",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Service",
+                        "name": "day19-model",
+                        "uid": "757e5683-db7d-40a1-8903-e50c2eea4745"
+                    }
+                ],
+                "resourceVersion": "671",
+                "uid": "217ece29-8c18-4bd0-84ab-d3a332bc2185"
+            },
+            "ports": [
+                {
+                    "name": "",
+                    "port": 8000,
+                    "protocol": "TCP"
+                }
+            ]
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -10,7 +10,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -20,6 +20,8 @@ test:
 	$(PYTHON) -m unittest discover -s tests -v
 
 ci:
+	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day19.command
 	bash -n verify-day18.command
 	bash -n retry-day18.command
 	bash -n deploy/docker/run.sh
@@ -65,6 +67,8 @@ quality-report:
 	$(PYTHON) -m inference_lab.quality_report "$(QUALITY_REFERENCE)" "$(QUALITY_CANDIDATE)" --output-dir "$(QUALITY_REPORT_DIR)"
 
 unit:
+	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day19.command
 	bash -n verify-day18.command
 	bash -n retry-day18.command
 	bash -n deploy/docker/run.sh
@@ -85,9 +89,18 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_colab_notebook.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_inference.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_launcher.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_k8s_client.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_local_kubernetes.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_apt_install.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
 
 local-verify:
 	$(PYTHON) scripts/local-inference.py verify
+
+local-k8s-plan:
+	$(PYTHON) scripts/local-kubernetes.py plan
+
+local-k8s-verify:
+	$(PYTHON) scripts/local-kubernetes.py run

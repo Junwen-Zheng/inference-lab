@@ -1,0 +1,85 @@
+time="2026-12-10T05:18:11+11:00" level=info msg="stopping colima [profile=inference-lab-day19]"
+time="2026-12-10T05:18:11+11:00" level=info msg="stopping ..." context=kubernetes
++ [ -s /etc/systemd/system/k3s.service ]
++ basename /etc/systemd/system/k3s.service
++ systemctl stop k3s.service
++ [ -x /etc/init.d/k3s* ]
++ killtree
++ kill -9
++ do_unmount_and_remove /run/k3s
++ set +x
++ do_unmount_and_remove /var/lib/kubelet/pods
++ set +x
+sh -c 'umount -f "$0" && rm -rf "$0"' /var/lib/kubelet/pods/cf44dbf2-f33f-4f2f-b46d-836c156f8d75/volumes/kubernetes.io~projected/kube-api-access-8wn79
+sh -c 'umount -f "$0" && rm -rf "$0"' /var/lib/kubelet/pods/1d4922c2-48a5-4a99-91ba-30f95387838e/volumes/kubernetes.io~projected/kube-api-access-m8zw2
+sh -c 'umount -f "$0" && rm -rf "$0"' /var/lib/kubelet/pods/0f11aa6b-90dd-4411-a17d-e289e5974c0b/volumes/kubernetes.io~projected/kube-api-access-wcwqg
++ do_unmount_and_remove /var/lib/kubelet/plugins
++ set +x
++ do_unmount_and_remove /run/netns/cni-
++ set +x
++ ip netns show
++ grep cni-
++ xargs -r -t -n 1 ip netns delete
++ remove_interfaces
++ ip link show
++ grep master cni0
++ read ignore iface ignore
++ iface=veth528658ef
++ [ -z veth528658ef ]
++ ip link delete veth528658ef
++ read ignore iface ignore
++ iface=veth22d9c78a
++ [ -z veth22d9c78a ]
++ ip link delete veth22d9c78a
++ read ignore iface ignore
++ iface=veth1317755a
++ [ -z veth1317755a ]
++ ip link delete veth1317755a
++ read ignore iface ignore
++ ip link delete cni0
++ ip link delete flannel.1
++ ip link delete flannel-v6.1
+Cannot find device "flannel-v6.1"
++ ip link delete kube-ipvs0
+Cannot find device "kube-ipvs0"
++ ip link delete flannel-wg
+Cannot find device "flannel-wg"
++ ip link delete flannel-wg-v6
+Cannot find device "flannel-wg-v6"
++ command -v tailscale
++ [ -n  ]
++ rm -rf /var/lib/cni/
+rm: cannot remove '/var/lib/cni/': Device or resource busy
++ iptables-save
++ grep -v KUBE-
++ grep -v CNI-
++ grep -iv flannel
++ iptables-restore
++ ip6tables-save
++ grep -v KUBE-
++ grep -v CNI-
++ grep -iv flannel
++ ip6tables-restore
+k8s_coredns_coredns-54bf7cdff9-pd8dj_kube-system_0f11aa6b-90dd-4411-a17d-e289e5974c0b_1
+k8s_metrics-server_metrics-server-77dbbf84b-scphh_kube-system_cf44dbf2-f33f-4f2f-b46d-836c156f8d75_1
+k8s_local-path-provisioner_local-path-provisioner-69879d7dd7-8654q_kube-system_1d4922c2-48a5-4a99-91ba-30f95387838e_1
+k8s_POD_local-path-provisioner-69879d7dd7-8654q_kube-system_1d4922c2-48a5-4a99-91ba-30f95387838e_1
+k8s_POD_coredns-54bf7cdff9-pd8dj_kube-system_0f11aa6b-90dd-4411-a17d-e289e5974c0b_1
+k8s_POD_metrics-server-77dbbf84b-scphh_kube-system_cf44dbf2-f33f-4f2f-b46d-836c156f8d75_1
+time="2026-12-10T05:18:14+11:00" level=info msg="stopping ..." context=docker
+Stopping 'docker.service', but its triggering units are still active:
+docker.socket
+colima-inference-lab-day19
+time="2026-12-10T05:18:14+11:00" level=info msg="stopping ..." context=vm
+time="2026-12-10T05:18:14+11:00" level=info msg="Sending SIGINT to hostagent process 41749"
+time="2026-12-10T05:18:14+11:00" level=info msg="Waiting for the host agent and the driver processes to shut down"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] Received SIGINT, shutting down the host agent"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] Shutting down the host agent"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] Stopping forwarding `/var/run/docker.sock` (guest) to `<HOME>/.cache/inference-lab/day19/colima/inference-lab-day19/docker.sock` (host)"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] Stopping forwarding `/var/run/containerd/containerd.sock` (guest) to `<HOME>/.cache/inference-lab/day19/colima/inference-lab-day19/containerd.sock` (host)"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] Unmounting disk `colima-inference-lab-day19`"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] Shutting down VZ"
+time="2026-12-10T05:18:14+11:00" level=info msg="[hostagent] [VZ] - vm state change: stopped"
+time="2026-12-10T05:18:15+11:00" level=info msg="Waiting for the instance to shut down"
+time="2026-12-10T05:18:15+11:00" level=info msg="The instance colima-inference-lab-day19 has shut down"
+time="2026-12-10T05:18:16+11:00" level=info msg=done

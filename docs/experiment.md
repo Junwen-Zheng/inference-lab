@@ -3,7 +3,8 @@
 The original experiment below targets vLLM on NVIDIA GPUs and Kubernetes; that
 comparison remains pending. Day 18 completed a separate [native Metal smoke
 check](evidence/day18-metal-smoke/README.md) on an Apple M4, with real request
-records and server logs. It does not complete the NVIDIA/AWQ experiment.
+records and server logs. Day 19 also verified [CPU Kubernetes serving](evidence/day19-kubernetes-cpu/README.md). Neither check completes the
+NVIDIA/AWQ experiment.
 
 ## Questions and controls
 
@@ -133,6 +134,13 @@ The [saved run](evidence/day18-metal-smoke/README.md) includes small-sample timi
 observations, weight hashes and 29/29-layer offload logs. It is a compatibility
 check, with no claim of stable speedup or answer-quality parity.
 
+On 2026-12-10, a local ARM64 K3s deployment served Q4_K_M on CPU through
+a ClusterIP Service. Both short streamed requests succeeded; the model Pod
+was Ready, its image matched the build, and namespace/VM cleanup completed.
+[Day 19 evidence](evidence/day19-kubernetes-cpu/README.md) retains responses,
+usage, timings, manifests, hashes and logs. This checks deployment and routing;
+it is separate from native Metal and does not establish comparative performance.
+
 For the original NVIDIA/vLLM study, the concurrency-4 summary remains pending:
 
 | Profile | Output tokens/s | p95 TTFT / E2E (ms) | Goodput (requests/s) | Errors / attempts | Quality passes / 8 |
@@ -158,6 +166,7 @@ expected labels; production recording and alert rules are unchanged. The
 a test precision issue, with no evidence of a serving throughput regression.
 
 For the original NVIDIA study, a successful completion on the chosen hardware
-and matched sweeps and answer checks remain necessary. The next local steps are
-separately verified Kubernetes serving and repeated controlled measurements.
+and matched sweeps and answer checks remain necessary. The next local step is
+repeated controlled measurement and paired answer checks, keeping CPU Kubernetes
+and native Metal results separate.
 Batching gains and quantisation tradeoffs remain open questions.

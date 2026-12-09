@@ -1,0 +1,60 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "day19-client",
+    "namespace": "day19-20261209t181404487142z"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "activeDeadlineSeconds": 150,
+    "template": {
+      "spec": {
+        "restartPolicy": "Never",
+        "automountServiceAccountToken": false,
+        "securityContext": {
+          "runAsNonRoot": true,
+          "runAsUser": 1000,
+          "runAsGroup": 1000,
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "containers": [
+          {
+            "name": "client",
+            "image": "inference-lab-day19:cpu-21b9ec03acb5",
+            "imagePullPolicy": "Never",
+            "command": [
+              "python3",
+              "/app/scripts/k8s-client.py",
+              "--model-path",
+              "/models/model.gguf",
+              "--timeout",
+              "120"
+            ],
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "readOnlyRootFilesystem": true,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "resources": {
+              "requests": {
+                "cpu": "100m",
+                "memory": "64Mi"
+              },
+              "limits": {
+                "cpu": "1",
+                "memory": "256Mi"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "colima",
+    "--profile",
+    "inference-lab-day19",
+    "start",
+    "--template=false",
+    "--activate=false",
+    "--ssh-config=false",
+    "--runtime",
+    "docker",
+    "--kubernetes",
+    "--arch",
+    "aarch64",
+    "--vm-type",
+    "vz",
+    "--mount-type",
+    "virtiofs",
+    "--cpus",
+    "4",
+    "--memory",
+    "6",
+    "--disk",
+    "20",
+    "--mount",
+    "<HOME>/.cache/inference-lab/day19/models:/models"
+  ],
+  "limit_s": 420
+}

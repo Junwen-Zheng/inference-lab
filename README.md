@@ -4,7 +4,10 @@ An LLM serving project for comparing latency and throughput as batching and
 quantisation settings change. The target is an open model served by vLLM on
 Kubernetes. Day 18 verified native Metal serving on an Apple M4 across F16
 serial, F16 batched and Q4_K_M profiles. [Saved evidence](docs/evidence/day18-metal-smoke/README.md)
-contains the successful run. CUDA, AWQ and Kubernetes validation remain pending.
+contains that run. Day 19 verified CPU Q4 serving through a local Kubernetes
+Service; [deployment evidence](docs/evidence/day19-kubernetes-cpu/README.md) includes
+two successful streamed completions and cleanup. NVIDIA/vLLM, AWQ and GPU
+Kubernetes remain unverified.
 
 Implemented so far: streaming HTTP client, latency metrics, a synthetic server,
 a concurrent benchmark runner, repeated sweeps, offline HTML/CSV reports, and
@@ -34,8 +37,8 @@ integration tests, which need permission to open a loopback port. Set
 The [CI workflow](.github/workflows/ci.yml) runs on pushes to `main`, pull
 requests and manual dispatch. It checks Python 3.10 and 3.12, including loopback
 HTTP integration and smoke tests, renders serving and monitoring manifests, and
-checks Prometheus rules. The [latest verified run passed on 2026-11-26](https://github.com/Junwen-Zheng/inference-lab/actions/runs/45742843361),
-before the cloud preparation increment.
+checks Prometheus rules. The [latest verified hosted run passed on 2026-12-08](https://github.com/Junwen-Zheng/inference-lab/actions/runs/47873259387),
+before the Day 19 increment.
 See [CI checks](docs/ci.md) for local commands and what the jobs cover.
 
 ## Run a benchmark
@@ -136,6 +139,8 @@ The first download is about 3.56 GB; no account, subscription or cloud GPU is ne
 The recorded run passed all 15 requests, including warmups. This is a
 compatibility check; a repeated performance comparison remains pending.
 
+To check CPU serving through local Kubernetes, double-click `verify-day19.command`. It reuses the Day 18 Q4 weights, builds a CPU image and runs an in-cluster client through a ClusterIP Service, then exports evidence and stops the VM. See [Day 19](docs/day19-kubernetes.md) for setup and acceptance. The [verified CPU run](docs/evidence/day19-kubernetes-cpu/README.md) completed both requests and cleanup on 2026-12-10.
+
 The [Colab attempt](docs/colab.md) is retained as history. It disconnected without
 recoverable measurements; it is superseded by the local route.
 
@@ -227,8 +232,9 @@ report generation, sweep summaries and quality-check orchestration. Launcher tes
 and kubectl commands.
 `make unit` also checks Bash syntax. The recorded hosted CI run passed the Python tests and the
 synthetic HTTP smoke check on Python 3.10 and 3.12, all four manifest renders,
-Prometheus configuration validation and seven rule scenarios. Native Metal serving has separate real-run evidence. NVIDIA serving, cluster
-deployment, live metric scraping and model-quality measurements remain pending. CI's synthetic checks cannot establish inference performance.
+Prometheus configuration validation and seven rule scenarios. Native Metal and local CPU Kubernetes serving have separate real-run evidence.
+NVIDIA serving, GPU cluster deployment, live metric scraping and model-quality
+measurements remain pending. CI's synthetic checks cannot establish inference performance.
 
 Real experiments will record GPU hardware, runtime and model revisions, then
 compare a baseline, larger batching budgets, and quantised weights on a fixed
