@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metal study SLO analysis</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;color:#18252f;background:#fff;max-width:1240px;margin:40px auto;padding:0 24px}h1,h2{line-height:1.2}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid #cdd6dd;text-align:left;padding:10px;vertical-align:top}th{background:#eef3f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}a{color:#13579a}li{margin:6px 0}</style>
+<h1>Metal study SLO analysis</h1>
+<p>TTFT p95 ≤ 100.00 ms, E2E p95 ≤ 1500.00 ms and zero errors in every repetition. These are user-selected example limits, not a production requirement.</p>
+<h2>Observed operating point</h2><p>q4-batched, concurrency 1: 77.91 tokens/s minimum; 79.53 median across three runs.</p>
+<p>Highest minimum output tokens/s, then highest median, profile name, lower concurrency. Selection is from the measured concurrency levels 1, 2 and 4; it does not estimate saturation capacity.</p>
+<h2>All measured configurations</h2>
+<p>Verified 27 runs and 324 measured requests. Good requests meet both per-request limits inclusively; goodput uses each run's recorded duration. Warmups are excluded. The p95 gate can pass while an individual request misses a limit.</p>
+<div class="scroll"><table><thead><tr><th>Profile</th><th>Concurrency</th><th>Gate</th><th>Tokens/s min / median / max</th><th>Worst run p95 TTFT (ms)</th><th>Worst run p95 E2E (ms)</th><th>Good requests r1 / r2 / r3</th><th>Reason</th></tr></thead><tbody><tr><td>f16-batched</td><td>1</td><td>fail</td><td>29.43 / 30.94 / 32.12</td><td>69.69</td><td>2358.68</td><td>0/12 / 0/12 / 0/12</td><td>E2E p95 exceeds limit or is missing</td></tr><tr><td>f16-batched</td><td>2</td><td>fail</td><td>34.84 / 40.12 / 40.98</td><td>161.97</td><td>4415.83</td><td>0/12 / 0/12 / 0/12</td><td>E2E p95 exceeds limit or is missing; TTFT p95 exceeds limit or is missing</td></tr><tr><td>f16-batched</td><td>4</td><td>fail</td><td>98.24 / 99.25 / 102.47</td><td>335.14</td><td>2681.94</td><td>0/12 / 0/12 / 0/12</td><td>E2E p95 exceeds limit or is missing; TTFT p95 exceeds limit or is missing</td></tr><tr><td>f16-serial</td><td>1</td><td>fail</td><td>30.83 / 31.80 / 32.17</td><td>66.38</td><td>2164.54</td><td>0/12 / 0/12 / 0/12</td><td>E2E p95 exceeds limit or is missing</td></tr><tr><td>f16-serial</td><td>2</td><td>fail</td><td>31.42 / 32.02 / 32.17</td><td>2194.81</td><td>4164.88</td><td>0/12 / 0/12 / 0/12</td><td>E2E p95 exceeds limit or is missing; TTFT p95 exceeds limit or is missing</td></tr><tr><td>f16-serial</td><td>4</td><td>fail</td><td>29.76 / 31.99 / 32.02</td><td>6531.32</td><td>8691.40</td><td>0/12 / 0/12 / 0/12</td><td>E2E p95 exceeds limit or is missing; TTFT p95 exceeds limit or is missing</td></tr><tr><td>q4-batched</td><td>1</td><td>pass</td><td>77.91 / 79.53 / 80.66</td><td>67.34</td><td>875.98</td><td>12/12 / 12/12 / 12/12</td><td>All three runs pass</td></tr><tr><td>q4-batched</td><td>2</td><td>fail</td><td>87.65 / 93.95 / 94.16</td><td>146.62</td><td>1626.98</td><td>3/12 / 2/12 / 2/12</td><td>E2E p95 exceeds limit or is missing; TTFT p95 exceeds limit or is missing</td></tr><tr><td>q4-batched</td><td>4</td><td>fail</td><td>190.53 / 190.58 / 195.54</td><td>299.08</td><td>1349.15</td><td>3/12 / 3/12 / 0/12</td><td>TTFT p95 exceeds limit or is missing</td></tr></tbody></table></div>
+<p><a href="results.csv">CSV with all repetition values and goodput</a> · <a href="analysis.json">Analysis and verification metadata</a></p>
+<h2>Limits</h2><ul><li>An observed operating point describes these saved runs, not production capacity or a guarantee.</li><li>Each cell contains three closed-loop runs of 12 measured requests and four excluded warmups; outputs are fixed at 64 tokens.</li><li>The Apple M4 / 16 GB host started on battery at 74%; power and thermals were not controlled.</li><li>Run-level p95 gates and per-request goodput answer different questions. All three runs must pass the p95 gates with zero errors.</li><li>Throughput and goodput use recorded wall-clock duration, including client scheduling and synchronous journal writes.</li><li>Observed min/max are repetition ranges, not confidence intervals. Profiles change batching, slot count and total context together.</li><li>Unsigned evidence hashes establish integrity, not independent authenticity. Eight paired toy answers do not establish general quality parity.</li><li>Native Apple Metal and GGUF Q4_K_M results do not validate NVIDIA/vLLM, AWQ or GPU Kubernetes.</li></ul>
+<details><summary>Recorded identities and evidence hashes</summary><pre>{
+  &quot;file_sha256&quot;: {
+    &quot;README.md&quot;: &quot;8dad7de5578c995e4c0be57ae0bd729a207c8871fd239ded0438f157dc0d8125&quot;,
+    &quot;answers.json&quot;: &quot;21c7f4c2e04722e7a9de82b88f584fe495600525b92d85e874733e1a3e75cbde&quot;,
+    &quot;f16-batched.json&quot;: &quot;f6d3098be7076669355865a31a6c77a6cb8bdd2c783f268f98d142215b6cffe5&quot;,
+    &quot;f16-serial.json&quot;: &quot;bab3305ee9e79705788ca4908f300e84836a7fd1ff7c65e5f4938fd4a8fa1e44&quot;,
+    &quot;manifest.json&quot;: &quot;57defebbca06b1872465c95a050482a84a8ec81bcee61084be467ccd16bd0603&quot;,
+    &quot;metadata.json&quot;: &quot;4bab2868e04b538fee8637331c396133f0ebb0ca3dfbdd5b12594a3441ee75f0&quot;,
+    &quot;pilot.json&quot;: &quot;a3fe07a916396dbcaee14a82cacb310619ea02a4405a6a9b3452ce68e1a92041&quot;,
+    &quot;q4-batched.json&quot;: &quot;2a9d1565759ebb07b5709f330bd882d280a7b6c58612d92e7d4d91558c235dff&quot;,
+    &quot;server-logs.log&quot;: &quot;8083a08680febcf335c9cd0d5951d5ba202221956699ed402bbd6191d75dbab7&quot;,
+    &quot;servers.json&quot;: &quot;b93fbd2759ea3ebd4cf1a638a40c63fbddcc39991b121fb93fb86caa119cf27d&quot;,
+    &quot;summary.json&quot;: &quot;6c5ed3f9aea9d1b37738ffb70b9078f24519ae59a3b278b296b5e574c09c66cf&quot;,
+    &quot;verification.json&quot;: &quot;07b31d5d140be788653ac7443b7c3ed56f3903792e4b412e490b3dbdf322efd2&quot;
+  },
+  &quot;provenance&quot;: {
+    &quot;host&quot;: {
+      &quot;chip&quot;: &quot;Apple M4&quot;,
+      &quot;macos&quot;: &quot;27.0.1&quot;,
+      &quot;memory&quot;: &quot;16 GB&quot;,
+      &quot;python&quot;: &quot;3.12.14&quot;
+    },
+    &quot;identities&quot;: {
+      &quot;f16_sha256&quot;: &quot;fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649&quot;,
+      &quot;lock_sha256&quot;: &quot;9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906&quot;,
+      &quot;q4_sha256&quot;: &quot;93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f&quot;,
+      &quot;quantizer_sha256&quot;: &quot;25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25&quot;,
+      &quot;runtime_commit&quot;: &quot;1579b02545274244eb159d204218d8dfab37baf0&quot;,
+      &quot;server_sha256&quot;: &quot;9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40&quot;,
+      &quot;source_archive_sha256&quot;: &quot;a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44&quot;
+    },
+    &quot;original_archive_sha256&quot;: &quot;2586e1d8a8346686a02d14dbcb3dcde73a4e908cd50b4b08b6e22eef71428c45&quot;,
+    &quot;published_commit&quot;: &quot;aed83343d50438d11d57a54fbd85e081cf01ca34&quot;,
+    &quot;runtime_commit&quot;: &quot;1579b02545274244eb159d204218d8dfab37baf0&quot;,
+    &quot;source_files&quot;: {
+      &quot;configs/local-runtime-lock.json&quot;: &quot;9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906&quot;,
+      &quot;configs/local-study.json&quot;: &quot;879e91a8552874fc75f45b1481fd27574c0b7f056d4b88d32c4d644e5b52853d&quot;,
+      &quot;scripts/local-inference.py&quot;: &quot;2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13&quot;,
+      &quot;scripts/local-study.py&quot;: &quot;4e602cf09b78cfb7c3d24c1d52b1b6cb97460138c0cc6cceed4b81bd28647d8c&quot;,
+      &quot;src/inference_lab/benchmark.py&quot;: &quot;621f8cd764e4473a0a958cb414fba237ce90992475697e4bd995c8e9cfc3b464&quot;,
+      &quot;src/inference_lab/client.py&quot;: &quot;3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498&quot;,
+      &quot;src/inference_lab/metrics.py&quot;: &quot;5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98&quot;
+    }
+  }
+}</pre></details>
+</html>

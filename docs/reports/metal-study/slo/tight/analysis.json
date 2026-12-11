@@ -1,0 +1,1146 @@
+{
+  "cells": [
+    {
+      "concurrency": 1,
+      "e2e_p95_ms": {
+        "max": 2358.6756097523903,
+        "median": 2256.8574897035433,
+        "min": 2003.9993249949475,
+        "values": [
+          2358.6756097523903,
+          2256.8574897035433,
+          2003.9993249949475
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 32.12173876933392,
+        "median": 30.94135439737708,
+        "min": 29.42866286680456,
+        "values": [
+          29.42866286680456,
+          30.94135439737708,
+          32.12173876933392
+        ]
+      },
+      "profile": "f16-batched",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-f16-batched-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 26.097006291995058,
+          "e2e_p95_ms": 2358.6756097523903,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 29.42866286680456,
+          "reasons": [
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 65.23152080189902
+        },
+        {
+          "artifact": "comparisons/r2-f16-batched-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 24.821150042000227,
+          "e2e_p95_ms": 2256.8574897035433,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 30.94135439737708,
+          "reasons": [
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 69.68594985373784
+        },
+        {
+          "artifact": "comparisons/r3-f16-batched-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 23.90904195800249,
+          "e2e_p95_ms": 2003.9993249949475,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 32.12173876933392,
+          "reasons": [
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 62.85599769471446
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 69.68594985373784,
+        "median": 65.23152080189902,
+        "min": 62.85599769471446,
+        "values": [
+          65.23152080189902,
+          69.68594985373784,
+          62.85599769471446
+        ]
+      },
+      "worst_e2e_p95_ms": 2358.6756097523903,
+      "worst_ttft_p95_ms": 69.68594985373784
+    },
+    {
+      "concurrency": 2,
+      "e2e_p95_ms": {
+        "max": 4415.828423245694,
+        "median": 4139.186983152467,
+        "min": 4023.975551901094,
+        "values": [
+          4415.828423245694,
+          4139.186983152467,
+          4023.975551901094
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 40.977281120414304,
+        "median": 40.11970359454492,
+        "min": 34.84337089976913,
+        "values": [
+          34.84337089976913,
+          40.11970359454492,
+          40.977281120414304
+        ]
+      },
+      "profile": "f16-batched",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing",
+        "TTFT p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-f16-batched-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 22.04149541699735,
+          "e2e_p95_ms": 4415.828423245694,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 34.84337089976913,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 161.97492515129852
+        },
+        {
+          "artifact": "comparisons/r2-f16-batched-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 19.142713708992233,
+          "e2e_p95_ms": 4139.186983152467,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 40.11970359454492,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 154.9907062551938
+        },
+        {
+          "artifact": "comparisons/r3-f16-batched-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 18.742092666987446,
+          "e2e_p95_ms": 4023.975551901094,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 40.977281120414304,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 153.92816904713982
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 161.97492515129852,
+        "median": 154.9907062551938,
+        "min": 153.92816904713982,
+        "values": [
+          161.97492515129852,
+          154.9907062551938,
+          153.92816904713982
+        ]
+      },
+      "worst_e2e_p95_ms": 4415.828423245694,
+      "worst_ttft_p95_ms": 161.97492515129852
+    },
+    {
+      "concurrency": 4,
+      "e2e_p95_ms": {
+        "max": 2681.9358396525786,
+        "median": 2622.2216060981737,
+        "min": 2539.4277522034827,
+        "values": [
+          2681.9358396525786,
+          2539.4277522034827,
+          2622.2216060981737
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 102.46996591886837,
+        "median": 99.25086917207283,
+        "min": 98.24202001800279,
+        "values": [
+          99.25086917207283,
+          102.46996591886837,
+          98.24202001800279
+        ]
+      },
+      "profile": "f16-batched",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing",
+        "TTFT p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-f16-batched-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 7.737967499997467,
+          "e2e_p95_ms": 2681.9358396525786,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 99.25086917207283,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 330.3339402496931
+        },
+        {
+          "artifact": "comparisons/r2-f16-batched-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 7.49487904200214,
+          "e2e_p95_ms": 2539.4277522034827,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 102.46996591886837,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 312.64828544517513
+        },
+        {
+          "artifact": "comparisons/r3-f16-batched-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 7.817428834008751,
+          "e2e_p95_ms": 2622.2216060981737,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 98.24202001800279,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 335.135773098591
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 335.135773098591,
+        "median": 330.3339402496931,
+        "min": 312.64828544517513,
+        "values": [
+          330.3339402496931,
+          312.64828544517513,
+          335.135773098591
+        ]
+      },
+      "worst_e2e_p95_ms": 2681.9358396525786,
+      "worst_ttft_p95_ms": 335.135773098591
+    },
+    {
+      "concurrency": 1,
+      "e2e_p95_ms": {
+        "max": 2164.5368581470393,
+        "median": 2103.802848248597,
+        "min": 1992.3196795018157,
+        "values": [
+          2164.5368581470393,
+          1992.3196795018157,
+          2103.802848248597
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 32.17232508330233,
+        "median": 31.799662951518002,
+        "min": 30.833601420500564,
+        "values": [
+          30.833601420500564,
+          32.17232508330233,
+          31.799662951518002
+        ]
+      },
+      "profile": "f16-serial",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-f16-serial-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 24.90789154099184,
+          "e2e_p95_ms": 2164.5368581470393,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 30.833601420500564,
+          "reasons": [
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 66.37524795442005
+        },
+        {
+          "artifact": "comparisons/r2-f16-serial-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 23.871448457997758,
+          "e2e_p95_ms": 1992.3196795018157,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 32.17232508330233,
+          "reasons": [
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 62.42687150152051
+        },
+        {
+          "artifact": "comparisons/r3-f16-serial-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 24.15119937500276,
+          "e2e_p95_ms": 2103.802848248597,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 31.799662951518002,
+          "reasons": [
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 63.70682705164654
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 66.37524795442005,
+        "median": 63.70682705164654,
+        "min": 62.42687150152051,
+        "values": [
+          66.37524795442005,
+          62.42687150152051,
+          63.70682705164654
+        ]
+      },
+      "worst_e2e_p95_ms": 2164.5368581470393,
+      "worst_ttft_p95_ms": 66.37524795442005
+    },
+    {
+      "concurrency": 2,
+      "e2e_p95_ms": {
+        "max": 4164.880070495565,
+        "median": 4035.8243295042485,
+        "min": 3983.6064437491586,
+        "values": [
+          4164.880070495565,
+          4035.8243295042485,
+          3983.6064437491586
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 32.16919623324927,
+        "median": 32.01580330065566,
+        "min": 31.42439086674344,
+        "values": [
+          31.42439086674344,
+          32.01580330065566,
+          32.16919623324927
+        ]
+      },
+      "profile": "f16-serial",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing",
+        "TTFT p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-f16-serial-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 24.439614541988703,
+          "e2e_p95_ms": 4164.880070495565,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 31.42439086674344,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 2194.810918899748
+        },
+        {
+          "artifact": "comparisons/r2-f16-serial-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 23.988153375001275,
+          "e2e_p95_ms": 4035.8243295042485,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 32.01580330065566,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 2092.1227269034716
+        },
+        {
+          "artifact": "comparisons/r3-f16-serial-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 23.87377025000751,
+          "e2e_p95_ms": 3983.6064437491586,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 32.16919623324927,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 2054.6359001520614
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 2194.810918899748,
+        "median": 2092.1227269034716,
+        "min": 2054.6359001520614,
+        "values": [
+          2194.810918899748,
+          2092.1227269034716,
+          2054.6359001520614
+        ]
+      },
+      "worst_e2e_p95_ms": 4164.880070495565,
+      "worst_ttft_p95_ms": 2194.810918899748
+    },
+    {
+      "concurrency": 4,
+      "e2e_p95_ms": {
+        "max": 8691.398477596522,
+        "median": 8066.994995900313,
+        "min": 8060.795423104719,
+        "values": [
+          8691.398477596522,
+          8066.994995900313,
+          8060.795423104719
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 32.016179119979036,
+        "median": 31.987389860530072,
+        "min": 29.76077870472905,
+        "values": [
+          29.76077870472905,
+          31.987389860530072,
+          32.016179119979036
+        ]
+      },
+      "profile": "f16-serial",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing",
+        "TTFT p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-f16-serial-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 25.80577637499664,
+          "e2e_p95_ms": 8691.398477596522,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 29.76077870472905,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 6531.323181246262
+        },
+        {
+          "artifact": "comparisons/r2-f16-serial-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 24.009461333000218,
+          "e2e_p95_ms": 8066.994995900313,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 31.987389860530072,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 6137.168422699324
+        },
+        {
+          "artifact": "comparisons/r3-f16-serial-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 23.987871792007354,
+          "e2e_p95_ms": 8060.795423104719,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 32.016179119979036,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 6120.329933299217
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 6531.323181246262,
+        "median": 6137.168422699324,
+        "min": 6120.329933299217,
+        "values": [
+          6531.323181246262,
+          6137.168422699324,
+          6120.329933299217
+        ]
+      },
+      "worst_e2e_p95_ms": 8691.398477596522,
+      "worst_ttft_p95_ms": 6531.323181246262
+    },
+    {
+      "concurrency": 1,
+      "e2e_p95_ms": {
+        "max": 875.9772016048373,
+        "median": 805.5944809515495,
+        "min": 797.7529206436884,
+        "values": [
+          875.9772016048373,
+          805.5944809515495,
+          797.7529206436884
+        ]
+      },
+      "eligible": true,
+      "goodput_requests_per_second": {
+        "max": 1.2603101906946717,
+        "median": 1.2426027223100824,
+        "min": 1.2173393865872904,
+        "values": [
+          1.2173393865872904,
+          1.2426027223100824,
+          1.2603101906946717
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 80.65985220445899,
+        "median": 79.52657422784527,
+        "min": 77.90972074158658,
+        "values": [
+          77.90972074158658,
+          79.52657422784527,
+          80.65985220445899
+        ]
+      },
+      "profile": "q4-batched",
+      "reasons": [],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-q4-batched-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 9.857563249999657,
+          "e2e_p95_ms": 875.9772016048373,
+          "eligible": true,
+          "error_rate": 0.0,
+          "good_fraction": 1.0,
+          "good_requests": 12,
+          "goodput_requests_per_second": 1.2173393865872904,
+          "output_tokens_per_second": 77.90972074158658,
+          "reasons": [],
+          "repeat": 1,
+          "ttft_p95_ms": 64.80235815179185
+        },
+        {
+          "artifact": "comparisons/r2-q4-batched-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 9.65714929200476,
+          "e2e_p95_ms": 805.5944809515495,
+          "eligible": true,
+          "error_rate": 0.0,
+          "good_fraction": 1.0,
+          "good_requests": 12,
+          "goodput_requests_per_second": 1.2426027223100824,
+          "output_tokens_per_second": 79.52657422784527,
+          "reasons": [],
+          "repeat": 2,
+          "ttft_p95_ms": 67.3370831500506
+        },
+        {
+          "artifact": "comparisons/r3-q4-batched-c1/raw.json",
+          "attempted": 12,
+          "duration_s": 9.521465500001796,
+          "e2e_p95_ms": 797.7529206436884,
+          "eligible": true,
+          "error_rate": 0.0,
+          "good_fraction": 1.0,
+          "good_requests": 12,
+          "goodput_requests_per_second": 1.2603101906946717,
+          "output_tokens_per_second": 80.65985220445899,
+          "reasons": [],
+          "repeat": 3,
+          "ttft_p95_ms": 66.29628139780834
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 67.3370831500506,
+        "median": 66.29628139780834,
+        "min": 64.80235815179185,
+        "values": [
+          64.80235815179185,
+          67.3370831500506,
+          66.29628139780834
+        ]
+      },
+      "worst_e2e_p95_ms": 875.9772016048373,
+      "worst_ttft_p95_ms": 67.3370831500506
+    },
+    {
+      "concurrency": 2,
+      "e2e_p95_ms": {
+        "max": 1626.9783934534644,
+        "median": 1626.7496106011095,
+        "min": 1624.0446024487028,
+        "values": [
+          1626.7496106011095,
+          1624.0446024487028,
+          1626.9783934534644
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.36699823239427476,
+        "median": 0.24520501092339483,
+        "min": 0.2282508535082046,
+        "values": [
+          0.36699823239427476,
+          0.24520501092339483,
+          0.2282508535082046
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 94.15872419458361,
+        "median": 93.95154749293434,
+        "min": 87.64832774715056,
+        "values": [
+          93.95154749293434,
+          94.15872419458361,
+          87.64832774715056
+        ]
+      },
+      "profile": "q4-batched",
+      "reasons": [
+        "E2E p95 exceeds limit or is missing",
+        "TTFT p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-q4-batched-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 8.174426291996497,
+          "e2e_p95_ms": 1626.7496106011095,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.25,
+          "good_requests": 3,
+          "goodput_requests_per_second": 0.36699823239427476,
+          "output_tokens_per_second": 93.95154749293434,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 141.9759185955627
+        },
+        {
+          "artifact": "comparisons/r2-q4-batched-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 8.156440165999811,
+          "e2e_p95_ms": 1624.0446024487028,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.16666666666666666,
+          "good_requests": 2,
+          "goodput_requests_per_second": 0.24520501092339483,
+          "output_tokens_per_second": 94.15872419458361,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 141.39051074744202
+        },
+        {
+          "artifact": "comparisons/r3-q4-batched-c2/raw.json",
+          "attempted": 12,
+          "duration_s": 8.762289250007598,
+          "e2e_p95_ms": 1626.9783934534644,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.16666666666666666,
+          "good_requests": 2,
+          "goodput_requests_per_second": 0.2282508535082046,
+          "output_tokens_per_second": 87.64832774715056,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing",
+            "E2E p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 146.61677309632068
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 146.61677309632068,
+        "median": 141.9759185955627,
+        "min": 141.39051074744202,
+        "values": [
+          141.9759185955627,
+          141.39051074744202,
+          146.61677309632068
+        ]
+      },
+      "worst_e2e_p95_ms": 1626.9783934534644,
+      "worst_ttft_p95_ms": 146.61677309632068
+    },
+    {
+      "concurrency": 4,
+      "e2e_p95_ms": {
+        "max": 1349.1546417011705,
+        "median": 1344.2068124997604,
+        "min": 1317.168810449948,
+        "values": [
+          1344.2068124997604,
+          1349.1546417011705,
+          1317.168810449948
+        ]
+      },
+      "eligible": false,
+      "goodput_requests_per_second": {
+        "max": 0.7444425424930926,
+        "median": 0.744259880044996,
+        "min": 0.0,
+        "values": [
+          0.7444425424930926,
+          0.744259880044996,
+          0.0
+        ]
+      },
+      "output_tokens_per_second": {
+        "max": 195.53630258100645,
+        "median": 190.5772908782317,
+        "min": 190.53052929151897,
+        "values": [
+          190.5772908782317,
+          190.53052929151897,
+          195.53630258100645
+        ]
+      },
+      "profile": "q4-batched",
+      "reasons": [
+        "TTFT p95 exceeds limit or is missing"
+      ],
+      "runs": [
+        {
+          "artifact": "comparisons/r1-q4-batched-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 4.029861041999538,
+          "e2e_p95_ms": 1344.2068124997604,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.25,
+          "good_requests": 3,
+          "goodput_requests_per_second": 0.7444425424930926,
+          "output_tokens_per_second": 190.5772908782317,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing"
+          ],
+          "repeat": 1,
+          "ttft_p95_ms": 298.1984105994343
+        },
+        {
+          "artifact": "comparisons/r2-q4-batched-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 4.0308500840037595,
+          "e2e_p95_ms": 1349.1546417011705,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.25,
+          "good_requests": 3,
+          "goodput_requests_per_second": 0.744259880044996,
+          "output_tokens_per_second": 190.53052929151897,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing"
+          ],
+          "repeat": 2,
+          "ttft_p95_ms": 299.0792876604246
+        },
+        {
+          "artifact": "comparisons/r3-q4-batched-c4/raw.json",
+          "attempted": 12,
+          "duration_s": 3.927659415989183,
+          "e2e_p95_ms": 1317.168810449948,
+          "eligible": false,
+          "error_rate": 0.0,
+          "good_fraction": 0.0,
+          "good_requests": 0,
+          "goodput_requests_per_second": 0.0,
+          "output_tokens_per_second": 195.53630258100645,
+          "reasons": [
+            "TTFT p95 exceeds limit or is missing"
+          ],
+          "repeat": 3,
+          "ttft_p95_ms": 285.5393788027868
+        }
+      ],
+      "ttft_p95_ms": {
+        "max": 299.0792876604246,
+        "median": 298.1984105994343,
+        "min": 285.5393788027868,
+        "values": [
+          298.1984105994343,
+          299.0792876604246,
+          285.5393788027868
+        ]
+      },
+      "worst_e2e_p95_ms": 1349.1546417011705,
+      "worst_ttft_p95_ms": 299.0792876604246
+    }
+  ],
+  "input_validation": {
+    "counts": {
+      "comparison_cases": 27,
+      "comparison_measured_requests": 324,
+      "comparison_warmups": 108,
+      "paired_answers": 16,
+      "pilot_cases": 6,
+      "pilot_measured_requests": 24,
+      "pilot_warmups": 6,
+      "published_files": 11,
+      "server_sessions": 12,
+      "source_artifacts": 368
+    },
+    "file_sha256": {
+      "README.md": "8dad7de5578c995e4c0be57ae0bd729a207c8871fd239ded0438f157dc0d8125",
+      "answers.json": "21c7f4c2e04722e7a9de82b88f584fe495600525b92d85e874733e1a3e75cbde",
+      "f16-batched.json": "f6d3098be7076669355865a31a6c77a6cb8bdd2c783f268f98d142215b6cffe5",
+      "f16-serial.json": "bab3305ee9e79705788ca4908f300e84836a7fd1ff7c65e5f4938fd4a8fa1e44",
+      "manifest.json": "57defebbca06b1872465c95a050482a84a8ec81bcee61084be467ccd16bd0603",
+      "metadata.json": "4bab2868e04b538fee8637331c396133f0ebb0ca3dfbdd5b12594a3441ee75f0",
+      "pilot.json": "a3fe07a916396dbcaee14a82cacb310619ea02a4405a6a9b3452ce68e1a92041",
+      "q4-batched.json": "2a9d1565759ebb07b5709f330bd882d280a7b6c58612d92e7d4d91558c235dff",
+      "server-logs.log": "8083a08680febcf335c9cd0d5951d5ba202221956699ed402bbd6191d75dbab7",
+      "servers.json": "b93fbd2759ea3ebd4cf1a638a40c63fbddcc39991b121fb93fb86caa119cf27d",
+      "summary.json": "6c5ed3f9aea9d1b37738ffb70b9078f24519ae59a3b278b296b5e574c09c66cf",
+      "verification.json": "07b31d5d140be788653ac7443b7c3ed56f3903792e4b412e490b3dbdf322efd2"
+    },
+    "integrity_scope": "Published bytes, complete source mapping, logs, request journals, controls and recomputed summaries. Original JSON source bytes are represented as parsed values; original archive hashes are recorded, not independently rehashed here.",
+    "limits": [
+      "The Apple M4 / 16 GB host started on battery at 74%; power state and thermals were not controlled.",
+      "A frozen shared request count per case, four warmups and three repetitions; fixed 64-token outputs with EOS ignored.",
+      "Closed-loop local HTTP: wall-clock throughput includes client scheduling and synchronous journal writes; request latencies time the HTTP stream.",
+      "p95 means the median of three per-run p95 values, not a pooled percentile. Whiskers are observed min/max, not confidence intervals.",
+      "Profiles change slot count, batching and total context allocation together; ratios describe configured profiles, not an isolated causal toggle.",
+      "Eight paired toy tasks per format are a smoke check, not a general quality evaluation. Parsed responses are retained, not wire-level SSE frames.",
+      "Model/source hashes are recorded identities; model weights are not bundled. Unsigned checksums establish file integrity, not independent authenticity.",
+      "These are native Apple Metal results. CPU Kubernetes was verified separately; NVIDIA/vLLM, AWQ and GPU Kubernetes remain unverified."
+    ],
+    "paired_answers": {
+      "f16-batched": {
+        "count": 8,
+        "exact_matches": 8,
+        "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+      },
+      "q4-batched": {
+        "count": 8,
+        "exact_matches": 8,
+        "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+      }
+    },
+    "provenance": {
+      "host": {
+        "chip": "Apple M4",
+        "macos": "27.0.1",
+        "memory": "16 GB",
+        "python": "3.12.14"
+      },
+      "identities": {
+        "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+        "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+        "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+        "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+        "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44"
+      },
+      "original_archive_sha256": "2586e1d8a8346686a02d14dbcb3dcde73a4e908cd50b4b08b6e22eef71428c45",
+      "published_commit": "aed83343d50438d11d57a54fbd85e081cf01ca34",
+      "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "source_files": {
+        "configs/local-runtime-lock.json": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+        "configs/local-study.json": "879e91a8552874fc75f45b1481fd27574c0b7f056d4b88d32c4d644e5b52853d",
+        "scripts/local-inference.py": "2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13",
+        "scripts/local-study.py": "4e602cf09b78cfb7c3d24c1d52b1b6cb97460138c0cc6cceed4b81bd28647d8c",
+        "src/inference_lab/benchmark.py": "621f8cd764e4473a0a958cb414fba237ce90992475697e4bd995c8e9cfc3b464",
+        "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+        "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98"
+      }
+    },
+    "schema_version": 1,
+    "status": "pass"
+  },
+  "limits": [
+    "An observed operating point describes these saved runs, not production capacity or a guarantee.",
+    "Each cell contains three closed-loop runs of 12 measured requests and four excluded warmups; outputs are fixed at 64 tokens.",
+    "The Apple M4 / 16 GB host started on battery at 74%; power and thermals were not controlled.",
+    "Run-level p95 gates and per-request goodput answer different questions. All three runs must pass the p95 gates with zero errors.",
+    "Throughput and goodput use recorded wall-clock duration, including client scheduling and synchronous journal writes.",
+    "Observed min/max are repetition ranges, not confidence intervals. Profiles change batching, slot count and total context together.",
+    "Unsigned evidence hashes establish integrity, not independent authenticity. Eight paired toy answers do not establish general quality parity.",
+    "Native Apple Metal and GGUF Q4_K_M results do not validate NVIDIA/vLLM, AWQ or GPU Kubernetes."
+  ],
+  "policy": {
+    "all_repeats_required": true,
+    "e2e_ms": 1500.0,
+    "error_rate": 0,
+    "percentile": 95,
+    "ranking": "Highest minimum output tokens/s, then highest median, profile name, lower concurrency.",
+    "ttft_ms": 100.0
+  },
+  "ranking": [
+    {
+      "concurrency": 1,
+      "profile": "q4-batched"
+    }
+  ],
+  "schema_version": 1,
+  "selection_label": "observed operating point",
+  "winner": {
+    "concurrency": 1,
+    "e2e_p95_ms": {
+      "max": 875.9772016048373,
+      "median": 805.5944809515495,
+      "min": 797.7529206436884,
+      "values": [
+        875.9772016048373,
+        805.5944809515495,
+        797.7529206436884
+      ]
+    },
+    "eligible": true,
+    "goodput_requests_per_second": {
+      "max": 1.2603101906946717,
+      "median": 1.2426027223100824,
+      "min": 1.2173393865872904,
+      "values": [
+        1.2173393865872904,
+        1.2426027223100824,
+        1.2603101906946717
+      ]
+    },
+    "output_tokens_per_second": {
+      "max": 80.65985220445899,
+      "median": 79.52657422784527,
+      "min": 77.90972074158658,
+      "values": [
+        77.90972074158658,
+        79.52657422784527,
+        80.65985220445899
+      ]
+    },
+    "profile": "q4-batched",
+    "reasons": [],
+    "runs": [
+      {
+        "artifact": "comparisons/r1-q4-batched-c1/raw.json",
+        "attempted": 12,
+        "duration_s": 9.857563249999657,
+        "e2e_p95_ms": 875.9772016048373,
+        "eligible": true,
+        "error_rate": 0.0,
+        "good_fraction": 1.0,
+        "good_requests": 12,
+        "goodput_requests_per_second": 1.2173393865872904,
+        "output_tokens_per_second": 77.90972074158658,
+        "reasons": [],
+        "repeat": 1,
+        "ttft_p95_ms": 64.80235815179185
+      },
+      {
+        "artifact": "comparisons/r2-q4-batched-c1/raw.json",
+        "attempted": 12,
+        "duration_s": 9.65714929200476,
+        "e2e_p95_ms": 805.5944809515495,
+        "eligible": true,
+        "error_rate": 0.0,
+        "good_fraction": 1.0,
+        "good_requests": 12,
+        "goodput_requests_per_second": 1.2426027223100824,
+        "output_tokens_per_second": 79.52657422784527,
+        "reasons": [],
+        "repeat": 2,
+        "ttft_p95_ms": 67.3370831500506
+      },
+      {
+        "artifact": "comparisons/r3-q4-batched-c1/raw.json",
+        "attempted": 12,
+        "duration_s": 9.521465500001796,
+        "e2e_p95_ms": 797.7529206436884,
+        "eligible": true,
+        "error_rate": 0.0,
+        "good_fraction": 1.0,
+        "good_requests": 12,
+        "goodput_requests_per_second": 1.2603101906946717,
+        "output_tokens_per_second": 80.65985220445899,
+        "reasons": [],
+        "repeat": 3,
+        "ttft_p95_ms": 66.29628139780834
+      }
+    ],
+    "ttft_p95_ms": {
+      "max": 67.3370831500506,
+      "median": 66.29628139780834,
+      "min": 64.80235815179185,
+      "values": [
+        64.80235815179185,
+        67.3370831500506,
+        66.29628139780834
+      ]
+    },
+    "worst_e2e_p95_ms": 875.9772016048373,
+    "worst_ttft_p95_ms": 67.3370831500506
+  }
+}

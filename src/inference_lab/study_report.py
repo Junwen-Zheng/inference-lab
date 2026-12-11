@@ -437,7 +437,8 @@ def _validate_study(directory):
     validation = {'schema_version': 1, 'status': 'pass', 'counts': counts, 'file_sha256': hashes,
                   'provenance': provenance, 'paired_answers': answer_counts, 'limits': LIMITS,
                   'integrity_scope': 'Published bytes, complete source mapping, logs, request journals, controls and recomputed summaries. Original JSON source bytes are represented as parsed values; original archive hashes are recorded, not independently rehashed here.'}
-    return {'cells': cells, 'runs': runs, 'answers': paired, 'validation': validation}
+    return {'cells': cells, 'runs': runs, 'answers': paired, 'validation': validation,
+            'requests': {run['artifact']: sources[run['artifact']]['requests'] for run in runs}}
 
 
 def render_charts(cells):
