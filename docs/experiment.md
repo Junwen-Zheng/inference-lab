@@ -4,7 +4,10 @@ The original experiment below targets vLLM on NVIDIA GPUs and Kubernetes; that
 comparison remains pending. Day 18 completed a separate [native Metal smoke
 check](evidence/day18-metal-smoke/README.md) on an Apple M4, with real request
 records and server logs. Day 19 also verified [CPU Kubernetes serving](evidence/day19-kubernetes-cpu/README.md). Neither check completes the
-NVIDIA/AWQ experiment.
+NVIDIA/AWQ experiment. The [Day 20 local study](day20-study.md) collects
+repeated native Metal measurements and paired F16/Q4 answers separately; the
+[recorded results](evidence/day20-metal-study/README.md) include all 27 local
+comparison runs and paired answers.
 
 ## Questions and controls
 
@@ -116,7 +119,7 @@ together. Missing observations stay unavailable. EOS can produce different
 output lengths across profiles, so inspect usage before attributing a speed
 change to the runtime. TTFT is measured at the client; TPOT includes stream
 finalisation, and text chunk gaps are not individual token timings. Definitions
-are in the [README](../README.md#measurement-definitions).
+are in the [metric reference](benchmarking.md).
 
 Generated `results/` files are ignored by Git. To publish evidence through the
 GitHub website, copy the complete selected sweeps, their indexes, quality JSON,
@@ -124,7 +127,8 @@ reports and reviewed environment/manifest records into `docs/evidence/SESSION/`
 in your local checkout. Upload that folder under `docs` and add its real links
 below. Include failed attempts and explain exclusions. Artifacts contain prompt
 and answer text; review them and metadata before publishing. The [Day 18 Metal evidence](evidence/day18-metal-smoke/README.md) records the
-local compatibility run; repeated sweeps and quality comparisons remain pending.
+local compatibility run. [Day 20](evidence/day20-metal-study/README.md) adds
+repeated local measurements and paired toy answers.
 
 ## Recorded results
 
@@ -140,6 +144,15 @@ was Ready, its image matched the build, and namespace/VM cleanup completed.
 [Day 19 evidence](evidence/day19-kubernetes-cpu/README.md) retains responses,
 usage, timings, manifests, hashes and logs. This checks deployment and routing;
 it is separate from native Metal and does not establish comparative performance.
+
+On 2026-12-11, the native Metal study completed 27 timing runs: three profiles
+at concurrency 1, 2 and 4, with three repetitions. All 324 measured requests
+produced 64 output tokens; 108 warmups were excluded. At concurrency 4, median
+output throughput was 31.99 tokens/s for F16 serial, 99.25 for F16 batched and
+190.58 for Q4_K_M batched. F16 and Q4 each passed all eight toy answer checks.
+The session started on battery power at 74%; results describe this local,
+fixed-output workload. [Raw runs and limits](evidence/day20-metal-study/README.md)
+include the observed variation, prompts, answers and provenance.
 
 For the original NVIDIA/vLLM study, the concurrency-4 summary remains pending:
 
@@ -166,7 +179,6 @@ expected labels; production recording and alert rules are unchanged. The
 a test precision issue, with no evidence of a serving throughput regression.
 
 For the original NVIDIA study, a successful completion on the chosen hardware
-and matched sweeps and answer checks remain necessary. The next local step is
-repeated controlled measurement and paired answer checks, keeping CPU Kubernetes
-and native Metal results separate.
-Batching gains and quantisation tradeoffs remain open questions.
+and matched sweeps and answer checks remain necessary. The completed local study
+measures these particular Metal profiles; broader workloads and answer-quality
+evaluation remain future work. CPU Kubernetes and Metal results stay separate.

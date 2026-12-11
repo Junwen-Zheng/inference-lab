@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "started_at": "2026-12-11T04:49:51.554432+00:00",
+  "evidence": {
+    "comparison_cases": 27,
+    "repetitions": 3,
+    "measured_requests_per_case": 12,
+    "comparison_measured_requests": 324,
+    "comparison_warmups": 108,
+    "pilot_measured_requests": 24,
+    "pilot_warmups": 6,
+    "paired_answers": {
+      "q4-batched": {
+        "count": 8,
+        "exact_matches": 8,
+        "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+      },
+      "f16-batched": {
+        "count": 8,
+        "exact_matches": 8,
+        "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+      }
+    },
+    "scope": "Closed-loop native Apple Metal study plus eight paired toy answer checks; no general quality or GPU Kubernetes claim"
+  },
+  "finished_at": "2026-12-11T05:00:08.632318+00:00"
+}

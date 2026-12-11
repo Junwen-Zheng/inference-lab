@@ -1,0 +1,702 @@
+{
+  "files": {
+    "answer-summary.json": {
+      "q4-batched": {
+        "count": 8,
+        "exact_matches": 8,
+        "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+      },
+      "f16-batched": {
+        "count": 8,
+        "exact_matches": 8,
+        "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+      }
+    },
+    "answers/f16-batched/answers.json": {
+      "max_tokens": 64,
+      "ignore_eos": false,
+      "temperature": 0,
+      "cache_prompt": false,
+      "sampler_seed": 42,
+      "answers": [
+        {
+          "prompt": "Reply with only the integer: 7 + 8 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 7 + 8 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "15",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 0,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 41,
+            "output_tokens": 3,
+            "ttft_s": 0.06142679101321846,
+            "e2e_s": 0.1231768750003539,
+            "tpot_s": 0.03087504199356772,
+            "chunk_gaps_s": [
+              0.03105466699344106
+            ],
+            "text": "15"
+          }
+        },
+        {
+          "prompt": "Reply with only the integer: 9 * 6 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 9 * 6 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "54",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 1,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 41,
+            "output_tokens": 3,
+            "ttft_s": 0.060804124994319864,
+            "e2e_s": 0.12256350000097882,
+            "tpot_s": 0.030879687503329478,
+            "chunk_gaps_s": [
+              0.031148709007538855
+            ],
+            "text": "54"
+          }
+        },
+        {
+          "prompt": "Reply with only the integer: 18 - 11 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 18 - 11 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "7",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 2,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 43,
+            "output_tokens": 2,
+            "ttft_s": 0.061117125005694106,
+            "e2e_s": 0.09228500000608619,
+            "tpot_s": 0.031167875000392087,
+            "chunk_gaps_s": [],
+            "text": "7"
+          }
+        },
+        {
+          "prompt": "Reply with only the integer: 24 / 3 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 24 / 3 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "8",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 3,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 42,
+            "output_tokens": 2,
+            "ttft_s": 0.060887500003445894,
+            "e2e_s": 0.09219583400408737,
+            "tpot_s": 0.03130833400064148,
+            "chunk_gaps_s": [],
+            "text": "8"
+          }
+        },
+        {
+          "prompt": "Copy this word exactly and output nothing else: planet",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: planet<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "planet",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 4,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 2,
+            "ttft_s": 0.06079050000698771,
+            "e2e_s": 0.09329716699721757,
+            "tpot_s": 0.03250666699022986,
+            "chunk_gaps_s": [],
+            "text": "planet"
+          }
+        },
+        {
+          "prompt": "Copy this word exactly and output nothing else: queue",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: queue<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "queue",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 5,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 2,
+            "ttft_s": 0.06077387499681208,
+            "e2e_s": 0.09210612499737181,
+            "tpot_s": 0.031332250000559725,
+            "chunk_gaps_s": [],
+            "text": "queue"
+          }
+        },
+        {
+          "prompt": "Output only the uppercase form of this word: metal",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the uppercase form of this word: metal<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "METAL",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 6,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 3,
+            "ttft_s": 0.06084570800885558,
+            "e2e_s": 0.12395166700298432,
+            "tpot_s": 0.03155297949706437,
+            "chunk_gaps_s": [
+              0.03242466699157376
+            ],
+            "text": "METAL"
+          }
+        },
+        {
+          "prompt": "Output only the lowercase form of this word: TOKEN",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the lowercase form of this word: TOKEN<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "token",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 7,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 2,
+            "ttft_s": 0.06079258299723733,
+            "e2e_s": 0.09192954200261738,
+            "tpot_s": 0.03113695900538005,
+            "chunk_gaps_s": [],
+            "text": "token"
+          }
+        }
+      ]
+    },
+    "answers/f16-batched/answers.jsonl": [
+      {
+        "prompt": "Reply with only the integer: 7 + 8 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 7 + 8 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "15",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 0,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 41,
+          "output_tokens": 3,
+          "ttft_s": 0.06142679101321846,
+          "e2e_s": 0.1231768750003539,
+          "tpot_s": 0.03087504199356772,
+          "chunk_gaps_s": [
+            0.03105466699344106
+          ],
+          "text": "15"
+        }
+      },
+      {
+        "prompt": "Reply with only the integer: 9 * 6 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 9 * 6 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "54",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 1,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 41,
+          "output_tokens": 3,
+          "ttft_s": 0.060804124994319864,
+          "e2e_s": 0.12256350000097882,
+          "tpot_s": 0.030879687503329478,
+          "chunk_gaps_s": [
+            0.031148709007538855
+          ],
+          "text": "54"
+        }
+      },
+      {
+        "prompt": "Reply with only the integer: 18 - 11 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 18 - 11 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "7",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 2,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 43,
+          "output_tokens": 2,
+          "ttft_s": 0.061117125005694106,
+          "e2e_s": 0.09228500000608619,
+          "tpot_s": 0.031167875000392087,
+          "chunk_gaps_s": [],
+          "text": "7"
+        }
+      },
+      {
+        "prompt": "Reply with only the integer: 24 / 3 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 24 / 3 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "8",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 3,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 42,
+          "output_tokens": 2,
+          "ttft_s": 0.060887500003445894,
+          "e2e_s": 0.09219583400408737,
+          "tpot_s": 0.03130833400064148,
+          "chunk_gaps_s": [],
+          "text": "8"
+        }
+      },
+      {
+        "prompt": "Copy this word exactly and output nothing else: planet",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: planet<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "planet",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 4,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 2,
+          "ttft_s": 0.06079050000698771,
+          "e2e_s": 0.09329716699721757,
+          "tpot_s": 0.03250666699022986,
+          "chunk_gaps_s": [],
+          "text": "planet"
+        }
+      },
+      {
+        "prompt": "Copy this word exactly and output nothing else: queue",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: queue<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "queue",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 5,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 2,
+          "ttft_s": 0.06077387499681208,
+          "e2e_s": 0.09210612499737181,
+          "tpot_s": 0.031332250000559725,
+          "chunk_gaps_s": [],
+          "text": "queue"
+        }
+      },
+      {
+        "prompt": "Output only the uppercase form of this word: metal",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the uppercase form of this word: metal<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "METAL",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 6,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 3,
+          "ttft_s": 0.06084570800885558,
+          "e2e_s": 0.12395166700298432,
+          "tpot_s": 0.03155297949706437,
+          "chunk_gaps_s": [
+            0.03242466699157376
+          ],
+          "text": "METAL"
+        }
+      },
+      {
+        "prompt": "Output only the lowercase form of this word: TOKEN",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the lowercase form of this word: TOKEN<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "token",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 7,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 2,
+          "ttft_s": 0.06079258299723733,
+          "e2e_s": 0.09192954200261738,
+          "tpot_s": 0.03113695900538005,
+          "chunk_gaps_s": [],
+          "text": "token"
+        }
+      }
+    ],
+    "answers/q4-batched/answers.json": {
+      "max_tokens": 64,
+      "ignore_eos": false,
+      "temperature": 0,
+      "cache_prompt": false,
+      "sampler_seed": 42,
+      "answers": [
+        {
+          "prompt": "Reply with only the integer: 7 + 8 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 7 + 8 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "15",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 0,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 41,
+            "output_tokens": 3,
+            "ttft_s": 0.06608304200926796,
+            "e2e_s": 0.09004033400560729,
+            "tpot_s": 0.011978645998169668,
+            "chunk_gaps_s": [
+              0.012226499995449558
+            ],
+            "text": "15"
+          }
+        },
+        {
+          "prompt": "Reply with only the integer: 9 * 6 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 9 * 6 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "54",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 1,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 41,
+            "output_tokens": 3,
+            "ttft_s": 0.06672512499790173,
+            "e2e_s": 0.09056158299790695,
+            "tpot_s": 0.011918229000002611,
+            "chunk_gaps_s": [
+              0.012134707998484373
+            ],
+            "text": "54"
+          }
+        },
+        {
+          "prompt": "Reply with only the integer: 18 - 11 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 18 - 11 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "7",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 2,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 43,
+            "output_tokens": 2,
+            "ttft_s": 0.06686833400453907,
+            "e2e_s": 0.07906137499958277,
+            "tpot_s": 0.012193040995043702,
+            "chunk_gaps_s": [],
+            "text": "7"
+          }
+        },
+        {
+          "prompt": "Reply with only the integer: 24 / 3 =",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 24 / 3 =<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "8",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 3,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 42,
+            "output_tokens": 2,
+            "ttft_s": 0.06680216600943822,
+            "e2e_s": 0.07890729101200122,
+            "tpot_s": 0.012105125002563,
+            "chunk_gaps_s": [],
+            "text": "8"
+          }
+        },
+        {
+          "prompt": "Copy this word exactly and output nothing else: planet",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: planet<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "planet",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 4,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 2,
+            "ttft_s": 0.06676958399475552,
+            "e2e_s": 0.0788574170001084,
+            "tpot_s": 0.012087833005352877,
+            "chunk_gaps_s": [],
+            "text": "planet"
+          }
+        },
+        {
+          "prompt": "Copy this word exactly and output nothing else: queue",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: queue<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "queue",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 5,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 2,
+            "ttft_s": 0.06656654199468903,
+            "e2e_s": 0.07884550000017043,
+            "tpot_s": 0.0122789580054814,
+            "chunk_gaps_s": [],
+            "text": "queue"
+          }
+        },
+        {
+          "prompt": "Output only the uppercase form of this word: metal",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the uppercase form of this word: metal<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "METAL",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 6,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 3,
+            "ttft_s": 0.06646983300743159,
+            "e2e_s": 0.09023666700522881,
+            "tpot_s": 0.01188341699889861,
+            "chunk_gaps_s": [
+              0.012067458999808878
+            ],
+            "text": "METAL"
+          }
+        },
+        {
+          "prompt": "Output only the lowercase form of this word: TOKEN",
+          "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the lowercase form of this word: TOKEN<|im_end|>\n<|im_start|>assistant\n",
+          "expected": "token",
+          "exact_match": true,
+          "hit_token_ceiling": false,
+          "request": {
+            "request_id": 7,
+            "success": true,
+            "status_code": 200,
+            "error": null,
+            "prompt_tokens": 39,
+            "output_tokens": 2,
+            "ttft_s": 0.06665833399165422,
+            "e2e_s": 0.07881500000075903,
+            "tpot_s": 0.01215666600910481,
+            "chunk_gaps_s": [],
+            "text": "token"
+          }
+        }
+      ]
+    },
+    "answers/q4-batched/answers.jsonl": [
+      {
+        "prompt": "Reply with only the integer: 7 + 8 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 7 + 8 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "15",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 0,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 41,
+          "output_tokens": 3,
+          "ttft_s": 0.06608304200926796,
+          "e2e_s": 0.09004033400560729,
+          "tpot_s": 0.011978645998169668,
+          "chunk_gaps_s": [
+            0.012226499995449558
+          ],
+          "text": "15"
+        }
+      },
+      {
+        "prompt": "Reply with only the integer: 9 * 6 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 9 * 6 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "54",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 1,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 41,
+          "output_tokens": 3,
+          "ttft_s": 0.06672512499790173,
+          "e2e_s": 0.09056158299790695,
+          "tpot_s": 0.011918229000002611,
+          "chunk_gaps_s": [
+            0.012134707998484373
+          ],
+          "text": "54"
+        }
+      },
+      {
+        "prompt": "Reply with only the integer: 18 - 11 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 18 - 11 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "7",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 2,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 43,
+          "output_tokens": 2,
+          "ttft_s": 0.06686833400453907,
+          "e2e_s": 0.07906137499958277,
+          "tpot_s": 0.012193040995043702,
+          "chunk_gaps_s": [],
+          "text": "7"
+        }
+      },
+      {
+        "prompt": "Reply with only the integer: 24 / 3 =",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nReply with only the integer: 24 / 3 =<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "8",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 3,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 42,
+          "output_tokens": 2,
+          "ttft_s": 0.06680216600943822,
+          "e2e_s": 0.07890729101200122,
+          "tpot_s": 0.012105125002563,
+          "chunk_gaps_s": [],
+          "text": "8"
+        }
+      },
+      {
+        "prompt": "Copy this word exactly and output nothing else: planet",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: planet<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "planet",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 4,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 2,
+          "ttft_s": 0.06676958399475552,
+          "e2e_s": 0.0788574170001084,
+          "tpot_s": 0.012087833005352877,
+          "chunk_gaps_s": [],
+          "text": "planet"
+        }
+      },
+      {
+        "prompt": "Copy this word exactly and output nothing else: queue",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCopy this word exactly and output nothing else: queue<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "queue",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 5,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 2,
+          "ttft_s": 0.06656654199468903,
+          "e2e_s": 0.07884550000017043,
+          "tpot_s": 0.0122789580054814,
+          "chunk_gaps_s": [],
+          "text": "queue"
+        }
+      },
+      {
+        "prompt": "Output only the uppercase form of this word: metal",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the uppercase form of this word: metal<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "METAL",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 6,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 3,
+          "ttft_s": 0.06646983300743159,
+          "e2e_s": 0.09023666700522881,
+          "tpot_s": 0.01188341699889861,
+          "chunk_gaps_s": [
+            0.012067458999808878
+          ],
+          "text": "METAL"
+        }
+      },
+      {
+        "prompt": "Output only the lowercase form of this word: TOKEN",
+        "formatted_prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nOutput only the lowercase form of this word: TOKEN<|im_end|>\n<|im_start|>assistant\n",
+        "expected": "token",
+        "exact_match": true,
+        "hit_token_ceiling": false,
+        "request": {
+          "request_id": 7,
+          "success": true,
+          "status_code": 200,
+          "error": null,
+          "prompt_tokens": 39,
+          "output_tokens": 2,
+          "ttft_s": 0.06665833399165422,
+          "e2e_s": 0.07881500000075903,
+          "tpot_s": 0.01215666600910481,
+          "chunk_gaps_s": [],
+          "text": "token"
+        }
+      }
+    ]
+  }
+}

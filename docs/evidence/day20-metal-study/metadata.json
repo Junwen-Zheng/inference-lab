@@ -1,0 +1,1983 @@
+{
+  "files": {
+    "checksums.json": {
+      "answer-summary.json": "f04191f937d1b4f1479f82482504a8854db8731ba84038f857584854217a0378",
+      "answers/f16-batched/answers.json": "f8b126af37de917fbc31f13808dfacfdf14c8c96ea2755fc4e8c9d2b6ffa5d2d",
+      "answers/f16-batched/answers.jsonl": "34b4b397ab1167fb661b8cb4d8d55ff12e6256082c732066c7d397dbbb700dd0",
+      "answers/q4-batched/answers.json": "44566ea9b326bd0935cc1d10cf276f8d66cfb51c0c352f933ee68f64d644ab93",
+      "answers/q4-batched/answers.jsonl": "2c4aa50648ae74518209bc3fe328961aeb1cdd28687317d36bedb2356b32526b",
+      "comparisons/r1-f16-batched-c1/process-rss-after.json": "5145e602b264fc379862408950b7cf670c62069cc07e65a1577acfee4e378c82",
+      "comparisons/r1-f16-batched-c1/process-rss-before.json": "28ab576de4382477e13a9c47a256cf448715251183b8543c7298764b80622016",
+      "comparisons/r1-f16-batched-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-f16-batched-c1/raw.json": "2757517a2aecce450f2b55f7bf341edb53095773c03fbda399eca69c153b20c1",
+      "comparisons/r1-f16-batched-c1/requests.jsonl": "9af7e1f4ca886f86ec7b07495410558b252a42d73203568d8f19d07c9b28344a",
+      "comparisons/r1-f16-batched-c1/vm-stat-after.json": "a942b0a0a7f78fab8e83affc41ff3af1e5a1c8e5a569d448327d9e8859347c08",
+      "comparisons/r1-f16-batched-c1/vm-stat-before.json": "dff920f3e273f2e1de5c3b97fd31239a589b4662d0a0dd87ce51e302e3345731",
+      "comparisons/r1-f16-batched-c1/warmups.json": "3fc2bbfdc90aec06cada19020bb0eea593d0bd29ced658dc50e73e5101c563a0",
+      "comparisons/r1-f16-batched-c2/process-rss-after.json": "736c22750b597dabf96287da2d6e06f1691f099f17eb872a7d40740113109c6a",
+      "comparisons/r1-f16-batched-c2/process-rss-before.json": "5145e602b264fc379862408950b7cf670c62069cc07e65a1577acfee4e378c82",
+      "comparisons/r1-f16-batched-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-f16-batched-c2/raw.json": "dc52353a7819a59a904ab497ea03a0720bba3ba1c7999493b43716a52929c728",
+      "comparisons/r1-f16-batched-c2/requests.jsonl": "49801489429d277261bfb7a7013c22a66c75ad3daada548d570483184328cf05",
+      "comparisons/r1-f16-batched-c2/vm-stat-after.json": "1f6205056232e30e040ecb1f007a79ea71673cd951bb47861904fc55a2a3ad97",
+      "comparisons/r1-f16-batched-c2/vm-stat-before.json": "71b2a64a0a74753f18f014f9bb73041023cfe82c6b5a395ddcc7e844e65323c2",
+      "comparisons/r1-f16-batched-c2/warmups.json": "e4c85dadb1fa1218fc929da9ac47e8e94b3acef3eb5b6407b44175899a9d7aa2",
+      "comparisons/r1-f16-batched-c4/process-rss-after.json": "1c44809bfb72e788a7de225949e65bf5512655bfb843d98713884bbcbe6b1fe1",
+      "comparisons/r1-f16-batched-c4/process-rss-before.json": "736c22750b597dabf96287da2d6e06f1691f099f17eb872a7d40740113109c6a",
+      "comparisons/r1-f16-batched-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-f16-batched-c4/raw.json": "47c373d2ea6db219a7f55214195c546d9b5d251a4d232109ee50d5df833a0cd5",
+      "comparisons/r1-f16-batched-c4/requests.jsonl": "d55f43490bc61ee37798032b4191832405ad7faced677df047ae82cc96f390e8",
+      "comparisons/r1-f16-batched-c4/vm-stat-after.json": "e75909a984ce4c65ce2549bc6c4d92aee59d6000268c7bfddb7e47e7e68f525a",
+      "comparisons/r1-f16-batched-c4/vm-stat-before.json": "ee8dfb6559d51987be562abbd191cfdae0bf055f209ebab9f7ffb453906b2a66",
+      "comparisons/r1-f16-batched-c4/warmups.json": "925f1bd36f1944928628986513436841a1d2629f4e4651ecdbd3ebf1059a9756",
+      "comparisons/r1-f16-serial-c1/process-rss-after.json": "3ba0ea97be9a4e22df8b9fe70ec11d5400608f9c6a170a23349125670e749a87",
+      "comparisons/r1-f16-serial-c1/process-rss-before.json": "598f4d6d5b9e7f70fd130d3b25b03d0f3203c2fda873a29bb3ca24d0b95e8a91",
+      "comparisons/r1-f16-serial-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-f16-serial-c1/raw.json": "fb689686745a301e17fb5bde9b1dc7afa14f572729f78e0d991bbcd5cd6cd9be",
+      "comparisons/r1-f16-serial-c1/requests.jsonl": "43f24219452556a22f6456b2639bf99b34a7a02f0ed46ce6f3f41078006a14ac",
+      "comparisons/r1-f16-serial-c1/vm-stat-after.json": "f876a067ac3f5e0af3b2c2f81818472623da80fb6f17dd72e4063d1995ca531f",
+      "comparisons/r1-f16-serial-c1/vm-stat-before.json": "17a353bb0cc7348ab575d2ba2c4b3341c0012863de76a26b318da96d69cb7696",
+      "comparisons/r1-f16-serial-c1/warmups.json": "150636bb5e1b0453eb20d9cdae80f34637ee292b46564be4e0ad6d0b6950a489",
+      "comparisons/r1-f16-serial-c2/process-rss-after.json": "d42d8537d3d0fcb8f95ee35d5d366bc8a2e5564bc4e47371c7bfa89a9b0bb2e1",
+      "comparisons/r1-f16-serial-c2/process-rss-before.json": "3ba0ea97be9a4e22df8b9fe70ec11d5400608f9c6a170a23349125670e749a87",
+      "comparisons/r1-f16-serial-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-f16-serial-c2/raw.json": "97a2fb8a8a7fd2cbf5c46bfbff471acd1b096a6dfd093b2111ec288978786da3",
+      "comparisons/r1-f16-serial-c2/requests.jsonl": "2dcd037264067fa33289f0df9e67f6762b841880644cd5856b6b6d06199e0735",
+      "comparisons/r1-f16-serial-c2/vm-stat-after.json": "8fa3ed0bce5963afa948d1fa18b7c2afde2b5db534bd3f5e9f46ab03c8df28b6",
+      "comparisons/r1-f16-serial-c2/vm-stat-before.json": "65680369c7db974863272448b1c127fde79172cf37dba8677afee1036aca37b8",
+      "comparisons/r1-f16-serial-c2/warmups.json": "d8116fd328c7f0d14cafd92fe1362136b08ce579dff502028fc752b5c49df6a7",
+      "comparisons/r1-f16-serial-c4/process-rss-after.json": "51bf00b59e92343069f6ff2ee1cce09a31c9ca425497bc2c4c8d022278056f77",
+      "comparisons/r1-f16-serial-c4/process-rss-before.json": "d42d8537d3d0fcb8f95ee35d5d366bc8a2e5564bc4e47371c7bfa89a9b0bb2e1",
+      "comparisons/r1-f16-serial-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-f16-serial-c4/raw.json": "64772f079d7ab11f54c8fe706cedef9706c5956785fdd1a770dc312afd178909",
+      "comparisons/r1-f16-serial-c4/requests.jsonl": "fdd4881c7822cef58feef1156e5fd94742e693f3ba4be2d9c61320f15955e292",
+      "comparisons/r1-f16-serial-c4/vm-stat-after.json": "a5293499d12c4878bf8e75f71cdf71c4add9117c7759e44ddd1574cecedb4c4c",
+      "comparisons/r1-f16-serial-c4/vm-stat-before.json": "2a73c6bdf2e036ffedcd46ea399424fcd1d2e2802bebb55c208fceba89969f45",
+      "comparisons/r1-f16-serial-c4/warmups.json": "27f55de92dee7f01663837e9a79e0916f23aa93268de9e8c2de533641049b81d",
+      "comparisons/r1-q4-batched-c1/process-rss-after.json": "9f8749bcf9cb894c23c261357abd437ef0acaa4f6af0f6fa2b173b28ce1883d3",
+      "comparisons/r1-q4-batched-c1/process-rss-before.json": "3c78b5d32d01c4db8f58ae655c08c6c10c8db6b0c13a58811a75b67958ed1cff",
+      "comparisons/r1-q4-batched-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-q4-batched-c1/raw.json": "19b64909d9ec00b560fabb02d5d642ced2b9375b24519631cbdd830a0127f98c",
+      "comparisons/r1-q4-batched-c1/requests.jsonl": "3ac57cb645c7b058ecbcce3da5cb11d88efe9f38d8f64f7a415fd910fa821487",
+      "comparisons/r1-q4-batched-c1/vm-stat-after.json": "869a627aacc7462fb02b92d783b98d1f590b7f4571fd93bdf27936928cec8675",
+      "comparisons/r1-q4-batched-c1/vm-stat-before.json": "fd92d7282c2dbe5e755d1a469e08c29ae04b570b2f062c8fc27e9eeb294be87a",
+      "comparisons/r1-q4-batched-c1/warmups.json": "47d85a9b15bf62711d4b7bfa8d49717a418a2d48482834347e66ac24257bf373",
+      "comparisons/r1-q4-batched-c2/process-rss-after.json": "49ca42490acf482c729024a56dbe03887a7b93ae9228bf155724a1f11e04ec89",
+      "comparisons/r1-q4-batched-c2/process-rss-before.json": "9f8749bcf9cb894c23c261357abd437ef0acaa4f6af0f6fa2b173b28ce1883d3",
+      "comparisons/r1-q4-batched-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-q4-batched-c2/raw.json": "100b86168758ac49c3012c2ed4c60b102a651dfac33ce2d6255b7667099aef93",
+      "comparisons/r1-q4-batched-c2/requests.jsonl": "80ce1a18c802400ab338254dbe3e7912a0610f57e765385982ec01e194e97eff",
+      "comparisons/r1-q4-batched-c2/vm-stat-after.json": "ed6027324d87abd4cfd42e30bc33b43f588b74ad8540e16600d4d1234aa48092",
+      "comparisons/r1-q4-batched-c2/vm-stat-before.json": "0469a1fc1991f1199c428c244bf174fd4f2418e22c4b3e686853f482f605bf1d",
+      "comparisons/r1-q4-batched-c2/warmups.json": "09b983fdfef962f50ead07684a96b7ceb1a28d80d380db5b4c2ba7f534ffa802",
+      "comparisons/r1-q4-batched-c4/process-rss-after.json": "6dcb5d743dd7e0d1b4a848c1d951a06de57dc3fe65315f3aff434605af150c4b",
+      "comparisons/r1-q4-batched-c4/process-rss-before.json": "49ca42490acf482c729024a56dbe03887a7b93ae9228bf155724a1f11e04ec89",
+      "comparisons/r1-q4-batched-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r1-q4-batched-c4/raw.json": "53134faa7324272c88759e45f61f3739528381316337a4138458f1c82691227b",
+      "comparisons/r1-q4-batched-c4/requests.jsonl": "5d285175670b3ab7a41648e5269e6b37da729f6367daf69b05c2b73a9bdf25d8",
+      "comparisons/r1-q4-batched-c4/vm-stat-after.json": "6b5244fc577ebff768bdac5e51b20d525c6781cccd5d84b7e78d7e4c4541d436",
+      "comparisons/r1-q4-batched-c4/vm-stat-before.json": "865ad643b082817e9540dce59d82299ff06be6fe4441df3f0bb8e5efbb1d18cc",
+      "comparisons/r1-q4-batched-c4/warmups.json": "8781166076d15551b6293bae228ae0e790e0c95c5cce14e87792c01a268012a4",
+      "comparisons/r2-f16-batched-c1/process-rss-after.json": "2ae635cb8d035549f5017b8087ca29a613b5d3934514b61572f1edee8587adb3",
+      "comparisons/r2-f16-batched-c1/process-rss-before.json": "d7f70a63045b4de5d667df282a4df4a41639a3f9c11b423c54d852fbc1a4aa61",
+      "comparisons/r2-f16-batched-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-f16-batched-c1/raw.json": "a1e3bbf12df923f97dd29a0e7dc05a83f14cf90f3c116592875f860423279b4e",
+      "comparisons/r2-f16-batched-c1/requests.jsonl": "3dc5a5eeb9e095238f15f8cf8481a8ff2c58243885139e0cb0407dd8f12cba7c",
+      "comparisons/r2-f16-batched-c1/vm-stat-after.json": "ab9fab7bc9e4e0913eff00abd2e515e5213170b18adb0766f5c91c0fe2cd12f4",
+      "comparisons/r2-f16-batched-c1/vm-stat-before.json": "6450d85df2e6c108d38d7faa56ff55c88f02460bbdc774eeb44417980bb70e44",
+      "comparisons/r2-f16-batched-c1/warmups.json": "52324ed2637d4152525180462ac0e0abc0653fb823d6e28fa1cc9aae5b9ecd9c",
+      "comparisons/r2-f16-batched-c2/process-rss-after.json": "2bbb04f6b00472403ce6df6a5b8922dc5efa53962f14759d68d30420b16ca478",
+      "comparisons/r2-f16-batched-c2/process-rss-before.json": "9392187e7b2597f34f744de45851b5cf56b2eef2de8f07b40133829638fc71aa",
+      "comparisons/r2-f16-batched-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-f16-batched-c2/raw.json": "3a1ff437dd5a008e8776d58877e140a973fa1129d7edc96a8c8a8d567d14fd4f",
+      "comparisons/r2-f16-batched-c2/requests.jsonl": "b404d60c5a62aa4fd413c5aa991ed82bb5f0b46dee4d5768c5183e91db1130bc",
+      "comparisons/r2-f16-batched-c2/vm-stat-after.json": "374b1666cd9cae73e2b1affb001faafcdc4370bcd1c43bac6091a00705ecb12b",
+      "comparisons/r2-f16-batched-c2/vm-stat-before.json": "63fe6e6fea25b1456b3fa312d5ddab3d469180e11ff5cd8b3c67a47cd86d4368",
+      "comparisons/r2-f16-batched-c2/warmups.json": "3574454399bb0c8d8dc765333d0dc332b84ff05df46d4c1d8929a2719c1c6a7c",
+      "comparisons/r2-f16-batched-c4/process-rss-after.json": "d7f70a63045b4de5d667df282a4df4a41639a3f9c11b423c54d852fbc1a4aa61",
+      "comparisons/r2-f16-batched-c4/process-rss-before.json": "2bbb04f6b00472403ce6df6a5b8922dc5efa53962f14759d68d30420b16ca478",
+      "comparisons/r2-f16-batched-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-f16-batched-c4/raw.json": "2b159d37888c0aa2700d44539b34c57c30f04d4c6ed64ccc26418483a4e7b8cc",
+      "comparisons/r2-f16-batched-c4/requests.jsonl": "34a85f4f82716b713d347118853714a82f9c7cf98314be21cf2ff88d8a967e2f",
+      "comparisons/r2-f16-batched-c4/vm-stat-after.json": "8e427eb627e9d01580686e75aafabdaae571544a5056ffe706ec8c6abc4036a5",
+      "comparisons/r2-f16-batched-c4/vm-stat-before.json": "c0bec27a55dd2d629dd9baf131e37b9f8b57ec107a16557a9deed5a899772b3c",
+      "comparisons/r2-f16-batched-c4/warmups.json": "1e09367623639047e1e883be226b38ddad706834a40bba64117d763fd3e1fe8b",
+      "comparisons/r2-f16-serial-c1/process-rss-after.json": "3c38168e095f559c578b96939a662e36b1956a61eb50bf0655c8957f70932785",
+      "comparisons/r2-f16-serial-c1/process-rss-before.json": "53b52bca1432511d91dd0b08b912be832095868439ffe43ccee47d5beb368c86",
+      "comparisons/r2-f16-serial-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-f16-serial-c1/raw.json": "7cf5f8082f9e1e534c50d478952c7fc18826019a7f019429f21dc0b4f8ed9e39",
+      "comparisons/r2-f16-serial-c1/requests.jsonl": "625211a4fd8d4b8ea4aed2b33818ecdb21f842b279e8c33aafacb98518289520",
+      "comparisons/r2-f16-serial-c1/vm-stat-after.json": "4082bf54fcfed1b6da88db92c45a21832168de18661fddfa8c7b91f090d75ee3",
+      "comparisons/r2-f16-serial-c1/vm-stat-before.json": "63dc5bccfb9ba86090a91c37dd93042478801360047fa9ec2930297b97b336e7",
+      "comparisons/r2-f16-serial-c1/warmups.json": "876764bcfe36c60fd58d78b482f45d103513372b9d5b2adb3c9e72321544e2e0",
+      "comparisons/r2-f16-serial-c2/process-rss-after.json": "6b7eb6eb79908817d8ff0f9ff55206abdf9f9b195595812d78a0bb3669fcb8c2",
+      "comparisons/r2-f16-serial-c2/process-rss-before.json": "57b9298a398179d870e339c2b292cd33e8bce6e94fbb015cddd3a951614b65cd",
+      "comparisons/r2-f16-serial-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-f16-serial-c2/raw.json": "69f434e4804ab67c59522f88c374e586111ade0223557c403682c4eda516a29b",
+      "comparisons/r2-f16-serial-c2/requests.jsonl": "8d4447434cc7a11afe5d41b0c80e9ff63240bc983922ccb8e99973a4fc7f212e",
+      "comparisons/r2-f16-serial-c2/vm-stat-after.json": "d37af987aaf3d822e9c4136a123dedf899f2c4449f029fc5349527a6ecf9c635",
+      "comparisons/r2-f16-serial-c2/vm-stat-before.json": "21aad7233d02af33b06d1f331ade56a9ef39fed2170782711b309ee2465403cb",
+      "comparisons/r2-f16-serial-c2/warmups.json": "fa0c4274475ac18766b5e60378f97f80117a5d893bcfc93cfec6ebd6a00c48c3",
+      "comparisons/r2-f16-serial-c4/process-rss-after.json": "53b52bca1432511d91dd0b08b912be832095868439ffe43ccee47d5beb368c86",
+      "comparisons/r2-f16-serial-c4/process-rss-before.json": "6b7eb6eb79908817d8ff0f9ff55206abdf9f9b195595812d78a0bb3669fcb8c2",
+      "comparisons/r2-f16-serial-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-f16-serial-c4/raw.json": "1d0af521d048d5f0b06a2df1107ceebbc1536948cc776f4d916b8a71912450e6",
+      "comparisons/r2-f16-serial-c4/requests.jsonl": "114ad888202d2fb7de0c3d9e804ca6025f94d72a53c02391e3e7fdaffb1ce852",
+      "comparisons/r2-f16-serial-c4/vm-stat-after.json": "bf9e4d8ff42249c880b30de5652b3be6a63e18f0481a4280b1f6f70e52ccf8a1",
+      "comparisons/r2-f16-serial-c4/vm-stat-before.json": "0d1d199c4da01731110a06f3f22bb23f44e84cdfbb329c33c6c57416e8bb35c0",
+      "comparisons/r2-f16-serial-c4/warmups.json": "53e2906e5952901f07001a2d42f2eb7f5a5944176b7b4649983313c954e41d6f",
+      "comparisons/r2-q4-batched-c1/process-rss-after.json": "1317dfd500551cbe4e3069c38199f6c884cc31cf0fa626713687828d3abbce28",
+      "comparisons/r2-q4-batched-c1/process-rss-before.json": "3fad3b67b24a3950b18abd0772f09e54ab0b299021b24fc53f27c3fa3de8dce3",
+      "comparisons/r2-q4-batched-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-q4-batched-c1/raw.json": "e11622cbe24cff4b35ecca83a057021148fc0da5466c460aa6f58ea5139a9810",
+      "comparisons/r2-q4-batched-c1/requests.jsonl": "96ef94f3d94e0da6df58eed9a2be3e851d22bdd1fe6a9db77eea5026a1d84996",
+      "comparisons/r2-q4-batched-c1/vm-stat-after.json": "b00eb8407593a50a9d219693cdcf6935e7c882522268717d269a203205cc1e84",
+      "comparisons/r2-q4-batched-c1/vm-stat-before.json": "8b4f35528cc983ba0394fda106c1cb01f710e2f63fed9a5ff9d9149ff4ca88ae",
+      "comparisons/r2-q4-batched-c1/warmups.json": "4784a31d7db111a580c74f0889d002e802f5eda909471af3a440e4143c0d9308",
+      "comparisons/r2-q4-batched-c2/process-rss-after.json": "56b4156e8ad2719af769893bb1b36d958915136cc87370889159893b1f21f4ce",
+      "comparisons/r2-q4-batched-c2/process-rss-before.json": "9234ddc43b6ee6070f1967d0070c7579eaef9e39ff432d9600180067a7fe298d",
+      "comparisons/r2-q4-batched-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-q4-batched-c2/raw.json": "9672d87e78e137b9a77688196b0eea90a96478cdbfcbddfe19c57c7f6e35bfea",
+      "comparisons/r2-q4-batched-c2/requests.jsonl": "b681a4b37612a8148581276a60f9f244261f0944d8d93d5a5e0bad214d4a1912",
+      "comparisons/r2-q4-batched-c2/vm-stat-after.json": "3e13d8059f31cc455bbc38dbd196af05622587f349857f1e6d40d869caf3949c",
+      "comparisons/r2-q4-batched-c2/vm-stat-before.json": "891e2993ee439e7ed9cd6e0d01a94a0515a3656d5a2422bb8ecf858196f0b42c",
+      "comparisons/r2-q4-batched-c2/warmups.json": "e28d6b51ca538aa38940f92619c1debbf96206f62238a6059630326352b6b7ab",
+      "comparisons/r2-q4-batched-c4/process-rss-after.json": "3fad3b67b24a3950b18abd0772f09e54ab0b299021b24fc53f27c3fa3de8dce3",
+      "comparisons/r2-q4-batched-c4/process-rss-before.json": "56b4156e8ad2719af769893bb1b36d958915136cc87370889159893b1f21f4ce",
+      "comparisons/r2-q4-batched-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r2-q4-batched-c4/raw.json": "2c63a2744510b8573d2f5407f7c65f4ce7e684304cfb1ec31506d31d5286af61",
+      "comparisons/r2-q4-batched-c4/requests.jsonl": "1ef855afa0e2cce96ddc565c30a96f05c3fd61515cca0e2c382283f187333cd9",
+      "comparisons/r2-q4-batched-c4/vm-stat-after.json": "0011801e055cdff3b3c7b748a067bb47b157e87d0f593ba417ca3af0817ee02f",
+      "comparisons/r2-q4-batched-c4/vm-stat-before.json": "8fbb4c2412b4c1f17e3e1f1b8a5205dfc9a93eda2a3fd441211cc2852caf227d",
+      "comparisons/r2-q4-batched-c4/warmups.json": "6235119a43b19070d1fc05505ac1c46418bfe43ac727eb016776e83e30f62c10",
+      "comparisons/r3-f16-batched-c1/process-rss-after.json": "c3209cc949b15c92ea9d518e5b847272bf0df51ef097cde1df3394dfdc8f07a5",
+      "comparisons/r3-f16-batched-c1/process-rss-before.json": "c89a949458e701d74dadfc8a848bcb48da7864380d1e9c2f16262adc8d161b77",
+      "comparisons/r3-f16-batched-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-f16-batched-c1/raw.json": "3da6705742c1c14e835425622bd097770efa2e817d01ea6f0094eba387c2ce28",
+      "comparisons/r3-f16-batched-c1/requests.jsonl": "18375c0a98cc30e5a206a74469c54e33654f016c1d5ca1209c496d4b2e8bd1f3",
+      "comparisons/r3-f16-batched-c1/vm-stat-after.json": "b0a8d542d4d84836fcbc9ba341a9f71e33fd15d6d05236188f7764ffdfabf172",
+      "comparisons/r3-f16-batched-c1/vm-stat-before.json": "bc4a72774feb308d4af9d2a527d6130cfbc079f9067b40c243bb252f197f29a1",
+      "comparisons/r3-f16-batched-c1/warmups.json": "10161f5cf2790dd589d7d582149189526dff815aff9e8a0b4216bfd219fc92be",
+      "comparisons/r3-f16-batched-c2/process-rss-after.json": "bd8620776eb13334681a3f3e86cce8fd84f4c997a121ec811d684e8cc68f5d5e",
+      "comparisons/r3-f16-batched-c2/process-rss-before.json": "c3209cc949b15c92ea9d518e5b847272bf0df51ef097cde1df3394dfdc8f07a5",
+      "comparisons/r3-f16-batched-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-f16-batched-c2/raw.json": "3c859b66eac3b8257bfdf28c0ee18e8f90c9f4bf9b5e07ef18d58f2e3fda8591",
+      "comparisons/r3-f16-batched-c2/requests.jsonl": "219b02ece94dbbe9b4e5d694f5f768d7ab2eacf2d9a334c69e7762153cfdb321",
+      "comparisons/r3-f16-batched-c2/vm-stat-after.json": "857952757f1f52410870b9740ce0691b5d945b9982d40250ffe89d73a1016e81",
+      "comparisons/r3-f16-batched-c2/vm-stat-before.json": "cda064b81e7aa397abdba24e8fc30e11f9b33ff8807cfb6d98dafc571b1d6c80",
+      "comparisons/r3-f16-batched-c2/warmups.json": "15fad8e021ac58da783b51c570c047bd9eafa58cff348905038e8380cbba6552",
+      "comparisons/r3-f16-batched-c4/process-rss-after.json": "c89a949458e701d74dadfc8a848bcb48da7864380d1e9c2f16262adc8d161b77",
+      "comparisons/r3-f16-batched-c4/process-rss-before.json": "d16519ca03de98ac0bee11f7361cb25c33a818fe873dcdef21372e759abf0c07",
+      "comparisons/r3-f16-batched-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-f16-batched-c4/raw.json": "ab8328748bdbd1230025e9868931af2a4e8a3a06883bce00c42aaca88ccc9bac",
+      "comparisons/r3-f16-batched-c4/requests.jsonl": "d0cd5cc21397365aa83e4e8b5d8fdd8a6c685f034f3e37a50adbe25ba3bdcc07",
+      "comparisons/r3-f16-batched-c4/vm-stat-after.json": "81dcc6da971aefd8e61a23962978544938f5106c96f1eae8e697e4d7542f2b56",
+      "comparisons/r3-f16-batched-c4/vm-stat-before.json": "3be906f809aa0c76f71ce7218c08dd4d172fc5d03c37fcf7477c21b72ec7dcde",
+      "comparisons/r3-f16-batched-c4/warmups.json": "96fbf00f2e5dfcc65190d1c0a2040db629156575a07c9406ffaaa2158300a5df",
+      "comparisons/r3-f16-serial-c1/process-rss-after.json": "24db3a336c5e723e047e6b04701717f349d088e0ab7e9d81b01ac942fb3c4ee5",
+      "comparisons/r3-f16-serial-c1/process-rss-before.json": "05fd11e414ccde8b5c10d6001482e336df49520fd241cc7bc3154cb313cbdc3a",
+      "comparisons/r3-f16-serial-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-f16-serial-c1/raw.json": "21e46094f7b2955741231eb2d526209e23bf2cebc9bada728487d1d86927faac",
+      "comparisons/r3-f16-serial-c1/requests.jsonl": "e10c72635ff36a7e5d8d5a10ef1437ad4d1fadb0bcdbe432edb75b589b8e0d5c",
+      "comparisons/r3-f16-serial-c1/vm-stat-after.json": "a752b8623b1b5b63f598d05615b6ed07f71fb702db0c8d5a9669105ea6a9f5a3",
+      "comparisons/r3-f16-serial-c1/vm-stat-before.json": "fcfa0fa3a3c67f55ffc1568952286363298d83af177d490f849e2e6c48c311c9",
+      "comparisons/r3-f16-serial-c1/warmups.json": "f46ded90ece4fb5aef11f945dfbbbc134ae6f165f7e06472ec59e2285baf288d",
+      "comparisons/r3-f16-serial-c2/process-rss-after.json": "cdfe1dd6b802cb41d54d3c30829fa1194fe8359c94fc51fe9c95ea9482b1f11d",
+      "comparisons/r3-f16-serial-c2/process-rss-before.json": "24db3a336c5e723e047e6b04701717f349d088e0ab7e9d81b01ac942fb3c4ee5",
+      "comparisons/r3-f16-serial-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-f16-serial-c2/raw.json": "2244b09199a29e4a518988cb2dba861f45beec65a441662e7bef9bc2438d4a95",
+      "comparisons/r3-f16-serial-c2/requests.jsonl": "986673d863a46b3d414f45bcdcb7fa86a208d957d39d6ace3daafb95d9fce1e3",
+      "comparisons/r3-f16-serial-c2/vm-stat-after.json": "52cd4301256b467a13417f304fa981ac6c9d62d19df7a0e4073f4a92e7cf8101",
+      "comparisons/r3-f16-serial-c2/vm-stat-before.json": "88594bf4487564836614d36e339de369e5df923dcd44fd902d281585211fafb2",
+      "comparisons/r3-f16-serial-c2/warmups.json": "76722705f43fc0ff7ef856afdd095c06a580a5bb4dc84e3e214e7295b78b793d",
+      "comparisons/r3-f16-serial-c4/process-rss-after.json": "05fd11e414ccde8b5c10d6001482e336df49520fd241cc7bc3154cb313cbdc3a",
+      "comparisons/r3-f16-serial-c4/process-rss-before.json": "7caa4a2905730ea85bb6f25bc3dda6eb43c9223873f475e05536edf1f78f5010",
+      "comparisons/r3-f16-serial-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-f16-serial-c4/raw.json": "be71065e363b6f1fbe4d0160e6107f6f25c96cf6a96dfffbd015969cc9b9fbf6",
+      "comparisons/r3-f16-serial-c4/requests.jsonl": "3fc1d5d5d67ddf0d4f843fbdee6492eab26789040cef4f7bd1669330807d7aab",
+      "comparisons/r3-f16-serial-c4/vm-stat-after.json": "13e531190d92798289a2832de1d72767bd97bf9ef396fd213729a19e47939b0f",
+      "comparisons/r3-f16-serial-c4/vm-stat-before.json": "e2cbf6cab4242d4f8b880592bb364cc650f5b2c76c80bf4a8a5a4bd03fc89d8e",
+      "comparisons/r3-f16-serial-c4/warmups.json": "a9aaf64c6953bf15a637c986dfa33a3c1bc7d6e6e0620d117a3e7aee5512a006",
+      "comparisons/r3-q4-batched-c1/process-rss-after.json": "83b0068906f1a17e9e56f51d8b95079f797afc8eb6c04e8b5b25a1aac7651219",
+      "comparisons/r3-q4-batched-c1/process-rss-before.json": "0df4f4be6c451bc01038d9f6225472b03ab4075e1a604512e6a0d783f4733250",
+      "comparisons/r3-q4-batched-c1/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-q4-batched-c1/raw.json": "a0272f2d97d700b1960f31edc31e34f7eea9b9cc6782b619d1191169460ef75b",
+      "comparisons/r3-q4-batched-c1/requests.jsonl": "9565124a74a49f5acc44be9c02024919a7d1d585a632414daaa3d6f88936b2db",
+      "comparisons/r3-q4-batched-c1/vm-stat-after.json": "37c7f1be6555c1241d1fa9ef245fade3719247818e6656a5406134fa12d72e6a",
+      "comparisons/r3-q4-batched-c1/vm-stat-before.json": "58fb918fa2155a7bc8da1a4187ce26036cbf330410a7835b387e239ebf602d8d",
+      "comparisons/r3-q4-batched-c1/warmups.json": "21b2b6fe5b3c1f508635379d0f35d455a8e748edb905acfd3f6866c230c1251b",
+      "comparisons/r3-q4-batched-c2/process-rss-after.json": "e59542b5cde992ae62204ed85f2600d5a4495c57e5903f8569c26e3a2fd01735",
+      "comparisons/r3-q4-batched-c2/process-rss-before.json": "83b0068906f1a17e9e56f51d8b95079f797afc8eb6c04e8b5b25a1aac7651219",
+      "comparisons/r3-q4-batched-c2/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-q4-batched-c2/raw.json": "1592eaec2c1a77904bc0b71f3720d8cacf4616fb7993de1ab3f113cdfc71ebda",
+      "comparisons/r3-q4-batched-c2/requests.jsonl": "d29a5f54f5055e88b92600c20f204b03371228ea37492361ff9ff4b3ba82e673",
+      "comparisons/r3-q4-batched-c2/vm-stat-after.json": "959b601f50d9ef1039334f693094a44722065255924f77a639a9784c772e20f0",
+      "comparisons/r3-q4-batched-c2/vm-stat-before.json": "92cf8b80ed5861f2afd8edeef3e634932825d9228a51670b11ace6732152d3cb",
+      "comparisons/r3-q4-batched-c2/warmups.json": "4fda75407a240a16049cea243f106f085f78db9a01243da03c0dcf60c5b747fd",
+      "comparisons/r3-q4-batched-c4/process-rss-after.json": "0df4f4be6c451bc01038d9f6225472b03ab4075e1a604512e6a0d783f4733250",
+      "comparisons/r3-q4-batched-c4/process-rss-before.json": "e7cb3865a3bae9de95f09edac87f0b0f615a6231b1fad6864512a712ef0472f0",
+      "comparisons/r3-q4-batched-c4/prompts.json": "95836dcc0494c3bd812c96f29e07d8f8fe7be23ef3e907b59e3859dd30b7362d",
+      "comparisons/r3-q4-batched-c4/raw.json": "85f247b1136456b874436836e4cfdf0fdead79664501a0244954ea22a49ca578",
+      "comparisons/r3-q4-batched-c4/requests.jsonl": "e3658b4b2b5cadd4085e1b937853c48f80ed8d373c337c81273b467880094d34",
+      "comparisons/r3-q4-batched-c4/vm-stat-after.json": "d25ef0ca7a45f70dbb17f84529784e30e3dd8c2cab908804bb16c38ec86271f3",
+      "comparisons/r3-q4-batched-c4/vm-stat-before.json": "41816e7dac37edce65e403152359b17fbad8e826128ac0def3e83c77ff6fcbb7",
+      "comparisons/r3-q4-batched-c4/warmups.json": "31c95f3893523f8f293cd981b2a43ef137812ac026ef7b76d22050c5535494e8",
+      "day19-vm.json": "442127666729fa8b9681c3aca8d11ad268de0ea896aeec7a86788b3ff88a1e28",
+      "frozen-plan.json": "44ddf5b9cfd27c185972a8300005c27ddda38fd9e8652f50ded2dd02aa9c2e9d",
+      "host.json": "a82b175222c189e312b6f4b7acf52bf199692be5ca16d0480bfc955280e9d350",
+      "pilot/f16-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "pilot/f16-batched/command.json": "16588c486bf5097bdffe13208045104853ffb567f8eb91d25f2d110f629f20b7",
+      "pilot/f16-batched/models.json": "682ccbe45ec6a3fb46722add0342744030ad900ad55c92ce6ce55c40c5bc6783",
+      "pilot/f16-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "pilot/f16-batched/props.json": "e07cdf22eca57804341e9110e8d6d1ee00502c1bc57c90332fa653110a58b0c5",
+      "pilot/f16-batched/server.log": "a18bbf6d379b403d4287898c54a30c2b6b0fe3e6966d79e420c47daa091ff3f8",
+      "pilot/f16-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "pilot/f16-batched-c1/process-rss-after.json": "8879bb368f80b44aa4d5522aaa877fd073c760e6b8b82a08bcc163b01a3e6625",
+      "pilot/f16-batched-c1/process-rss-before.json": "fdaeddb22eed06b8a40a858523ba95df393646f5f9392c480ff87de523cbc312",
+      "pilot/f16-batched-c1/prompts.json": "1bb162718e484e72668f6878c08306a473f58e128d7ae338f1114779283ef47c",
+      "pilot/f16-batched-c1/raw.json": "d1c6eb6ebde37b6aded6ffebf9971125248d42f33bbec9fa854ad60ae4d0e539",
+      "pilot/f16-batched-c1/requests.jsonl": "dfb73e110d15c6f5c08d86bc8604815bdbc067bd19188f3769a6b05f5bcc3c67",
+      "pilot/f16-batched-c1/vm-stat-after.json": "7b4bb593a8a75ee3accd7f6e41d2a691cb89fb638e6c4b431ea6788bff271db0",
+      "pilot/f16-batched-c1/vm-stat-before.json": "4f0934813789ff7ef768db21d0dc269fae80f42d09e15618b8751632cf029085",
+      "pilot/f16-batched-c1/warmups.json": "7d115364f02b2d489fe80437945ad04107a5c3b7fa1dd31b6cfdaabd235bc64f",
+      "pilot/f16-batched-c4/process-rss-after.json": "df30297645bd0c279e6844f297c680af4cf52b4ce9d7fa21bf074070076c5874",
+      "pilot/f16-batched-c4/process-rss-before.json": "8879bb368f80b44aa4d5522aaa877fd073c760e6b8b82a08bcc163b01a3e6625",
+      "pilot/f16-batched-c4/prompts.json": "1bb162718e484e72668f6878c08306a473f58e128d7ae338f1114779283ef47c",
+      "pilot/f16-batched-c4/raw.json": "432e9edcb893fef89799107d6d7193b5cc7afdefb18c0a33e88c3fd2a5548f51",
+      "pilot/f16-batched-c4/requests.jsonl": "f1c5e6954aae56acce88c73f809511266b474a8c5b12c391904f7864329e4bc4",
+      "pilot/f16-batched-c4/vm-stat-after.json": "4f6d3cd0386fae04c2460e4f00e1ae028ecd37d2f09f51fff382c6ea6583484f",
+      "pilot/f16-batched-c4/vm-stat-before.json": "80e4c27c82eed540b82090635b90544563b3413e317540423d17aab7224e7e2f",
+      "pilot/f16-batched-c4/warmups.json": "81f36ee7deca3348f45d72e63cc89cc7dfef841d9f077b820344156f1db21c25",
+      "pilot/f16-serial/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "pilot/f16-serial/command.json": "2f4aa5dab483918f4bd60b903c08a07f1acf119eda596238020de6aec0f30ac5",
+      "pilot/f16-serial/models.json": "a89acda9660345540b40a5e074aaf0acc1cd4b5e4d3cbda1c07aa850c85dcb4b",
+      "pilot/f16-serial/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "pilot/f16-serial/props.json": "f67a09995d9f049ce8d4646aad62ec99bd0ad82c8cd07e463d50652f18959c9d",
+      "pilot/f16-serial/server.log": "cb33f00a655200a4b34408c5fd53c9c77ceedf025115267249251debf415a818",
+      "pilot/f16-serial/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "pilot/f16-serial-c1/process-rss-after.json": "7477c8d9063900e77cf1091abc6f9af32ed0d36eace14d90dfeac33cb5eb3727",
+      "pilot/f16-serial-c1/process-rss-before.json": "366668b4dbde80304f144542a78a4d33e84e4b5765689f0cf0986555f06cfc38",
+      "pilot/f16-serial-c1/prompts.json": "1bb162718e484e72668f6878c08306a473f58e128d7ae338f1114779283ef47c",
+      "pilot/f16-serial-c1/raw.json": "f64982939ec7a6d543baa77359d27ef4f4d492778ad19e4cb7e3f5341f767e2e",
+      "pilot/f16-serial-c1/requests.jsonl": "e1ab9dc273ca68e0dec9984b48e1cadc7b604b45aefc8d531c42affd9262cf1c",
+      "pilot/f16-serial-c1/vm-stat-after.json": "fd337803403ad542ac141138f07c7a240f15c047209eb65108756e60410abe48",
+      "pilot/f16-serial-c1/vm-stat-before.json": "c685095ace45e325215920d1d5945816f2c7bd54984ef06536a513243284bdfb",
+      "pilot/f16-serial-c1/warmups.json": "3538a5041a2b62a386793325fb4f58d049bfe86a710a3d107fd88c2a0c5e3536",
+      "pilot/f16-serial-c4/process-rss-after.json": "338d9278ae67e508af1cc3a3f17e51baa00273260d2f7768d00dc44204796803",
+      "pilot/f16-serial-c4/process-rss-before.json": "7477c8d9063900e77cf1091abc6f9af32ed0d36eace14d90dfeac33cb5eb3727",
+      "pilot/f16-serial-c4/prompts.json": "1bb162718e484e72668f6878c08306a473f58e128d7ae338f1114779283ef47c",
+      "pilot/f16-serial-c4/raw.json": "40190707b7ef822510b106f656bace8a9ccd95a04f4fc0bea787a14cdd1eec02",
+      "pilot/f16-serial-c4/requests.jsonl": "3570a30f8c01f3483702bdf0cea9069c330eec5159d6960a9a9988564faf9226",
+      "pilot/f16-serial-c4/vm-stat-after.json": "800c4bae785c2ecf8241de5a08eb165a00c941561cbe452905bea5615789196e",
+      "pilot/f16-serial-c4/vm-stat-before.json": "4ca0d0f8bfa9f8362c2432a0a4e4e1ab9f5ca4405ae28cbe7f7056267e06ffa7",
+      "pilot/f16-serial-c4/warmups.json": "0169716c10baa040fb718bbca70805ef94c2fb468199d160be09ad03f8528810",
+      "pilot/q4-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "pilot/q4-batched/command.json": "f9369984b9c16c12ef7d29d36a2b51bbc9d17e20bcd90f3a6f291932000afda4",
+      "pilot/q4-batched/models.json": "3886f466a80744c1ee119df918494bd1faf7973e5fa006c2389840c877d7e866",
+      "pilot/q4-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "pilot/q4-batched/props.json": "b06832a7e2e66b5d732d96fc964cb1fd1cbcc06e1d7d5a2a48066fcd70610d44",
+      "pilot/q4-batched/server.log": "be77b4d11d199223943d7a8fbbc12da0c54781311d2616b90dc02c3328295ec2",
+      "pilot/q4-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "pilot/q4-batched-c1/process-rss-after.json": "d30fdf59b708ac0e9d90b601486ae7fc56811e7543afd58995ee210798baafb8",
+      "pilot/q4-batched-c1/process-rss-before.json": "5c40f8fc6baf1757d3f2eef76b9cb4ea5594e097ba486d9f9400d8f720396de0",
+      "pilot/q4-batched-c1/prompts.json": "1bb162718e484e72668f6878c08306a473f58e128d7ae338f1114779283ef47c",
+      "pilot/q4-batched-c1/raw.json": "9e06cfbe395980d00cc0bb207d42529309e5ec25d54305971411dd47cd132d41",
+      "pilot/q4-batched-c1/requests.jsonl": "3dab0dd4bc61cf325c30eac74c6f6105406596bdf1042f95908e98b020344753",
+      "pilot/q4-batched-c1/vm-stat-after.json": "caa0251663a857732bad974f66b794908d4def1d66d59bc9f9be75d7a8d4ed30",
+      "pilot/q4-batched-c1/vm-stat-before.json": "7191bbebbc6ec9e30a19d90615b681f1e06156401160f9999f261e8b0760cd58",
+      "pilot/q4-batched-c1/warmups.json": "84d102f622da46aee2daa61726722ef3dda054fc75e8e2c14501d32594b7a33e",
+      "pilot/q4-batched-c4/process-rss-after.json": "b9982e6a898edf171bafbd0a80f39d02f274ad0d4eff0f39135f78e2f1d4179c",
+      "pilot/q4-batched-c4/process-rss-before.json": "d30fdf59b708ac0e9d90b601486ae7fc56811e7543afd58995ee210798baafb8",
+      "pilot/q4-batched-c4/prompts.json": "1bb162718e484e72668f6878c08306a473f58e128d7ae338f1114779283ef47c",
+      "pilot/q4-batched-c4/raw.json": "2b1e09019488f3573559ae67d38159f57fff3f3baa0b0bcaec813e83e0f1c9df",
+      "pilot/q4-batched-c4/requests.jsonl": "58fdb07c06ff1022c014acdd91accfd0a463cec4018dc9272d6fdb60bd845510",
+      "pilot/q4-batched-c4/vm-stat-after.json": "481f61b37f1373266e2ed3d73c675f8b1f99c9c9d4f3d873150fbb162ffd9155",
+      "pilot/q4-batched-c4/vm-stat-before.json": "07d6d1a41c57e10dba28e9aeb9acebf5f702a31784bc5ce7156559c1c3a2b33d",
+      "pilot/q4-batched-c4/warmups.json": "0b663f123882c004e8448010528ddb013b8f12eda105d7013e7e7ffb605b3c9c",
+      "pilot.json": "cd6d48c20a2b4bc1368524e353efcaa74c3ecfe92d0a931e889e01dc8182e6c2",
+      "prepared.json": "68017e1ca50401371d705350f07b57ebad7c86766fb844396246a25ee048e708",
+      "progress.json": "c0791205d20a2d3350bace296adb0e65b9c4234939ea11a9907a3752ea1f05b2",
+      "runtime-lock.json": "4066afdd35ba2216136daed0bdbfb5e0ff4c60dfbc716d730911ebe077199499",
+      "runtime-version.json": "e01a1aedf17049ce29c8e6d9490cf76c5b6fbf23f7b5f3c49608f6ceccfc2919",
+      "servers/r1-f16-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r1-f16-batched/command.json": "0fd2e363cc14451c40254c6458caed8f877783e8073aee7484467bbb19b5ca5c",
+      "servers/r1-f16-batched/models.json": "3758e5ed12b28c98a7808d34e4e6f9de8437d3c1e5eeaac69afada733b4dd5f1",
+      "servers/r1-f16-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r1-f16-batched/props.json": "afc15745d2e9627d4f18e02c54645f887fa145c09864b0b538bf653585c2eb7c",
+      "servers/r1-f16-batched/server.log": "b4e3ad3f6c43a2ff1534d62dc520db287806d1e4a96448b058919a44383ebf33",
+      "servers/r1-f16-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r1-f16-serial/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r1-f16-serial/command.json": "7954d80d4f31abc447f8e609af0b889487a395dfdda14934f9c600a9737fcd07",
+      "servers/r1-f16-serial/models.json": "ba72194183a40d8c1b33d6eabede3f6b4215cf0776dbed930e6ab6443084b462",
+      "servers/r1-f16-serial/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "servers/r1-f16-serial/props.json": "43d0ad6b604579a5cce314b1ab1cc4b90090ad2a948eece90e205a7881125b2e",
+      "servers/r1-f16-serial/server.log": "29cd9d28156d753507b417c18799de2bbb36b0bf72742d576aeff7afda47d5b7",
+      "servers/r1-f16-serial/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "servers/r1-q4-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r1-q4-batched/command.json": "69a8685d384b64b3db644abcfe9af87e9f31efd86e82990865a94b88fdc454e1",
+      "servers/r1-q4-batched/models.json": "5b32ab130566bee57bece39c8a5d2a123ca943834a301a2cce881da066cb4f7b",
+      "servers/r1-q4-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r1-q4-batched/props.json": "6f4b0a72c523ee21cb0c9c80f6be2ca808970f4a89a948195d67c00a2daf19d2",
+      "servers/r1-q4-batched/server.log": "c834898350d17efad35a9af9ce5fc2d8c3d2a659c84bb2d978055b9ed58fa028",
+      "servers/r1-q4-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r2-f16-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r2-f16-batched/command.json": "7009a8be0f8538e2c19c2d9696e229dd2fba3bb77ef701fc2e3f465222efad61",
+      "servers/r2-f16-batched/models.json": "6a4a1939b078801f7d57c517c3cb684285b3e0d0fa1c87379d759aba3f194678",
+      "servers/r2-f16-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r2-f16-batched/props.json": "199fda9a0cf58fbbf356df19e3608d3b5de926b32c9be3495be613f4c63f074b",
+      "servers/r2-f16-batched/server.log": "cd8cb032ffcd7e17de389f4bd2226ea8b6e3d04d18129686d5b2900c65a3a8b5",
+      "servers/r2-f16-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r2-f16-serial/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r2-f16-serial/command.json": "2ea1db242162709cf36e8ef6018fe8f14cdac93c9881c47230ff4810353f3742",
+      "servers/r2-f16-serial/models.json": "f8ec75782e95787698a5434d2b8fab2f8e33026a3af79730c8662f99f031dc0d",
+      "servers/r2-f16-serial/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "servers/r2-f16-serial/props.json": "c9196a236d355d4305b5802229bd023053997fc19e63f9ac73c363c522aa068a",
+      "servers/r2-f16-serial/server.log": "ab357d973fe60819bbedcc10b34296a2781e51322ce8a319961a2e4aa99fe9ef",
+      "servers/r2-f16-serial/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "servers/r2-q4-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r2-q4-batched/command.json": "25870239982de89b97174480ee3249a823839bd2de96b9000ca4263f3a7125d2",
+      "servers/r2-q4-batched/models.json": "74346ca9f71b9da896d67621c90b71ffee33654d7fe1ea1ee13b5ab7d3358180",
+      "servers/r2-q4-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r2-q4-batched/props.json": "332dd18e16af2d608af48b5eb927197c4e7f14f7cf05d68d46ba30019646faf6",
+      "servers/r2-q4-batched/server.log": "5f62bc567f1e6615c20a7b83ef22d1284bd26638a0d90585e34fb1f32aab282f",
+      "servers/r2-q4-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r3-f16-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r3-f16-batched/command.json": "b341f244c741883d78022da9e5b60f1aa40305b48385ebe9c55f37f9d7e2c40a",
+      "servers/r3-f16-batched/models.json": "3fc524ce17fc2a0cee3f4046d22a29575bfddaa526d579fdbbeaac1fa8a529e9",
+      "servers/r3-f16-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r3-f16-batched/props.json": "a09dc63013f339eb7717ce69a7a42bfe5d970374da74584997fc4a034188f04c",
+      "servers/r3-f16-batched/server.log": "89af23136a7ea39bce69a23ce9aed32e7513af54be1ee3dc7982d748a067ad1a",
+      "servers/r3-f16-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r3-f16-serial/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r3-f16-serial/command.json": "c87001807ba0df415749b990ad73f904f7766c187eef59660d5df925af4e02ad",
+      "servers/r3-f16-serial/models.json": "4f5322b3c20714052e220dc06e86c2ab85b3b30d3caa297bc2a2a90a092d71a3",
+      "servers/r3-f16-serial/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "servers/r3-f16-serial/props.json": "f680de840ec78b46cb96731a28b22a45dd284c55b82e429de7d9ba4eb66632ed",
+      "servers/r3-f16-serial/server.log": "8d3ddfd66b8f8f4df49cdc4a5767f0cc1b13ccc136889176da0b5b3866c77dda",
+      "servers/r3-f16-serial/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "servers/r3-q4-batched/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r3-q4-batched/command.json": "b8b60268c95fad538099f68d91b8836ffa955959f05a7dd0190e2a65aabbae38",
+      "servers/r3-q4-batched/models.json": "b37e76dd47227bc0ebb9eab6e6e5a38d654b698c55d0998801e6374c1934e7dd",
+      "servers/r3-q4-batched/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r3-q4-batched/props.json": "beda65311a84b311d444c108f95c23f972a5991991f1c0fdac7c97b097aa972e",
+      "servers/r3-q4-batched/server.log": "5f551a035fb05236d58b1580b7ef044d4bfa8d7f22bfcf451fcf78726dac55c1",
+      "servers/r3-q4-batched/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "source-files.json": "0a02746317f1be1ce8b80b575e5c10830955a6cc1d31ae889ef1594c34022f6b",
+      "study-config.json": "ee20f0cba117bce9d7f79eac7f5e488d173d98b4aac8217a3606a297bad4209e",
+      "summary.json": "6c5ed3f9aea9d1b37738ffb70b9078f24519ae59a3b278b296b5e574c09c66cf",
+      "summary.txt": "3a316ddaaab33c34bfd5ec854c090db1c5104713d9e159f5ba2c37c23073ba2a",
+      "verification.json": "07b31d5d140be788653ac7443b7c3ed56f3903792e4b412e490b3dbdf322efd2",
+      "workload.jsonl": "2de55699312824a34d1242aa974fb0f759f891e54192f525e5a315eea4eb72d3"
+    },
+    "day19-vm.json": {
+      "argv": [
+        "colima",
+        "--profile",
+        "inference-lab-day19",
+        "status",
+        "--json"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "time=\"2026-12-11T15:49:51+11:00\" level=fatal msg=\"colima [profile=inference-lab-day19] is not running\"\n"
+    },
+    "frozen-plan.json": {
+      "num_requests": 12,
+      "order": [
+        {
+          "repeat": 1,
+          "profile": "f16-serial",
+          "concurrency": 1
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-serial",
+          "concurrency": 2
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-serial",
+          "concurrency": 4
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-batched",
+          "concurrency": 1
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-batched",
+          "concurrency": 2
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-batched",
+          "concurrency": 4
+        },
+        {
+          "repeat": 1,
+          "profile": "q4-batched",
+          "concurrency": 1
+        },
+        {
+          "repeat": 1,
+          "profile": "q4-batched",
+          "concurrency": 2
+        },
+        {
+          "repeat": 1,
+          "profile": "q4-batched",
+          "concurrency": 4
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-batched",
+          "concurrency": 2
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-batched",
+          "concurrency": 4
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-batched",
+          "concurrency": 1
+        },
+        {
+          "repeat": 2,
+          "profile": "q4-batched",
+          "concurrency": 2
+        },
+        {
+          "repeat": 2,
+          "profile": "q4-batched",
+          "concurrency": 4
+        },
+        {
+          "repeat": 2,
+          "profile": "q4-batched",
+          "concurrency": 1
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-serial",
+          "concurrency": 2
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-serial",
+          "concurrency": 4
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-serial",
+          "concurrency": 1
+        },
+        {
+          "repeat": 3,
+          "profile": "q4-batched",
+          "concurrency": 4
+        },
+        {
+          "repeat": 3,
+          "profile": "q4-batched",
+          "concurrency": 1
+        },
+        {
+          "repeat": 3,
+          "profile": "q4-batched",
+          "concurrency": 2
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-serial",
+          "concurrency": 4
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-serial",
+          "concurrency": 1
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-serial",
+          "concurrency": 2
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-batched",
+          "concurrency": 4
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-batched",
+          "concurrency": 1
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-batched",
+          "concurrency": 2
+        }
+      ],
+      "workload_sha256": "2de55699312824a34d1242aa974fb0f759f891e54192f525e5a315eea4eb72d3",
+      "config_sha256": "ee20f0cba117bce9d7f79eac7f5e488d173d98b4aac8217a3606a297bad4209e",
+      "pilot_decision": {
+        "estimated_comparison_s": 589.4721281314667,
+        "available_comparison_s": 760.0944087499956,
+        "factor": 1.1,
+        "reload_cleanup_reserve_s": 90,
+        "c2_estimate": "serial: c1; batched: geometric mean of c1 and c4"
+      },
+      "max_tokens": 64,
+      "ignore_eos": true,
+      "cache_prompt": false,
+      "temperature": 0,
+      "prompt_selection_seed": 42,
+      "sampler_seed": 42,
+      "warmups_per_case": 4,
+      "answer_policy": {
+        "tasks": [
+          [
+            "Reply with only the integer: 7 + 8 =",
+            "15"
+          ],
+          [
+            "Reply with only the integer: 9 * 6 =",
+            "54"
+          ],
+          [
+            "Reply with only the integer: 18 - 11 =",
+            "7"
+          ],
+          [
+            "Reply with only the integer: 24 / 3 =",
+            "8"
+          ],
+          [
+            "Copy this word exactly and output nothing else: planet",
+            "planet"
+          ],
+          [
+            "Copy this word exactly and output nothing else: queue",
+            "queue"
+          ],
+          [
+            "Output only the uppercase form of this word: metal",
+            "METAL"
+          ],
+          [
+            "Output only the lowercase form of this word: TOKEN",
+            "token"
+          ]
+        ],
+        "max_tokens": 64,
+        "ignore_eos": false,
+        "cache_prompt": false,
+        "temperature": 0,
+        "sampler_seed": 42
+      },
+      "scope": "Closed-loop native Apple Metal study plus eight paired toy answer checks; no general quality or GPU Kubernetes claim"
+    },
+    "host.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t74%; discharging; (no estimate) present: true\n",
+        "stderr": ""
+      }
+    },
+    "prepared.json": {
+      "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+      "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+      "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+      "runtime_version": "version: 1.1.1-dev (build 1, commit 1579b02)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+      "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+      "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "model_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "quantization": {
+        "parent_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+        "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "quantization": "Q4_K_M",
+        "argv": [
+          "<CACHE>/build/bin/llama-quantize",
+          "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+          "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.part.gguf",
+          "Q4_K_M",
+          "4"
+        ],
+        "sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f"
+      }
+    },
+    "progress.json": [
+      {
+        "repeat": 1,
+        "profile": "f16-serial",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 24.90789154099184,
+          "requests_per_second": 0.4817750221953213,
+          "output_tokens_per_second": 30.833601420500564,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 63.667364584640985,
+            "p50": 63.57399999978952,
+            "p95": 66.37524795442005,
+            "p99": 67.50221599257202
+          },
+          "e2e_ms": {
+            "mean": 2075.214802083792,
+            "p50": 2068.9072085078806,
+            "p95": 2164.5368581470393,
+            "p99": 2187.0708716208173
+          },
+          "tpot_ms": {
+            "mean": 31.92932440474843,
+            "p50": 31.818990404846975,
+            "p95": 33.34463693717557,
+            "p99": 33.70272157145091
+          },
+          "chunk_gap_ms": {
+            "mean": 31.928274250002154,
+            "p50": 31.164521002210677,
+            "p95": 35.49215674502193,
+            "p99": 39.9168107462174
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.4817750221953213
+          }
+        },
+        "artifact": "comparisons/r1-f16-serial-c1/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-serial",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 24.439614541988703,
+          "requests_per_second": 0.49100610729286626,
+          "output_tokens_per_second": 31.42439086674344,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 1931.268492997333,
+            "p50": 2069.9637294965214,
+            "p95": 2194.810918899748,
+            "p99": 2245.769317381928
+          },
+          "e2e_ms": {
+            "mean": 3905.6685450814257,
+            "p50": 4012.658708503295,
+            "p95": 4164.880070495565,
+            "p99": 4216.663780496019
+          },
+          "tpot_ms": {
+            "mean": 31.33968336641417,
+            "p50": 30.919122023901547,
+            "p95": 32.80560230947837,
+            "p99": 33.64078342062486
+          },
+          "chunk_gap_ms": {
+            "mean": 31.337884091294775,
+            "p50": 30.769166500249412,
+            "p95": 33.38571849963046,
+            "p99": 42.77425190084615
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.04091717560773885
+          }
+        },
+        "artifact": "comparisons/r1-f16-serial-c2/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-serial",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 25.80577637499664,
+          "requests_per_second": 0.4650121672613914,
+          "output_tokens_per_second": 29.76077870472905,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 5394.566288416779,
+            "p50": 6467.927937999775,
+            "p95": 6531.323181246262,
+            "p99": 6532.146036243503
+          },
+          "e2e_ms": {
+            "mean": 7483.135514000121,
+            "p50": 8515.62989550439,
+            "p95": 8691.398477596522,
+            "p99": 8754.198229116446
+          },
+          "tpot_ms": {
+            "mean": 33.15189246957686,
+            "p50": 32.942434849304384,
+            "p95": 35.357742721438015,
+            "p99": 35.484836379254126
+          },
+          "chunk_gap_ms": {
+            "mean": 33.14955946693315,
+            "p50": 32.493228995008394,
+            "p95": 37.342875242757145,
+            "p99": 43.4562809474301
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.038751013938449284
+          }
+        },
+        "artifact": "comparisons/r1-f16-serial-c4/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-batched",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 26.097006291995058,
+          "requests_per_second": 0.4598228572938213,
+          "output_tokens_per_second": 29.42866286680456,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 63.64413900034075,
+            "p50": 63.52339549630415,
+            "p95": 65.23152080189902,
+            "p99": 65.24563776387367
+          },
+          "e2e_ms": {
+            "mean": 2174.1254235857923,
+            "p50": 2153.5885835037334,
+            "p95": 2358.6756097523903,
+            "p99": 2386.1073547512933
+          },
+          "tpot_ms": {
+            "mean": 33.4997029299278,
+            "p50": 33.18327248416608,
+            "p95": 36.41807562075667,
+            "p99": 36.867161676692334
+          },
+          "chunk_gap_ms": {
+            "mean": 33.4985109100806,
+            "p50": 31.96145800029626,
+            "p95": 43.0600312538445,
+            "p99": 49.594889248692205
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.4598228572938213
+          }
+        },
+        "artifact": "comparisons/r1-f16-batched-c1/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-batched",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 22.04149541699735,
+          "requests_per_second": 0.5444276703088926,
+          "output_tokens_per_second": 34.84337089976913,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 133.59590300024138,
+            "p50": 124.09962500532856,
+            "p95": 161.97492515129852,
+            "p99": 162.3118186274951
+          },
+          "e2e_ms": {
+            "mean": 3672.588184247919,
+            "p50": 4167.850687997998,
+            "p95": 4415.828423245694,
+            "p99": 4416.179818245
+          },
+          "tpot_ms": {
+            "mean": 56.17448065472504,
+            "p50": 64.19434093654023,
+            "p95": 68.1291732165846,
+            "p99": 68.13064628770846
+          },
+          "chunk_gap_ms": {
+            "mean": 56.17290514544553,
+            "p50": 62.323833495611325,
+            "p95": 75.15655275346944,
+            "p99": 96.57328124885682
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.5444276703088926
+          }
+        },
+        "artifact": "comparisons/r1-f16-batched-c2/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-batched",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 7.737967499997467,
+          "requests_per_second": 1.550794830813638,
+          "output_tokens_per_second": 99.25086917207283,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 260.59728482869104,
+            "p50": 308.84254199190764,
+            "p95": 330.3339402496931,
+            "p99": 330.5623552473844
+          },
+          "e2e_ms": {
+            "mean": 2567.9362951644484,
+            "p50": 2526.737021493318,
+            "p95": 2681.9358396525786,
+            "p99": 2682.0566007298476
+          },
+          "tpot_ms": {
+            "mean": 36.62442873548821,
+            "p50": 37.20145667455019,
+            "p95": 37.60917460090169,
+            "p99": 37.6114851806201
+          },
+          "chunk_gap_ms": {
+            "mean": 36.621809355887954,
+            "p50": 34.98474950174568,
+            "p95": 42.64665649679955,
+            "p99": 49.595987645443536
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.550794830813638
+          }
+        },
+        "artifact": "comparisons/r1-f16-batched-c4/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "q4-batched",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 9.857563249999657,
+          "requests_per_second": 1.2173393865872904,
+          "output_tokens_per_second": 77.90972074158658,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 64.15095141467948,
+            "p50": 64.04818750161212,
+            "p95": 64.80235815179185,
+            "p99": 65.01627162637305
+          },
+          "e2e_ms": {
+            "mean": 821.0100415841831,
+            "p50": 806.2402080031461,
+            "p95": 875.9772016048373,
+            "p99": 889.4663731187757
+          },
+          "tpot_ms": {
+            "mean": 12.013636351896883,
+            "p50": 11.778489087379375,
+            "p95": 12.891489212028867,
+            "p99": 13.104530109137867
+          },
+          "chunk_gap_ms": {
+            "mean": 12.012430500030787,
+            "p50": 11.658958006592002,
+            "p95": 13.286989753396483,
+            "p99": 16.930512652470515
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.2173393865872904
+          }
+        },
+        "artifact": "comparisons/r1-q4-batched-c1/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "q4-batched",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 8.174426291996497,
+          "requests_per_second": 1.467992929577099,
+          "output_tokens_per_second": 93.95154749293434,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 109.93371858057799,
+            "p50": 125.99641649285331,
+            "p95": 141.9759185955627,
+            "p99": 142.49235011811834
+          },
+          "e2e_ms": {
+            "mean": 1361.0731042475284,
+            "p50": 1364.6876244965824,
+            "p95": 1626.7496106011095,
+            "p99": 1626.7609221191378
+          },
+          "tpot_ms": {
+            "mean": 19.85935532804683,
+            "p50": 19.95531349206835,
+            "p95": 24.58899021748082,
+            "p99": 24.6077472499423
+          },
+          "chunk_gap_ms": {
+            "mean": 19.858052638901714,
+            "p50": 23.38302099815337,
+            "p95": 23.862291756813647,
+            "p99": 24.756622555287322
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.467992929577099
+          }
+        },
+        "artifact": "comparisons/r1-q4-batched-c2/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "q4-batched",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 4.029861041999538,
+          "requests_per_second": 2.9777701699723704,
+          "output_tokens_per_second": 190.5772908782317,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 236.79515966432518,
+            "p50": 284.287750000658,
+            "p95": 298.1984105994343,
+            "p99": 298.30938212078763
+          },
+          "e2e_ms": {
+            "mean": 1340.4221944159265,
+            "p50": 1343.7420409973129,
+            "p95": 1344.2068124997604,
+            "p99": 1344.3316624964064
+          },
+          "tpot_ms": {
+            "mean": 17.51788944050161,
+            "p50": 16.818837634918822,
+            "p95": 19.90545336833863,
+            "p99": 19.952773734033737
+          },
+          "chunk_gap_ms": {
+            "mean": 17.516538691827837,
+            "p50": 16.62583300640108,
+            "p95": 16.72321925070719,
+            "p99": 27.68919999871287
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 2.9777701699723704
+          }
+        },
+        "artifact": "comparisons/r1-q4-batched-c4/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-batched",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 19.142713708992233,
+          "requests_per_second": 0.6268703686647644,
+          "output_tokens_per_second": 40.11970359454492,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 125.02624641516984,
+            "p50": 147.46747899334878,
+            "p95": 154.9907062551938,
+            "p99": 155.8364412537776
+          },
+          "e2e_ms": {
+            "mean": 3187.384326251049,
+            "p50": 3154.1294170019682,
+            "p95": 4139.186983152467,
+            "p99": 4139.700096632296
+          },
+          "tpot_ms": {
+            "mean": 48.60885841009332,
+            "p50": 48.34548677772834,
+            "p95": 64.04743462070843,
+            "p99": 64.18505305752097
+          },
+          "chunk_gap_ms": {
+            "mean": 48.607475144202546,
+            "p50": 36.425666497962084,
+            "p95": 65.24591674315161,
+            "p99": 72.19907920152764
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.6268703686647644
+          }
+        },
+        "artifact": "comparisons/r2-f16-batched-c2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-batched",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 7.49487904200214,
+          "requests_per_second": 1.6010932174823183,
+          "output_tokens_per_second": 102.46996591886837,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 268.576399252197,
+            "p50": 298.7716659990838,
+            "p95": 312.64828544517513,
+            "p99": 312.6661234832136
+          },
+          "e2e_ms": {
+            "mean": 2494.4685971689373,
+            "p50": 2491.123708001396,
+            "p95": 2539.4277522034827,
+            "p99": 2553.020617646107
+          },
+          "tpot_ms": {
+            "mean": 35.33162218915461,
+            "p50": 34.85598643647603,
+            "p95": 37.98304521276602,
+            "p99": 38.43927836330425
+          },
+          "chunk_gap_ms": {
+            "mean": 35.3303364762045,
+            "p50": 34.357812503003515,
+            "p95": 36.62512475420954,
+            "p99": 41.37999839877011
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.6010932174823183
+          }
+        },
+        "artifact": "comparisons/r2-f16-batched-c4/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-batched",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 24.821150042000227,
+          "requests_per_second": 0.48345866245901686,
+          "output_tokens_per_second": 30.94135439737708,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 63.540385249022314,
+            "p50": 62.33097850054037,
+            "p95": 69.68594985373784,
+            "p99": 72.05725637555588
+          },
+          "e2e_ms": {
+            "mean": 2067.9899652507934,
+            "p50": 1997.4689170048805,
+            "p95": 2256.8574897035433,
+            "p99": 2277.2165651437535
+          },
+          "tpot_ms": {
+            "mean": 31.81666000002811,
+            "p50": 30.717672960438197,
+            "p95": 34.74307787932164,
+            "p99": 35.13773198217793
+          },
+          "chunk_gap_ms": {
+            "mean": 31.815411486739457,
+            "p50": 30.653229499876034,
+            "p95": 36.39682299763081,
+            "p99": 42.53203315383871
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.48345866245901686
+          }
+        },
+        "artifact": "comparisons/r2-f16-batched-c1/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "q4-batched",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 8.156440165999811,
+          "requests_per_second": 1.471230065540369,
+          "output_tokens_per_second": 94.15872419458361,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 110.77769799885573,
+            "p50": 133.0049375028466,
+            "p95": 141.39051074744202,
+            "p99": 142.324135749368
+          },
+          "e2e_ms": {
+            "mean": 1358.0214237517794,
+            "p50": 1357.7043330005836,
+            "p95": 1624.0446024487028,
+            "p99": 1624.130420492147
+          },
+          "tpot_ms": {
+            "mean": 19.797519456395612,
+            "p50": 19.940148809664173,
+            "p95": 24.546698878469808,
+            "p99": 24.561844537515537
+          },
+          "chunk_gap_ms": {
+            "mean": 19.79613839286791,
+            "p50": 15.724875003797933,
+            "p95": 23.893781250080792,
+            "p99": 25.293034743663156
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.471230065540369
+          }
+        },
+        "artifact": "comparisons/r2-q4-batched-c2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "q4-batched",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 4.0308500840037595,
+          "requests_per_second": 2.977039520179984,
+          "output_tokens_per_second": 190.53052929151897,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 236.36334716987525,
+            "p50": 283.0113540039747,
+            "p95": 299.0792876604246,
+            "p99": 299.0862911409931
+          },
+          "e2e_ms": {
+            "mean": 1340.796881919232,
+            "p50": 1342.5890204962343,
+            "p95": 1349.1546417011705,
+            "p99": 1349.1962947348657
+          },
+          "tpot_ms": {
+            "mean": 17.530691027767567,
+            "p50": 16.830269182618295,
+            "p95": 19.96412205865324,
+            "p99": 19.994654049743467
+          },
+          "chunk_gap_ms": {
+            "mean": 17.529322421911207,
+            "p50": 16.62422899971716,
+            "p95": 16.77086475683609,
+            "p99": 27.540528796816943
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 2.977039520179984
+          }
+        },
+        "artifact": "comparisons/r2-q4-batched-c4/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "q4-batched",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 9.65714929200476,
+          "requests_per_second": 1.2426027223100824,
+          "output_tokens_per_second": 79.52657422784527,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 67.02486091671744,
+            "p50": 67.06700001086574,
+            "p95": 67.3370831500506,
+            "p99": 67.3840166273294
+          },
+          "e2e_ms": {
+            "mean": 804.323704833223,
+            "p50": 804.2749169981107,
+            "p95": 805.5944809515495,
+            "p99": 805.8181289944332
+          },
+          "tpot_ms": {
+            "mean": 11.703156252642946,
+            "p50": 11.70365079359192,
+            "p95": 11.722830624623585,
+            "p99": 11.728628029763172
+          },
+          "chunk_gap_ms": {
+            "mean": 11.701931108421247,
+            "p50": 11.676395995891653,
+            "p95": 11.909197495697299,
+            "p99": 12.232545643200865
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.2426027223100824
+          }
+        },
+        "artifact": "comparisons/r2-q4-batched-c1/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-serial",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 23.988153375001275,
+          "requests_per_second": 0.5002469265727447,
+          "output_tokens_per_second": 32.01580330065566,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 1894.8405798340293,
+            "p50": 2052.0548959975713,
+            "p95": 2092.1227269034716,
+            "p99": 2099.5664453841164
+          },
+          "e2e_ms": {
+            "mean": 3832.10063541992,
+            "p50": 3988.6616869989666,
+            "p95": 4035.8243295042485,
+            "p99": 4041.9366995045857
+          },
+          "tpot_ms": {
+            "mean": 30.75015961247445,
+            "p50": 30.625821428585034,
+            "p95": 31.236449137306032,
+            "p99": 31.386362843294926
+          },
+          "chunk_gap_ms": {
+            "mean": 30.748336476179286,
+            "p50": 30.55031300027622,
+            "p95": 31.550625251838937,
+            "p99": 34.59281265240863
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.041687243881062055
+          }
+        },
+        "artifact": "comparisons/r2-f16-serial-c2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-serial",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 24.009461333000218,
+          "requests_per_second": 0.4998029665707824,
+          "output_tokens_per_second": 31.987389860530072,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 5063.37963533224,
+            "p50": 6029.076062499371,
+            "p95": 6137.168422699324,
+            "p99": 6138.271118143457
+          },
+          "e2e_ms": {
+            "mean": 7002.5843542486355,
+            "p50": 7983.59674999665,
+            "p95": 8066.994995900313,
+            "p99": 8068.608731980785
+          },
+          "tpot_ms": {
+            "mean": 30.781027284387232,
+            "p50": 30.637873015837698,
+            "p95": 31.40719355404375,
+            "p99": 31.63569003786838
+          },
+          "chunk_gap_ms": {
+            "mean": 30.77926664951115,
+            "p50": 30.539583502104506,
+            "p95": 31.770708250405733,
+            "p99": 35.471107998455416
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.04165024721423186
+          }
+        },
+        "artifact": "comparisons/r2-f16-serial-c4/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-serial",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 23.871448457997758,
+          "requests_per_second": 0.502692579426599,
+          "output_tokens_per_second": 32.17232508330233,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.105486083358606,
+            "p50": 62.15770849667024,
+            "p95": 62.42687150152051,
+            "p99": 62.483741505566286
+          },
+          "e2e_ms": {
+            "mean": 1988.7745835003443,
+            "p50": 1988.1230625032913,
+            "p95": 1992.3196795018157,
+            "p99": 1993.3150695002405
+          },
+          "tpot_ms": {
+            "mean": 30.58204916534898,
+            "p50": 30.56834325391156,
+            "p95": 30.642901857301318,
+            "p99": 30.66273328585325
+          },
+          "chunk_gap_ms": {
+            "mean": 30.58076631352484,
+            "p50": 30.518895997374784,
+            "p95": 30.915573002857855,
+            "p99": 31.67467134990148
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.502692579426599
+          }
+        },
+        "artifact": "comparisons/r2-f16-serial-c1/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "q4-batched",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 3.927659415989183,
+          "requests_per_second": 3.055254727828226,
+          "output_tokens_per_second": 195.53630258100645,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 210.40003816597164,
+            "p50": 213.25822950166184,
+            "p95": 285.5393788027868,
+            "p99": 285.65667576287524
+          },
+          "e2e_ms": {
+            "mean": 1304.796954746659,
+            "p50": 1304.6098954946501,
+            "p95": 1317.168810449948,
+            "p99": 1317.185328490741
+          },
+          "tpot_ms": {
+            "mean": 17.371379628264876,
+            "p50": 17.410018182653445,
+            "p95": 18.510605749306418,
+            "p99": 18.51150262292423
+          },
+          "chunk_gap_ms": {
+            "mean": 17.37010312036358,
+            "p50": 16.24904199707089,
+            "p95": 16.405822501837974,
+            "p99": 19.902135449956713
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 3.055254727828226
+          }
+        },
+        "artifact": "comparisons/r3-q4-batched-c4/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "q4-batched",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 9.521465500001796,
+          "requests_per_second": 1.2603101906946717,
+          "output_tokens_per_second": 80.65985220445899,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 65.48398616481184,
+            "p50": 65.3706669982057,
+            "p95": 66.29628139780834,
+            "p99": 66.33908988209441
+          },
+          "e2e_ms": {
+            "mean": 792.9951769995872,
+            "p50": 792.2142499955953,
+            "p95": 797.7529206436884,
+            "p99": 799.3599841232935
+          },
+          "tpot_ms": {
+            "mean": 11.547796679917068,
+            "p50": 11.536385579333116,
+            "p95": 11.614001123812088,
+            "p99": 11.642329329518521
+          },
+          "chunk_gap_ms": {
+            "mean": 11.54654171959101,
+            "p50": 11.505750007927418,
+            "p95": 11.766614741645753,
+            "p99": 12.206249703012874
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.2603101906946717
+          }
+        },
+        "artifact": "comparisons/r3-q4-batched-c1/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "q4-batched",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 8.762289250007598,
+          "requests_per_second": 1.3695051210492275,
+          "output_tokens_per_second": 87.64832774715056,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 110.33720850052002,
+            "p50": 110.70283350272803,
+            "p95": 146.61677309632068,
+            "p99": 148.35805461014388
+          },
+          "e2e_ms": {
+            "mean": 1459.0576734990464,
+            "p50": 1612.728624997544,
+            "p95": 1626.9783934534644,
+            "p99": 1627.0422114958637
+          },
+          "tpot_ms": {
+            "mean": 21.408261349182958,
+            "p50": 23.4064113649924,
+            "p95": 24.520238457140902,
+            "p99": 24.568352974022254
+          },
+          "chunk_gap_ms": {
+            "mean": 21.40695959651903,
+            "p50": 23.47979150363244,
+            "p95": 23.864052254793933,
+            "p99": 26.14342879678598
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.3695051210492275
+          }
+        },
+        "artifact": "comparisons/r3-q4-batched-c2/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-serial",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 23.987871792007354,
+          "requests_per_second": 0.5002527987496724,
+          "output_tokens_per_second": 32.016179119979036,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 5054.197847166506,
+            "p50": 6027.763957994466,
+            "p95": 6120.329933299217,
+            "p99": 6122.862720256671
+          },
+          "e2e_ms": {
+            "mean": 6991.572843665684,
+            "p50": 7965.624291500717,
+            "p95": 8060.795423104719,
+            "p99": 8068.184984625841
+          },
+          "tpot_ms": {
+            "mean": 30.75198407141552,
+            "p50": 30.60935680950356,
+            "p95": 31.454081577757034,
+            "p99": 31.98026075998935
+          },
+          "chunk_gap_ms": {
+            "mean": 30.750043648146505,
+            "p50": 30.533666496921796,
+            "p95": 31.29394750430947,
+            "p99": 36.13074825552769
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.04168773322913937
+          }
+        },
+        "artifact": "comparisons/r3-f16-serial-c4/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-serial",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 24.15119937500276,
+          "requests_per_second": 0.4968697336174688,
+          "output_tokens_per_second": 31.799662951518002,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.541746664161714,
+            "p50": 62.34666649834253,
+            "p95": 63.70682705164654,
+            "p99": 64.0872990115895
+          },
+          "e2e_ms": {
+            "mean": 2012.1793681658648,
+            "p50": 1989.9586249957792,
+            "p95": 2103.802848248597,
+            "p99": 2110.2335032522387
+          },
+          "tpot_ms": {
+            "mean": 30.946628912725448,
+            "p50": 30.591111103098633,
+            "p95": 32.38990635154695,
+            "p99": 32.50662624811946
+          },
+          "chunk_gap_ms": {
+            "mean": 30.94545100400133,
+            "p50": 30.53024999826448,
+            "p95": 32.75460425356869,
+            "p99": 38.08251250011383
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.4968697336174688
+          }
+        },
+        "artifact": "comparisons/r3-f16-serial-c1/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-serial",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 23.87377025000751,
+          "requests_per_second": 0.5026436911445198,
+          "output_tokens_per_second": 32.16919623324927,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 1884.2167708329118,
+            "p50": 2049.5908750017406,
+            "p95": 2054.6359001520614,
+            "p99": 2055.488913626905
+          },
+          "e2e_ms": {
+            "mean": 3812.3928054992575,
+            "p50": 3975.7338744966546,
+            "p95": 3983.6064437491586,
+            "p99": 3984.0793887519976
+          },
+          "tpot_ms": {
+            "mean": 30.605968804227707,
+            "p50": 30.600908730111627,
+            "p95": 30.681083005627094,
+            "p99": 30.68740072822529
+          },
+          "chunk_gap_ms": {
+            "mean": 30.60435548943816,
+            "p50": 30.52516649768222,
+            "p95": 31.088229250599397,
+            "p99": 31.661906251247274
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.04188697426204332
+          }
+        },
+        "artifact": "comparisons/r3-f16-serial-c2/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-batched",
+        "concurrency": 4,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 7.817428834008751,
+          "requests_per_second": 1.5350315627812936,
+          "output_tokens_per_second": 98.24202001800279,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 271.62530224813963,
+            "p50": 317.4891664966708,
+            "p95": 335.135773098591,
+            "p99": 335.2039546206652
+          },
+          "e2e_ms": {
+            "mean": 2597.8194792502713,
+            "p50": 2599.337020496023,
+            "p95": 2622.2216060981737,
+            "p99": 2622.231487618119
+          },
+          "tpot_ms": {
+            "mean": 36.92371709527193,
+            "p50": 36.302844571418106,
+            "p95": 39.42435790404921,
+            "p99": 39.874556761850336
+          },
+          "chunk_gap_ms": {
+            "mean": 36.91839754104703,
+            "p50": 36.19747899938375,
+            "p95": 36.721177257277304,
+            "p99": 38.71273400072823
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.5350315627812936
+          }
+        },
+        "artifact": "comparisons/r3-f16-batched-c4/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-batched",
+        "concurrency": 1,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 23.90904195800249,
+          "requests_per_second": 0.5019021682708426,
+          "output_tokens_per_second": 32.12173876933392,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.385229250746,
+            "p50": 62.48425049852813,
+            "p95": 62.85599769471446,
+            "p99": 62.893233131908346
+          },
+          "e2e_ms": {
+            "mean": 1992.002208497676,
+            "p50": 1988.9776249983697,
+            "p95": 2003.9993249949475,
+            "p99": 2010.2631649961404
+          },
+          "tpot_ms": {
+            "mean": 30.62884094042746,
+            "p50": 30.58839517452436,
+            "p95": 30.81505122455484,
+            "p99": 30.91706632107537
+          },
+          "chunk_gap_ms": {
+            "mean": 30.62753257141575,
+            "p50": 30.512708006426692,
+            "p95": 30.986593243142124,
+            "p99": 32.622199852630736
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.5019021682708426
+          }
+        },
+        "artifact": "comparisons/r3-f16-batched-c1/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-batched",
+        "concurrency": 2,
+        "summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 18.742092666987446,
+          "requests_per_second": 0.6402700175064735,
+          "output_tokens_per_second": 40.977281120414304,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 123.56670483374425,
+            "p50": 132.93572899419814,
+            "p95": 153.92816904713982,
+            "p99": 154.00350100782816
+          },
+          "e2e_ms": {
+            "mean": 3120.681069585165,
+            "p50": 3106.8152920051944,
+            "p95": 4023.975551901094,
+            "p99": 4024.066210378369
+          },
+          "tpot_ms": {
+            "mean": 47.57324388494318,
+            "p50": 47.606242071427886,
+            "p95": 62.214082539682586,
+            "p99": 62.374497460275755
+          },
+          "chunk_gap_ms": {
+            "mean": 47.57168039287011,
+            "p50": 48.11033349687932,
+            "p95": 62.398656493314775,
+            "p99": 63.69562064355705
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 0.6402700175064735
+          }
+        },
+        "artifact": "comparisons/r3-f16-batched-c2/raw.json"
+      }
+    ],
+    "runtime-lock.json": {
+      "schema_version": 1,
+      "runtime": {
+        "repository": "https://github.com/ggml-org/llama.cpp.git",
+        "version": "1.1.1",
+        "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "cmake_flags": [
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DCMAKE_OSX_ARCHITECTURES=arm64",
+          "-DBUILD_SHARED_LIBS=OFF",
+          "-DGGML_METAL=ON",
+          "-DGGML_METAL_EMBED_LIBRARY=ON",
+          "-DLLAMA_BUILD_TESTS=OFF",
+          "-DLLAMA_BUILD_EXAMPLES=OFF",
+          "-DLLAMA_BUILD_APP=OFF",
+          "-DLLAMA_BUILD_SERVER=ON",
+          "-DLLAMA_BUILD_UI=OFF",
+          "-DLLAMA_USE_PREBUILT_UI=OFF",
+          "-DLLAMA_OPENSSL=OFF"
+        ]
+      },
+      "model": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+        "filename": "qwen2.5-1.5b-instruct-fp16.gguf",
+        "sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "bytes": 3560416288,
+        "quantization": "Q4_K_M",
+        "provenance": "Official Qwen F16 GGUF; Q4_K_M is derived locally from this exact file. Original safetensors conversion revision was not independently established."
+      },
+      "serving": {
+        "alias": "inference-model",
+        "context_per_slot": 2048,
+        "threads": 4,
+        "batch_size": 512,
+        "ubatch_size": 128
+      },
+      "profiles": [
+        {
+          "name": "f16-serial",
+          "slots": 1,
+          "quantization": "F16"
+        },
+        {
+          "name": "f16-batched",
+          "slots": 4,
+          "quantization": "F16"
+        },
+        {
+          "name": "q4-batched",
+          "slots": 4,
+          "quantization": "Q4_K_M"
+        }
+      ],
+      "budgets_s": {
+        "git": 180,
+        "configure": 120,
+        "build": 600,
+        "download": 1800,
+        "quantize": 300,
+        "startup": 120,
+        "request": 30,
+        "case": 120,
+        "verify": 600
+      }
+    },
+    "runtime-version.json": {
+      "argv": [
+        "<CACHE>/build/bin/llama-server",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "version: 1.1.1-dev (build 1, commit 1579b02)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64\n"
+    },
+    "source-files.json": {
+      "scripts/local-study.py": "4e602cf09b78cfb7c3d24c1d52b1b6cb97460138c0cc6cceed4b81bd28647d8c",
+      "scripts/local-inference.py": "2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13",
+      "configs/local-study.json": "879e91a8552874fc75f45b1481fd27574c0b7f056d4b88d32c4d644e5b52853d",
+      "configs/local-runtime-lock.json": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "src/inference_lab/benchmark.py": "621f8cd764e4473a0a958cb414fba237ce90992475697e4bd995c8e9cfc3b464",
+      "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+      "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98"
+    },
+    "study-config.json": {
+      "schema_version": 1,
+      "repetitions": 3,
+      "concurrencies": [
+        1,
+        2,
+        4
+      ],
+      "request_candidates": [
+        12,
+        24
+      ],
+      "pilot_requests": 4,
+      "pilot_warmups": 1,
+      "warmup_requests": 4,
+      "max_tokens": 64,
+      "seed": 42,
+      "budgets_s": {
+        "overall": 900,
+        "startup": 120,
+        "case": 90,
+        "request": 20
+      },
+      "identities": {
+        "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+        "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+        "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+        "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+        "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f"
+      },
+      "prompts": [
+        "Explain why the Moon has phases in three short sentences.",
+        "Describe how a queue helps an inference server handle requests.",
+        "Explain the difference between latency and throughput with an example.",
+        "Give three practical reasons to measure software performance repeatedly."
+      ]
+    },
+    "summary.txt": "Native Apple Metal fixed-output study\n\nRun-level medians across three repetitions; warmups excluded. See raw.json for each repeat.\nThroughput includes client scheduling and fsynced journal work. RSS snapshots are process RSS, not GPU memory.\nSmall-sample p95 is descriptive. No general quality, CUDA/AWQ or GPU Kubernetes conclusion.\n\nprofile | client concurrency | TTFT p50 ms | TTFT p95 ms | E2E p50 ms | output tokens/s\nf16-serial | 1 | 62.35 | 63.71 | 1989.96 | 31.80\nf16-serial | 2 | 2052.05 | 2092.12 | 3988.66 | 32.02\nf16-serial | 4 | 6029.08 | 6137.17 | 7983.60 | 31.99\nf16-batched | 1 | 62.48 | 65.23 | 1997.47 | 30.94\nf16-batched | 2 | 132.94 | 154.99 | 3154.13 | 40.12\nf16-batched | 4 | 308.84 | 330.33 | 2526.74 | 99.25\nq4-batched | 1 | 65.37 | 66.30 | 804.27 | 79.53\nq4-batched | 2 | 126.00 | 141.98 | 1364.69 | 93.95\nq4-batched | 4 | 283.01 | 298.20 | 1342.59 | 190.58\n\nSeparate EOS-allowed toy answer checks (eight per profile):\nq4-batched: 8/8 exact matches\nf16-batched: 8/8 exact matches\nExact mismatches are recorded results; these tasks do not establish general quality parity.\n",
+    "workload.jsonl": [
+      {
+        "prompt": "Explain why the Moon has phases in three short sentences."
+      },
+      {
+        "prompt": "Describe how a queue helps an inference server handle requests."
+      },
+      {
+        "prompt": "Explain the difference between latency and throughput with an example."
+      },
+      {
+        "prompt": "Give three practical reasons to measure software performance repeatedly."
+      }
+    ]
+  }
+}

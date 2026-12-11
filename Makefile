@@ -10,7 +10,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -21,6 +21,7 @@ test:
 
 ci:
 	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day20.command
 	bash -n verify-day19.command
 	bash -n verify-day18.command
 	bash -n retry-day18.command
@@ -68,6 +69,7 @@ quality-report:
 
 unit:
 	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day20.command
 	bash -n verify-day19.command
 	bash -n verify-day18.command
 	bash -n retry-day18.command
@@ -92,6 +94,7 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_k8s_client.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_kubernetes.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_apt_install.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_local_study.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
@@ -104,3 +107,9 @@ local-k8s-plan:
 
 local-k8s-verify:
 	$(PYTHON) scripts/local-kubernetes.py run
+
+local-study-plan:
+	$(PYTHON) scripts/local-study.py plan
+
+local-study:
+	$(PYTHON) scripts/local-study.py run
