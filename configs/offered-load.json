@@ -1,0 +1,18 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "model": "inference-model",
+  "backend": "mock",
+  "label": "synthetic-offered-load",
+  "num_requests": 24,
+  "max_tokens": 32,
+  "warmup_requests": 0,
+  "timeout_s": 10.0,
+  "seed": 42,
+  "ttft_slo_ms": 500.0,
+  "e2e_slo_ms": 5000.0,
+  "ignore_eos": false,
+  "comparison_group": "qwen2.5-1.5b",
+  "workload": "data/prompts.jsonl",
+  "max_inflight": 4,
+  "rate_rps": 2.0
+}

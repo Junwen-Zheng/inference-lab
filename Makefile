@@ -7,6 +7,8 @@ REPORT_DIR ?= results/metal-study-report
 SLO_DIR ?= results/metal-study-slo
 TTFT_MS ?= 500
 E2E_MS ?= 5000
+OFFERED_CONFIG ?= configs/offered-load.json
+OFFERED_OUTPUT ?= results/offered-load.json
 QUALITY_DIR ?= results/quality-$(PROFILE)
 QUALITY_ENVIRONMENT ?= results/environment.json
 QUALITY_REFERENCE ?= results/quality-batched/quality.json
@@ -14,7 +16,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check offered-plan offered-load offered-smoke
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -35,6 +37,7 @@ ci:
 	$(MAKE) check PYTHON="$(PYTHON)"
 	$(MAKE) study-check PYTHON="$(PYTHON)"
 	$(MAKE) smoke PYTHON="$(PYTHON)"
+	$(MAKE) offered-smoke PYTHON="$(PYTHON)"
 
 smoke:
 	$(PYTHON) scripts/smoke.py
@@ -105,6 +108,7 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_report.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_slo.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_check.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_offered_load.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
@@ -132,3 +136,12 @@ study-slo:
 
 study-check:
 	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -m inference_lab.study_check --root "$(CURDIR)"
+
+offered-plan:
+	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -m inference_lab.offered_load --config "$(OFFERED_CONFIG)" --plan
+
+offered-load:
+	$(PYTHON) -m inference_lab.offered_load --config "$(OFFERED_CONFIG)" --output "$(OFFERED_OUTPUT)"
+
+offered-smoke:
+	$(PYTHON) scripts/offered-smoke.py

@@ -5,7 +5,7 @@ and manual dispatch. See the [run history](https://github.com/Junwen-Zheng/infer
 
 | Job | Checks |
 | --- | --- |
-| Python 3.10 and 3.12 | Shell syntax, compilation/import, unit and HTTP integration tests, committed-report consistency, synthetic HTTP smoke check. |
+| Python 3.10 and 3.12 | Shell syntax, compilation/import, unit and HTTP integration tests, committed-report consistency, closed-loop and offered-load synthetic HTTP checks. |
 | Kubernetes manifests | Kustomize renders for baseline, batched, AWQ and Prometheus with kubectl 1.35.0. |
 | Prometheus rules | Configuration and seven rule scenarios with Promtool 3.15.1. |
 
@@ -21,7 +21,8 @@ Run the Python job locally:
 make ci
 ```
 
-It opens temporary loopback ports and writes `results/smoke.json`. Where socket
+It opens temporary loopback ports and writes `results/smoke.json` and
+`results/offered-smoke.json`. Where socket
 binding is restricted, run these offline checks instead:
 
 ```bash
@@ -32,7 +33,7 @@ make study-check
 `study-check` regenerates ten committed report files in temporary directories
 and checks exact bytes against saved evidence. It changes no repository files;
 see [report checks](day23-study-check.md) for scope and repair commands. Offline
-checks exclude the eight HTTP integration tests and synthetic smoke check.
+checks exclude the eight HTTP integration tests and both synthetic HTTP checks.
 
 With kubectl installed, `make k8s-render PROFILE=baseline` (also `batched` and
 `awq`) and `make monitoring-render` render manifests without contacting a
