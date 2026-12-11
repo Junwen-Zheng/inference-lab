@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Native Metal profile comparison</title>
+<desc id="chart-desc">Median of three run values at client concurrency one, two and four; whiskers show observed minimum and maximum.</desc>
+<rect width="1080" height="440" fill="#fff"/>
+<g font-family="system-ui,sans-serif" fill="#18202a">
+<text x="60" y="30" font-size="15" font-weight="600">Output throughput · tokens/s</text>
+<path d="M60 310.00h265" stroke="#e0e5e9"/><text x="53" y="314.00" text-anchor="end" font-size="10">0</text>
+<path d="M60 248.75h265" stroke="#e0e5e9"/><text x="53" y="252.75" text-anchor="end" font-size="10">58</text>
+<path d="M60 187.50h265" stroke="#e0e5e9"/><text x="53" y="191.50" text-anchor="end" font-size="10">115</text>
+<path d="M60 126.25h265" stroke="#e0e5e9"/><text x="53" y="130.25" text-anchor="end" font-size="10">173</text>
+<path d="M60 65.00h265" stroke="#e0e5e9"/><text x="53" y="69.00" text-anchor="end" font-size="10">231</text>
+<path d="M78 275.84V277.26M74 275.84h8M74 277.26h8" stroke="#2563a6" fill="none"/><circle cx="78" cy="276.23" r="4" fill="#2563a6"/><text x="78" y="266.23" text-anchor="middle" fill="#2563a6" font-size="10">31.8</text>
+<path d="M182 275.84V276.63M178 275.84h8M178 276.63h8" stroke="#2563a6" fill="none"/><circle cx="182" cy="276.00" r="4" fill="#2563a6"/><text x="182" y="266.00" text-anchor="middle" fill="#2563a6" font-size="10">32.0</text>
+<path d="M286 276.00V278.40M282 276.00h8M282 278.40h8" stroke="#2563a6" fill="none"/><circle cx="286" cy="276.03" r="4" fill="#2563a6"/><text x="286" y="266.03" text-anchor="middle" fill="#2563a6" font-size="10">32.0</text>
+<polyline points="78,276.23 182,276.00 286,276.03" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M83 275.89V278.75M79 275.89h8M79 278.75h8" stroke="#d36a15" fill="none"/><circle cx="83" cy="277.15" r="4" fill="#d36a15"/><text x="83" y="256.15" text-anchor="middle" fill="#d36a15" font-size="10">30.9</text>
+<path d="M187 266.49V273.00M183 266.49h8M183 273.00h8" stroke="#d36a15" fill="none"/><circle cx="187" cy="267.40" r="4" fill="#d36a15"/><text x="187" y="246.40" text-anchor="middle" fill="#d36a15" font-size="10">40.1</text>
+<path d="M291 201.19V205.68M287 201.19h8M287 205.68h8" stroke="#d36a15" fill="none"/><circle cx="291" cy="204.61" r="4" fill="#d36a15"/><text x="291" y="183.61" text-anchor="middle" fill="#d36a15" font-size="10">99.3</text>
+<polyline points="83,277.15 187,267.40 291,204.61" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M88 224.35V227.27M84 224.35h8M84 227.27h8" stroke="#13836c" fill="none"/><circle cx="88" cy="225.56" r="4" fill="#13836c"/><text x="88" y="193.56" text-anchor="middle" fill="#13836c" font-size="10">79.5</text>
+<path d="M192 210.02V216.93M188 210.02h8M188 216.93h8" stroke="#13836c" fill="none"/><circle cx="192" cy="210.24" r="4" fill="#13836c"/><text x="192" y="178.24" text-anchor="middle" fill="#13836c" font-size="10">94.0</text>
+<path d="M296 102.37V107.69M292 102.37h8M292 107.69h8" stroke="#13836c" fill="none"/><circle cx="296" cy="107.64" r="4" fill="#13836c"/><text x="296" y="75.64" text-anchor="middle" fill="#13836c" font-size="10">190.6</text>
+<polyline points="88,225.56 192,210.24 296,107.64" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="83" y="335" font-size="12" text-anchor="middle">1</text>
+<text x="187" y="335" font-size="12" text-anchor="middle">2</text>
+<text x="291" y="335" font-size="12" text-anchor="middle">4</text>
+<text x="192.5" y="360" font-size="12" text-anchor="middle">Client concurrency</text>
+<text x="420" y="30" font-size="15" font-weight="600">Time to first token · p95 ms</text>
+<path d="M420 310.00h265" stroke="#e0e5e9"/><text x="413" y="314.00" text-anchor="end" font-size="10">0</text>
+<path d="M420 248.75h265" stroke="#e0e5e9"/><text x="413" y="252.75" text-anchor="end" font-size="10">1927</text>
+<path d="M420 187.50h265" stroke="#e0e5e9"/><text x="413" y="191.50" text-anchor="end" font-size="10">3853</text>
+<path d="M420 126.25h265" stroke="#e0e5e9"/><text x="413" y="130.25" text-anchor="end" font-size="10">5780</text>
+<path d="M420 65.00h265" stroke="#e0e5e9"/><text x="413" y="69.00" text-anchor="end" font-size="10">7707</text>
+<path d="M438 307.89V308.02M434 307.89h8M434 308.02h8" stroke="#2563a6" fill="none"/><circle cx="438" cy="307.97" r="4" fill="#2563a6"/><text x="438" y="297.97" text-anchor="middle" fill="#2563a6" font-size="10">63.7</text>
+<path d="M542 240.23V244.68M538 240.23h8M538 244.68h8" stroke="#2563a6" fill="none"/><circle cx="542" cy="243.49" r="4" fill="#2563a6"/><text x="542" y="233.49" text-anchor="middle" fill="#2563a6" font-size="10">2092.1</text>
+<path d="M646 102.37V115.44M642 102.37h8M642 115.44h8" stroke="#2563a6" fill="none"/><circle cx="646" cy="114.90" r="4" fill="#2563a6"/><text x="646" y="104.90" text-anchor="middle" fill="#2563a6" font-size="10">6137.2</text>
+<polyline points="438,307.97 542,243.49 646,114.90" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M443 307.78V308.00M439 307.78h8M439 308.00h8" stroke="#d36a15" fill="none"/><circle cx="443" cy="307.93" r="4" fill="#d36a15"/><text x="443" y="286.93" text-anchor="middle" fill="#d36a15" font-size="10">65.2</text>
+<path d="M547 304.85V305.11M543 304.85h8M543 305.11h8" stroke="#d36a15" fill="none"/><circle cx="547" cy="305.07" r="4" fill="#d36a15"/><text x="547" y="284.07" text-anchor="middle" fill="#d36a15" font-size="10">155.0</text>
+<path d="M651 299.35V300.06M647 299.35h8M647 300.06h8" stroke="#d36a15" fill="none"/><circle cx="651" cy="299.50" r="4" fill="#d36a15"/><text x="651" y="278.50" text-anchor="middle" fill="#d36a15" font-size="10">330.3</text>
+<polyline points="443,307.93 547,305.07 651,299.50" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M448 307.86V307.94M444 307.86h8M444 307.94h8" stroke="#13836c" fill="none"/><circle cx="448" cy="307.89" r="4" fill="#13836c"/><text x="448" y="275.89" text-anchor="middle" fill="#13836c" font-size="10">66.3</text>
+<path d="M552 305.34V305.51M548 305.34h8M548 305.51h8" stroke="#13836c" fill="none"/><circle cx="552" cy="305.49" r="4" fill="#13836c"/><text x="552" y="273.49" text-anchor="middle" fill="#13836c" font-size="10">142.0</text>
+<path d="M656 300.49V300.92M652 300.49h8M652 300.92h8" stroke="#13836c" fill="none"/><circle cx="656" cy="300.52" r="4" fill="#13836c"/><text x="656" y="268.52" text-anchor="middle" fill="#13836c" font-size="10">298.2</text>
+<polyline points="448,307.89 552,305.49 656,300.52" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="443" y="335" font-size="12" text-anchor="middle">1</text>
+<text x="547" y="335" font-size="12" text-anchor="middle">2</text>
+<text x="651" y="335" font-size="12" text-anchor="middle">4</text>
+<text x="552.5" y="360" font-size="12" text-anchor="middle">Client concurrency</text>
+<text x="780" y="30" font-size="15" font-weight="600">End-to-end latency · p95 ms</text>
+<path d="M780 310.00h265" stroke="#e0e5e9"/><text x="773" y="314.00" text-anchor="end" font-size="10">0</text>
+<path d="M780 248.75h265" stroke="#e0e5e9"/><text x="773" y="252.75" text-anchor="end" font-size="10">2564</text>
+<path d="M780 187.50h265" stroke="#e0e5e9"/><text x="773" y="191.50" text-anchor="end" font-size="10">5128</text>
+<path d="M780 126.25h265" stroke="#e0e5e9"/><text x="773" y="130.25" text-anchor="end" font-size="10">7692</text>
+<path d="M780 65.00h265" stroke="#e0e5e9"/><text x="773" y="69.00" text-anchor="end" font-size="10">10256</text>
+<path d="M798 258.29V262.41M794 258.29h8M794 262.41h8" stroke="#2563a6" fill="none"/><circle cx="798" cy="259.74" r="4" fill="#2563a6"/><text x="798" y="249.74" text-anchor="middle" fill="#2563a6" font-size="10">2103.8</text>
+<path d="M902 210.51V214.84M898 210.51h8M898 214.84h8" stroke="#2563a6" fill="none"/><circle cx="902" cy="213.59" r="4" fill="#2563a6"/><text x="902" y="203.59" text-anchor="middle" fill="#2563a6" font-size="10">4035.8</text>
+<path d="M1006 102.37V117.44M1002 102.37h8M1002 117.44h8" stroke="#2563a6" fill="none"/><circle cx="1006" cy="117.29" r="4" fill="#2563a6"/><text x="1006" y="107.29" text-anchor="middle" fill="#2563a6" font-size="10">8067.0</text>
+<polyline points="798,259.74 902,213.59 1006,117.29" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M803 253.65V262.13M799 253.65h8M799 262.13h8" stroke="#d36a15" fill="none"/><circle cx="803" cy="256.09" r="4" fill="#d36a15"/><text x="803" y="235.09" text-anchor="middle" fill="#d36a15" font-size="10">2256.9</text>
+<path d="M907 204.51V213.87M903 204.51h8M903 213.87h8" stroke="#d36a15" fill="none"/><circle cx="907" cy="211.12" r="4" fill="#d36a15"/><text x="907" y="190.12" text-anchor="middle" fill="#d36a15" font-size="10">4139.2</text>
+<path d="M1011 245.93V249.34M1007 245.93h8M1007 249.34h8" stroke="#d36a15" fill="none"/><circle cx="1011" cy="247.36" r="4" fill="#d36a15"/><text x="1011" y="226.36" text-anchor="middle" fill="#d36a15" font-size="10">2622.2</text>
+<polyline points="803,256.09 907,211.12 1011,247.36" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M808 289.07V290.94M804 289.07h8M804 290.94h8" stroke="#13836c" fill="none"/><circle cx="808" cy="290.76" r="4" fill="#13836c"/><text x="808" y="258.76" text-anchor="middle" fill="#13836c" font-size="10">805.6</text>
+<path d="M912 271.13V271.20M908 271.13h8M908 271.20h8" stroke="#13836c" fill="none"/><circle cx="912" cy="271.14" r="4" fill="#13836c"/><text x="912" y="239.14" text-anchor="middle" fill="#13836c" font-size="10">1626.7</text>
+<path d="M1016 277.77V278.53M1012 277.77h8M1012 278.53h8" stroke="#13836c" fill="none"/><circle cx="1016" cy="277.89" r="4" fill="#13836c"/><text x="1016" y="245.89" text-anchor="middle" fill="#13836c" font-size="10">1344.2</text>
+<polyline points="808,290.76 912,271.14 1016,277.89" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="803" y="335" font-size="12" text-anchor="middle">1</text>
+<text x="907" y="335" font-size="12" text-anchor="middle">2</text>
+<text x="1011" y="335" font-size="12" text-anchor="middle">4</text>
+<text x="912.5" y="360" font-size="12" text-anchor="middle">Client concurrency</text>
+<circle cx="200" cy="392" r="5" fill="#2563a6"/><text x="212" y="397" font-size="13">f16-serial</text>
+<circle cx="490" cy="392" r="5" fill="#d36a15"/><text x="502" y="397" font-size="13">f16-batched</text>
+<circle cx="780" cy="392" r="5" fill="#13836c"/><text x="792" y="397" font-size="13">q4-batched</text>
+<text x="540" y="430" text-anchor="middle" font-size="12">Medians of three run values; min/max whiskers are not confidence intervals.</text></g></svg>

@@ -31,6 +31,7 @@ Python 3.10+ and Make:
 make unit
 make check
 make smoke
+make study-report
 ```
 
 On Apple Silicon, `verify-day20.command` repeats the study using the existing
@@ -39,6 +40,7 @@ Day 18 model cache. See [local setup](docs/day18-local.md) and
 
 ## Documentation
 
+- [Study report](docs/reports/metal-study/README.md)
 - [Benchmark commands and metrics](docs/benchmarking.md)
 - [Repeated sweeps and reports](docs/sweeps.md)
 - [Docker serving](docs/local-serving.md) and [Kubernetes profiles](docs/kubernetes.md)

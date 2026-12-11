@@ -3,6 +3,7 @@ PROMTOOL ?= promtool
 PROFILE ?= baseline
 SWEEP_DIR ?= results/mock-sweep
 SUMMARY_DIR ?= $(SWEEP_DIR)-summary
+REPORT_DIR ?= results/metal-study-report
 QUALITY_DIR ?= results/quality-$(PROFILE)
 QUALITY_ENVIRONMENT ?= results/environment.json
 QUALITY_REFERENCE ?= results/quality-batched/quality.json
@@ -10,7 +11,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -21,6 +22,7 @@ test:
 
 ci:
 	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day21.command
 	bash -n verify-day20.command
 	bash -n verify-day19.command
 	bash -n verify-day18.command
@@ -69,6 +71,7 @@ quality-report:
 
 unit:
 	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day21.command
 	bash -n verify-day20.command
 	bash -n verify-day19.command
 	bash -n verify-day18.command
@@ -95,6 +98,7 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_kubernetes.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_apt_install.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_study.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_study_report.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
@@ -113,3 +117,6 @@ local-study-plan:
 
 local-study:
 	$(PYTHON) scripts/local-study.py run
+
+study-report:
+	$(PYTHON) -m inference_lab.study_report docs/evidence/day20-metal-study --output-dir "$(REPORT_DIR)"

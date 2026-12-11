@@ -1,0 +1,82 @@
+{
+  "counts": {
+    "comparison_cases": 27,
+    "comparison_measured_requests": 324,
+    "comparison_warmups": 108,
+    "paired_answers": 16,
+    "pilot_cases": 6,
+    "pilot_measured_requests": 24,
+    "pilot_warmups": 6,
+    "published_files": 11,
+    "server_sessions": 12,
+    "source_artifacts": 368
+  },
+  "file_sha256": {
+    "README.md": "8dad7de5578c995e4c0be57ae0bd729a207c8871fd239ded0438f157dc0d8125",
+    "answers.json": "21c7f4c2e04722e7a9de82b88f584fe495600525b92d85e874733e1a3e75cbde",
+    "f16-batched.json": "f6d3098be7076669355865a31a6c77a6cb8bdd2c783f268f98d142215b6cffe5",
+    "f16-serial.json": "bab3305ee9e79705788ca4908f300e84836a7fd1ff7c65e5f4938fd4a8fa1e44",
+    "manifest.json": "57defebbca06b1872465c95a050482a84a8ec81bcee61084be467ccd16bd0603",
+    "metadata.json": "4bab2868e04b538fee8637331c396133f0ebb0ca3dfbdd5b12594a3441ee75f0",
+    "pilot.json": "a3fe07a916396dbcaee14a82cacb310619ea02a4405a6a9b3452ce68e1a92041",
+    "q4-batched.json": "2a9d1565759ebb07b5709f330bd882d280a7b6c58612d92e7d4d91558c235dff",
+    "server-logs.log": "8083a08680febcf335c9cd0d5951d5ba202221956699ed402bbd6191d75dbab7",
+    "servers.json": "b93fbd2759ea3ebd4cf1a638a40c63fbddcc39991b121fb93fb86caa119cf27d",
+    "summary.json": "6c5ed3f9aea9d1b37738ffb70b9078f24519ae59a3b278b296b5e574c09c66cf",
+    "verification.json": "07b31d5d140be788653ac7443b7c3ed56f3903792e4b412e490b3dbdf322efd2"
+  },
+  "integrity_scope": "Published bytes, complete source mapping, logs, request journals, controls and recomputed summaries. Original JSON source bytes are represented as parsed values; original archive hashes are recorded, not independently rehashed here.",
+  "limits": [
+    "The Apple M4 / 16 GB host started on battery at 74%; power state and thermals were not controlled.",
+    "A frozen shared request count per case, four warmups and three repetitions; fixed 64-token outputs with EOS ignored.",
+    "Closed-loop local HTTP: wall-clock throughput includes client scheduling and synchronous journal writes; request latencies time the HTTP stream.",
+    "p95 means the median of three per-run p95 values, not a pooled percentile. Whiskers are observed min/max, not confidence intervals.",
+    "Profiles change slot count, batching and total context allocation together; ratios describe configured profiles, not an isolated causal toggle.",
+    "Eight paired toy tasks per format are a smoke check, not a general quality evaluation. Parsed responses are retained, not wire-level SSE frames.",
+    "Model/source hashes are recorded identities; model weights are not bundled. Unsigned checksums establish file integrity, not independent authenticity.",
+    "These are native Apple Metal results. CPU Kubernetes was verified separately; NVIDIA/vLLM, AWQ and GPU Kubernetes remain unverified."
+  ],
+  "paired_answers": {
+    "f16-batched": {
+      "count": 8,
+      "exact_matches": 8,
+      "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+    },
+    "q4-batched": {
+      "count": 8,
+      "exact_matches": 8,
+      "scope": "Eight deterministic toy tasks; exact mismatches are results, not execution failures"
+    }
+  },
+  "provenance": {
+    "host": {
+      "chip": "Apple M4",
+      "macos": "27.0.1",
+      "memory": "16 GB",
+      "python": "3.12.14"
+    },
+    "identities": {
+      "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+      "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+      "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+      "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+      "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44"
+    },
+    "original_archive_sha256": "2586e1d8a8346686a02d14dbcb3dcde73a4e908cd50b4b08b6e22eef71428c45",
+    "published_commit": "aed83343d50438d11d57a54fbd85e081cf01ca34",
+    "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "source_files": {
+      "configs/local-runtime-lock.json": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "configs/local-study.json": "879e91a8552874fc75f45b1481fd27574c0b7f056d4b88d32c4d644e5b52853d",
+      "scripts/local-inference.py": "2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13",
+      "scripts/local-study.py": "4e602cf09b78cfb7c3d24c1d52b1b6cb97460138c0cc6cceed4b81bd28647d8c",
+      "src/inference_lab/benchmark.py": "621f8cd764e4473a0a958cb414fba237ce90992475697e4bd995c8e9cfc3b464",
+      "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+      "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98"
+    }
+  },
+  "schema_version": 1,
+  "status": "pass"
+}
