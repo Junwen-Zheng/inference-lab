@@ -1,58 +1,45 @@
 # CI checks
 
-`.github/workflows/ci.yml` runs on pushes to `main`, pull requests and manual
-dispatch. [Run #3](https://github.com/Junwen-Zheng/inference-lab/actions/runs/45564811881)
-passed all jobs on 25 November 2026 at commit
-[`3327708`](https://github.com/Junwen-Zheng/inference-lab/commit/3327708b993bacd5496f71efd6561db6dabc2ed2).
+The [workflow](../.github/workflows/ci.yml) runs on pushes to `main`, pull requests
+and manual dispatch. See the [run history](https://github.com/Junwen-Zheng/inference-lab/actions).
 
 | Job | Checks |
 | --- | --- |
-| Python | Bash syntax, Python compilation/import, the full test suite and synthetic HTTP smoke check on Python 3.10 and 3.12. |
-| Manifests | Kustomize renders for baseline, batched, AWQ and Prometheus using kubectl 1.35.0. |
-| Prometheus | Config validation and seven rule-test scenarios with Promtool from Prometheus 3.15.1. |
+| Python 3.10 and 3.12 | Shell syntax, compilation/import, unit and HTTP integration tests, committed-report consistency, synthetic HTTP smoke check. |
+| Kubernetes manifests | Kustomize renders for baseline, batched, AWQ and Prometheus with kubectl 1.35.0. |
+| Prometheus rules | Configuration and seven rule scenarios with Promtool 3.15.1. |
 
-The workflow uses Ubuntu 24.04 runners. Actions are pinned to commit SHAs;
-kubectl's download is checked against its official SHA-256 file. Promtool runs
-with a read-only repository mount and container networking disabled. Downloads
-and the image pull require runner network access. The project needs no third-party
-Python packages, model weights, GPU or cluster credentials.
+Actions use pinned SHAs on Ubuntu 24.04 runners. The kubectl download is
+SHA-256 checked. Promtool uses a read-only repository mount and disabled
+container networking. Jobs have ten-minute timeouts; a newer run cancels an
+older run for the same ref. The workflow has read-only repository permissions
+and does not deploy resources or need model weights or cluster credentials.
 
-Jobs have ten-minute timeouts. A newer run cancels an older run for the same
-workflow and ref. The token has read access to repository contents, and checkout
-does not retain credentials. The workflow does not deploy resources.
-
-## Run locally
-
-With Python 3.10+ and Make:
+Run the Python job locally:
 
 ```bash
 make ci
 ```
 
-This checks Bash syntax, runs `make check`, then `make smoke`. It opens temporary
-loopback HTTP ports and saves `results/smoke.json`. Use `make unit` where socket
-binding is restricted; that runs the offline tests and does not cover the eight
-HTTP integration tests or the smoke check.
-
-With kubectl installed, render the manifests without contacting a cluster:
+It opens temporary loopback ports and writes `results/smoke.json`. Where socket
+binding is restricted, run these offline checks instead:
 
 ```bash
-make k8s-render PROFILE=baseline
-make k8s-render PROFILE=batched
-make k8s-render PROFILE=awq
-make monitoring-render
+make unit
+make study-check
 ```
 
-With Promtool 3.15.1 installed:
+`study-check` regenerates ten committed report files in temporary directories
+and checks exact bytes against saved evidence. It changes no repository files;
+see [report checks](day23-study-check.md) for scope and repair commands. Offline
+checks exclude the eight HTTP integration tests and synthetic smoke check.
 
-```bash
-make monitoring-check
-```
+With kubectl installed, `make k8s-render PROFILE=baseline` (also `batched` and
+`awq`) and `make monitoring-render` render manifests without contacting a
+cluster. With Promtool 3.15.1 installed, `make monitoring-check` checks its
+configuration and rules. Runner downloads and image pulls need network access.
 
-The same Promtool commands run in the workflow's Docker container. Logs show
-which assertion or validation failed; rerun the failing command after fixing it.
-HTTP checks and Promtool tests remain unrun in the restricted preparation
-environment; they passed on GitHub's runners in the linked run. CI checks
-protocol behaviour, rendering and rule fixtures. GPU performance, model quality,
-live metrics and cluster readiness still need separate validation. Rendering
-does not validate Kubernetes API schemas.
+CI verifies code, protocol behaviour, generated reports, manifests and rule
+fixtures. It does not establish inference performance, general model quality,
+cluster readiness or signed evidence authenticity. Rendering does not validate
+Kubernetes API schemas.

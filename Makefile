@@ -14,7 +14,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -33,6 +33,7 @@ ci:
 	bash -n deploy/docker/run.sh
 	bash -n scripts/deploy.sh
 	$(MAKE) check PYTHON="$(PYTHON)"
+	$(MAKE) study-check PYTHON="$(PYTHON)"
 	$(MAKE) smoke PYTHON="$(PYTHON)"
 
 smoke:
@@ -103,6 +104,7 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_study.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_report.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_slo.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_study_check.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
@@ -127,3 +129,6 @@ study-report:
 
 study-slo:
 	$(PYTHON) -m inference_lab.study_slo docs/evidence/day20-metal-study --ttft-ms "$(TTFT_MS)" --e2e-ms "$(E2E_MS)" --output-dir "$(SLO_DIR)"
+
+study-check:
+	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -m inference_lab.study_check --root "$(CURDIR)"

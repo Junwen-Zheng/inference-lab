@@ -29,8 +29,7 @@ Python 3.10+ and Make:
 
 ```bash
 make unit
-make study-report
-make study-slo
+make study-check
 ```
 
 On Apple Silicon, `verify-day20.command` repeats the study using the existing
