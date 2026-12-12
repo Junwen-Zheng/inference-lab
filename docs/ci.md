@@ -30,7 +30,7 @@ make unit
 make study-check
 ```
 
-`study-check` regenerates ten committed report files in temporary directories
+`study-check` regenerates fourteen committed report files in temporary directories
 and checks exact bytes against saved evidence. It changes no repository files;
 see [report checks](day23-study-check.md) for scope and repair commands. Offline
 checks exclude the eight HTTP integration tests and both synthetic HTTP checks.

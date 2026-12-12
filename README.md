@@ -36,6 +36,8 @@ make unit
 make study-check
 ```
 
+See [report reproduction](docs/reproducing.md) for the saved-data checks and outputs.
+
 On Apple Silicon, `verify-day20.command` repeats the study using the existing
 Day 18 model cache. See [local setup](docs/day18-local.md) and
 [study commands](docs/day20-study.md).
