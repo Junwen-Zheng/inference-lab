@@ -49,7 +49,7 @@ Day 18 model cache. See [local setup](docs/day18-local.md) and
 - [Repeated sweeps and reports](docs/sweeps.md)
 - [Docker serving](docs/local-serving.md) and [Kubernetes profiles](docs/kubernetes.md)
 - [Prometheus monitoring](docs/monitoring.md)
-- [Experiment design](docs/experiment.md)
+- [Technical writeup](docs/results.md) and [presentation guide](docs/presenting.md)
 
 ## Development
 

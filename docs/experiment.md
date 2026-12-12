@@ -1,5 +1,9 @@
 # Batching and quantisation experiment
 
+The [final local writeup](results.md) covers the measured Metal results, CPU
+Kubernetes check and limitations. The NVIDIA design below is retained for a
+future execution on that hardware.
+
 The original experiment below targets vLLM on NVIDIA GPUs and Kubernetes; that
 comparison remains pending. Day 18 completed a separate [native Metal smoke
 check](evidence/day18-metal-smoke/README.md) on an Apple M4, with real request
