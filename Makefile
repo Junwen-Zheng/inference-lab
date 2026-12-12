@@ -9,6 +9,7 @@ TTFT_MS ?= 500
 E2E_MS ?= 5000
 OFFERED_CONFIG ?= configs/offered-load.json
 OFFERED_OUTPUT ?= results/offered-load.json
+OFFERED_REPORT_DIR ?= results/offered-study-report
 QUALITY_DIR ?= results/quality-$(PROFILE)
 QUALITY_ENVIRONMENT ?= results/environment.json
 QUALITY_REFERENCE ?= results/quality-batched/quality.json
@@ -16,7 +17,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check offered-plan offered-load offered-smoke local-offered-plan local-offered-study
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check offered-plan offered-load offered-smoke local-offered-plan local-offered-study offered-report
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -112,6 +113,7 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_check.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_offered_load.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_local_offered_study.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_offered_report.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
@@ -154,3 +156,6 @@ local-offered-plan:
 
 local-offered-study:
 	$(PYTHON) scripts/local-offered-study.py run
+
+offered-report:
+	$(PYTHON) -m inference_lab.offered_report docs/evidence/day25-metal-offered --output-dir "$(OFFERED_REPORT_DIR)"

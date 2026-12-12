@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 800" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Metal offered-arrival probe</title>
+<desc id="chart-desc">Admission outcomes, full-drain throughput and successful-response arrival latency. Medians of three run values; min/max whiskers. Profiles: f16-serial, f16-batched, q4-batched.</desc>
+<rect width="1080" height="800" fill="#fff"/><g font-family="system-ui,sans-serif" fill="#18202a">
+<text x="65" y="35" font-size="14" font-weight="600">Successful / scheduled · %</text>
+<path d="M65 290.00h265" stroke="#e0e5e9"/><text x="58" y="294.00" text-anchor="end" font-size="10">0</text>
+<path d="M65 233.75h265" stroke="#e0e5e9"/><text x="58" y="237.75" text-anchor="end" font-size="10">25</text>
+<path d="M65 177.50h265" stroke="#e0e5e9"/><text x="58" y="181.50" text-anchor="end" font-size="10">50</text>
+<path d="M65 121.25h265" stroke="#e0e5e9"/><text x="58" y="125.25" text-anchor="end" font-size="10">75</text>
+<path d="M65 65.00h265" stroke="#e0e5e9"/><text x="58" y="69.00" text-anchor="end" font-size="10">100</text>
+<path d="M84 65.00V65.00M80 65.00h8M80 65.00h8" stroke="#2563a6" fill="none"/><circle cx="84" cy="65.00" r="4" fill="#2563a6"><title>f16-serial: 100.000</title></circle>
+<path d="M187 93.12V93.12M183 93.12h8M183 93.12h8" stroke="#2563a6" fill="none"/><circle cx="187" cy="93.12" r="4" fill="#2563a6"><title>f16-serial: 87.500</title></circle>
+<path d="M290 191.56V191.56M286 191.56h8M286 191.56h8" stroke="#2563a6" fill="none"/><circle cx="290" cy="191.56" r="4" fill="#2563a6"><title>f16-serial: 43.750</title></circle>
+<polyline points="84,65.00 187,93.12 290,191.56" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M90 65.00V65.00M86 65.00h8M86 65.00h8" stroke="#d36a15" fill="none"/><circle cx="90" cy="65.00" r="4" fill="#d36a15"><title>f16-batched: 100.000</title></circle>
+<path d="M193 65.00V65.00M189 65.00h8M189 65.00h8" stroke="#d36a15" fill="none"/><circle cx="193" cy="65.00" r="4" fill="#d36a15"><title>f16-batched: 100.000</title></circle>
+<path d="M296 121.25V135.31M292 121.25h8M292 135.31h8" stroke="#d36a15" fill="none"/><circle cx="296" cy="121.25" r="4" fill="#d36a15"><title>f16-batched: 75.000</title></circle>
+<polyline points="90,65.00 193,65.00 296,121.25" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M96 65.00V65.00M92 65.00h8M92 65.00h8" stroke="#13836c" fill="none"/><circle cx="96" cy="65.00" r="4" fill="#13836c"><title>q4-batched: 100.000</title></circle>
+<path d="M199 65.00V65.00M195 65.00h8M195 65.00h8" stroke="#13836c" fill="none"/><circle cx="199" cy="65.00" r="4" fill="#13836c"><title>q4-batched: 100.000</title></circle>
+<path d="M302 65.00V65.00M298 65.00h8M298 65.00h8" stroke="#13836c" fill="none"/><circle cx="302" cy="65.00" r="4" fill="#13836c"><title>q4-batched: 100.000</title></circle>
+<polyline points="96,65.00 199,65.00 302,65.00" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="90" y="315" text-anchor="middle" font-size="12">0.5</text>
+<text x="193" y="315" text-anchor="middle" font-size="12">1</text>
+<text x="296" y="315" text-anchor="middle" font-size="12">2</text>
+<text x="197.5" y="338" text-anchor="middle" font-size="12">Offered requests/s · eight-second window</text>
+<text x="420" y="35" font-size="14" font-weight="600">Client rejected / scheduled · %</text>
+<path d="M420 290.00h265" stroke="#e0e5e9"/><text x="413" y="294.00" text-anchor="end" font-size="10">0</text>
+<path d="M420 233.75h265" stroke="#e0e5e9"/><text x="413" y="237.75" text-anchor="end" font-size="10">25</text>
+<path d="M420 177.50h265" stroke="#e0e5e9"/><text x="413" y="181.50" text-anchor="end" font-size="10">50</text>
+<path d="M420 121.25h265" stroke="#e0e5e9"/><text x="413" y="125.25" text-anchor="end" font-size="10">75</text>
+<path d="M420 65.00h265" stroke="#e0e5e9"/><text x="413" y="69.00" text-anchor="end" font-size="10">100</text>
+<path d="M439 290.00V290.00M435 290.00h8M435 290.00h8" stroke="#2563a6" fill="none"/><circle cx="439" cy="290.00" r="4" fill="#2563a6"><title>f16-serial: 0.000</title></circle>
+<path d="M542 261.88V261.88M538 261.88h8M538 261.88h8" stroke="#2563a6" fill="none"/><circle cx="542" cy="261.88" r="4" fill="#2563a6"><title>f16-serial: 12.500</title></circle>
+<path d="M645 163.44V163.44M641 163.44h8M641 163.44h8" stroke="#2563a6" fill="none"/><circle cx="645" cy="163.44" r="4" fill="#2563a6"><title>f16-serial: 56.250</title></circle>
+<polyline points="439,290.00 542,261.88 645,163.44" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M445 290.00V290.00M441 290.00h8M441 290.00h8" stroke="#d36a15" fill="none"/><circle cx="445" cy="290.00" r="4" fill="#d36a15"><title>f16-batched: 0.000</title></circle>
+<path d="M548 290.00V290.00M544 290.00h8M544 290.00h8" stroke="#d36a15" fill="none"/><circle cx="548" cy="290.00" r="4" fill="#d36a15"><title>f16-batched: 0.000</title></circle>
+<path d="M651 219.69V233.75M647 219.69h8M647 233.75h8" stroke="#d36a15" fill="none"/><circle cx="651" cy="233.75" r="4" fill="#d36a15"><title>f16-batched: 25.000</title></circle>
+<polyline points="445,290.00 548,290.00 651,233.75" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M451 290.00V290.00M447 290.00h8M447 290.00h8" stroke="#13836c" fill="none"/><circle cx="451" cy="290.00" r="4" fill="#13836c"><title>q4-batched: 0.000</title></circle>
+<path d="M554 290.00V290.00M550 290.00h8M550 290.00h8" stroke="#13836c" fill="none"/><circle cx="554" cy="290.00" r="4" fill="#13836c"><title>q4-batched: 0.000</title></circle>
+<path d="M657 290.00V290.00M653 290.00h8M653 290.00h8" stroke="#13836c" fill="none"/><circle cx="657" cy="290.00" r="4" fill="#13836c"><title>q4-batched: 0.000</title></circle>
+<polyline points="451,290.00 554,290.00 657,290.00" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="445" y="315" text-anchor="middle" font-size="12">0.5</text>
+<text x="548" y="315" text-anchor="middle" font-size="12">1</text>
+<text x="651" y="315" text-anchor="middle" font-size="12">2</text>
+<text x="552.5" y="338" text-anchor="middle" font-size="12">Offered requests/s · eight-second window</text>
+<text x="775" y="35" font-size="14" font-weight="600">Scheduler missed / scheduled · %</text>
+<path d="M775 290.00h265" stroke="#e0e5e9"/><text x="768" y="294.00" text-anchor="end" font-size="10">0</text>
+<path d="M775 233.75h265" stroke="#e0e5e9"/><text x="768" y="237.75" text-anchor="end" font-size="10">25</text>
+<path d="M775 177.50h265" stroke="#e0e5e9"/><text x="768" y="181.50" text-anchor="end" font-size="10">50</text>
+<path d="M775 121.25h265" stroke="#e0e5e9"/><text x="768" y="125.25" text-anchor="end" font-size="10">75</text>
+<path d="M775 65.00h265" stroke="#e0e5e9"/><text x="768" y="69.00" text-anchor="end" font-size="10">100</text>
+<path d="M794 290.00V290.00M790 290.00h8M790 290.00h8" stroke="#2563a6" fill="none"/><circle cx="794" cy="290.00" r="4" fill="#2563a6"><title>f16-serial: 0.000</title></circle>
+<path d="M897 290.00V290.00M893 290.00h8M893 290.00h8" stroke="#2563a6" fill="none"/><circle cx="897" cy="290.00" r="4" fill="#2563a6"><title>f16-serial: 0.000</title></circle>
+<path d="M1000 290.00V290.00M996 290.00h8M996 290.00h8" stroke="#2563a6" fill="none"/><circle cx="1000" cy="290.00" r="4" fill="#2563a6"><title>f16-serial: 0.000</title></circle>
+<polyline points="794,290.00 897,290.00 1000,290.00" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M800 290.00V290.00M796 290.00h8M796 290.00h8" stroke="#d36a15" fill="none"/><circle cx="800" cy="290.00" r="4" fill="#d36a15"><title>f16-batched: 0.000</title></circle>
+<path d="M903 290.00V290.00M899 290.00h8M899 290.00h8" stroke="#d36a15" fill="none"/><circle cx="903" cy="290.00" r="4" fill="#d36a15"><title>f16-batched: 0.000</title></circle>
+<path d="M1006 290.00V290.00M1002 290.00h8M1002 290.00h8" stroke="#d36a15" fill="none"/><circle cx="1006" cy="290.00" r="4" fill="#d36a15"><title>f16-batched: 0.000</title></circle>
+<polyline points="800,290.00 903,290.00 1006,290.00" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M806 290.00V290.00M802 290.00h8M802 290.00h8" stroke="#13836c" fill="none"/><circle cx="806" cy="290.00" r="4" fill="#13836c"><title>q4-batched: 0.000</title></circle>
+<path d="M909 290.00V290.00M905 290.00h8M905 290.00h8" stroke="#13836c" fill="none"/><circle cx="909" cy="290.00" r="4" fill="#13836c"><title>q4-batched: 0.000</title></circle>
+<path d="M1012 290.00V290.00M1008 290.00h8M1008 290.00h8" stroke="#13836c" fill="none"/><circle cx="1012" cy="290.00" r="4" fill="#13836c"><title>q4-batched: 0.000</title></circle>
+<polyline points="806,290.00 909,290.00 1012,290.00" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="800" y="315" text-anchor="middle" font-size="12">0.5</text>
+<text x="903" y="315" text-anchor="middle" font-size="12">1</text>
+<text x="1006" y="315" text-anchor="middle" font-size="12">2</text>
+<text x="907.5" y="338" text-anchor="middle" font-size="12">Offered requests/s · eight-second window</text>
+<text x="65" y="375" font-size="14" font-weight="600">Output throughput · tokens/s</text>
+<path d="M65 630.00h265" stroke="#e0e5e9"/><text x="58" y="634.00" text-anchor="end" font-size="10">0</text>
+<path d="M65 573.75h265" stroke="#e0e5e9"/><text x="58" y="577.75" text-anchor="end" font-size="10">35</text>
+<path d="M65 517.50h265" stroke="#e0e5e9"/><text x="58" y="521.50" text-anchor="end" font-size="10">70</text>
+<path d="M65 461.25h265" stroke="#e0e5e9"/><text x="58" y="465.25" text-anchor="end" font-size="10">104</text>
+<path d="M65 405.00h265" stroke="#e0e5e9"/><text x="58" y="409.00" text-anchor="end" font-size="10">139</text>
+<path d="M84 578.25V578.33M80 578.25h8M80 578.33h8" stroke="#2563a6" fill="none"/><circle cx="84" cy="578.32" r="4" fill="#2563a6"><title>f16-serial: 31.936</title></circle>
+<path d="M187 578.22V578.81M183 578.22h8M183 578.81h8" stroke="#2563a6" fill="none"/><circle cx="187" cy="578.31" r="4" fill="#2563a6"><title>f16-serial: 31.941</title></circle>
+<path d="M290 578.53V580.11M286 578.53h8M286 580.11h8" stroke="#2563a6" fill="none"/><circle cx="290" cy="578.57" r="4" fill="#2563a6"><title>f16-serial: 31.781</title></circle>
+<polyline points="84,578.32 187,578.31 290,578.57" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M90 578.22V578.65M86 578.22h8M86 578.65h8" stroke="#d36a15" fill="none"/><circle cx="90" cy="578.23" r="4" fill="#d36a15"><title>f16-batched: 31.992</title></circle>
+<path d="M193 539.66V544.78M189 539.66h8M189 544.78h8" stroke="#d36a15" fill="none"/><circle cx="193" cy="544.42" r="4" fill="#d36a15"><title>f16-batched: 52.881</title></circle>
+<path d="M296 513.79V514.39M292 513.79h8M292 514.39h8" stroke="#d36a15" fill="none"/><circle cx="296" cy="514.03" r="4" fill="#d36a15"><title>f16-batched: 71.662</title></circle>
+<polyline points="90,578.23 193,544.42 296,514.03" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M96 578.23V578.25M92 578.23h8M92 578.25h8" stroke="#13836c" fill="none"/><circle cx="96" cy="578.24" r="4" fill="#13836c"><title>q4-batched: 31.984</title></circle>
+<path d="M199 526.47V526.48M195 526.47h8M195 526.48h8" stroke="#13836c" fill="none"/><circle cx="199" cy="526.47" r="4" fill="#13836c"><title>q4-batched: 63.973</title></circle>
+<path d="M302 434.35V441.54M298 434.35h8M298 441.54h8" stroke="#13836c" fill="none"/><circle cx="302" cy="439.36" r="4" fill="#13836c"><title>q4-batched: 117.800</title></circle>
+<polyline points="96,578.24 199,526.47 302,439.36" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="90" y="655" text-anchor="middle" font-size="12">0.5</text>
+<text x="193" y="655" text-anchor="middle" font-size="12">1</text>
+<text x="296" y="655" text-anchor="middle" font-size="12">2</text>
+<text x="197.5" y="678" text-anchor="middle" font-size="12">Offered requests/s · eight-second window</text>
+<text x="420" y="375" font-size="14" font-weight="600">Arrival TTFT · p95 ms</text>
+<path d="M420 630.00h265" stroke="#e0e5e9"/><text x="413" y="634.00" text-anchor="end" font-size="10">0</text>
+<path d="M420 573.75h265" stroke="#e0e5e9"/><text x="413" y="577.75" text-anchor="end" font-size="10">1849</text>
+<path d="M420 517.50h265" stroke="#e0e5e9"/><text x="413" y="521.50" text-anchor="end" font-size="10">3699</text>
+<path d="M420 461.25h265" stroke="#e0e5e9"/><text x="413" y="465.25" text-anchor="end" font-size="10">5548</text>
+<path d="M420 405.00h265" stroke="#e0e5e9"/><text x="413" y="409.00" text-anchor="end" font-size="10">7398</text>
+<path d="M439 627.73V627.97M435 627.73h8M435 627.97h8" stroke="#2563a6" fill="none"/><circle cx="439" cy="627.92" r="4" fill="#2563a6"><title>f16-serial: 68.499</title></circle>
+<path d="M542 454.77V475.34M538 454.77h8M538 475.34h8" stroke="#2563a6" fill="none"/><circle cx="542" cy="471.87" r="4" fill="#2563a6"><title>f16-serial: 5199.018</title></circle>
+<path d="M645 434.35V449.07M641 434.35h8M641 449.07h8" stroke="#2563a6" fill="none"/><circle cx="645" cy="443.15" r="4" fill="#2563a6"><title>f16-serial: 6143.517</title></circle>
+<polyline points="439,627.92 542,471.87 645,443.15" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M445 626.89V627.94M441 626.89h8M441 627.94h8" stroke="#d36a15" fill="none"/><circle cx="445" cy="627.90" r="4" fill="#d36a15"><title>f16-batched: 69.080</title></circle>
+<path d="M548 624.37V625.08M544 624.37h8M544 625.08h8" stroke="#d36a15" fill="none"/><circle cx="548" cy="624.43" r="4" fill="#d36a15"><title>f16-batched: 183.174</title></circle>
+<path d="M651 623.65V624.21M647 623.65h8M647 624.21h8" stroke="#d36a15" fill="none"/><circle cx="651" cy="624.13" r="4" fill="#d36a15"><title>f16-batched: 192.844</title></circle>
+<polyline points="445,627.90 548,624.43 651,624.13" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M451 627.53V627.56M447 627.53h8M447 627.56h8" stroke="#13836c" fill="none"/><circle cx="451" cy="627.54" r="4" fill="#13836c"><title>q4-batched: 80.763</title></circle>
+<path d="M554 627.47V627.57M550 627.47h8M550 627.57h8" stroke="#13836c" fill="none"/><circle cx="554" cy="627.56" r="4" fill="#13836c"><title>q4-batched: 80.104</title></circle>
+<path d="M657 626.55V626.57M653 626.55h8M653 626.57h8" stroke="#13836c" fill="none"/><circle cx="657" cy="626.56" r="4" fill="#13836c"><title>q4-batched: 113.011</title></circle>
+<polyline points="451,627.54 554,627.56 657,626.56" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="445" y="655" text-anchor="middle" font-size="12">0.5</text>
+<text x="548" y="655" text-anchor="middle" font-size="12">1</text>
+<text x="651" y="655" text-anchor="middle" font-size="12">2</text>
+<text x="552.5" y="678" text-anchor="middle" font-size="12">Offered requests/s · eight-second window</text>
+<text x="775" y="375" font-size="14" font-weight="600">Arrival E2E · p95 ms</text>
+<path d="M775 630.00h265" stroke="#e0e5e9"/><text x="768" y="634.00" text-anchor="end" font-size="10">0</text>
+<path d="M775 573.75h265" stroke="#e0e5e9"/><text x="768" y="577.75" text-anchor="end" font-size="10">2408</text>
+<path d="M775 517.50h265" stroke="#e0e5e9"/><text x="768" y="521.50" text-anchor="end" font-size="10">4816</text>
+<path d="M775 461.25h265" stroke="#e0e5e9"/><text x="768" y="465.25" text-anchor="end" font-size="10">7223</text>
+<path d="M775 405.00h265" stroke="#e0e5e9"/><text x="768" y="409.00" text-anchor="end" font-size="10">9631</text>
+<path d="M794 582.96V583.23M790 582.96h8M790 583.23h8" stroke="#2563a6" fill="none"/><circle cx="794" cy="583.01" r="4" fill="#2563a6"><title>f16-serial: 2011.286</title></circle>
+<path d="M897 450.19V466.00M893 450.19h8M893 466.00h8" stroke="#2563a6" fill="none"/><circle cx="897" cy="463.05" r="4" fill="#2563a6"><title>f16-serial: 7146.399</title></circle>
+<path d="M1000 434.35V445.54M996 434.35h8M996 445.54h8" stroke="#2563a6" fill="none"/><circle cx="1000" cy="441.20" r="4" fill="#2563a6"><title>f16-serial: 8081.763</title></circle>
+<polyline points="794,583.01 897,463.05 1000,441.20" fill="none" stroke="#2563a6" stroke-width="1.5"/>
+<path d="M800 581.02V583.40M796 581.02h8M796 583.40h8" stroke="#d36a15" fill="none"/><circle cx="800" cy="583.10" r="4" fill="#d36a15"><title>f16-batched: 2007.559</title></circle>
+<path d="M903 552.31V557.31M899 552.31h8M899 557.31h8" stroke="#d36a15" fill="none"/><circle cx="903" cy="556.83" r="4" fill="#d36a15"><title>f16-batched: 3131.905</title></circle>
+<path d="M1006 554.10V557.90M1002 554.10h8M1002 557.90h8" stroke="#d36a15" fill="none"/><circle cx="1006" cy="554.46" r="4" fill="#d36a15"><title>f16-batched: 3233.424</title></circle>
+<polyline points="800,583.10 903,556.83 1006,554.46" fill="none" stroke="#d36a15" stroke-width="1.5"/>
+<path d="M806 610.17V610.56M802 610.17h8M802 610.56h8" stroke="#13836c" fill="none"/><circle cx="806" cy="610.39" r="4" fill="#13836c"><title>q4-batched: 839.211</title></circle>
+<path d="M909 610.14V610.59M905 610.14h8M905 610.59h8" stroke="#13836c" fill="none"/><circle cx="909" cy="610.40" r="4" fill="#13836c"><title>q4-batched: 838.808</title></circle>
+<path d="M1012 588.67V595.42M1008 588.67h8M1008 595.42h8" stroke="#13836c" fill="none"/><circle cx="1012" cy="590.15" r="4" fill="#13836c"><title>q4-batched: 1705.585</title></circle>
+<polyline points="806,610.39 909,610.40 1012,590.15" fill="none" stroke="#13836c" stroke-width="1.5"/>
+<text x="800" y="655" text-anchor="middle" font-size="12">0.5</text>
+<text x="903" y="655" text-anchor="middle" font-size="12">1</text>
+<text x="1006" y="655" text-anchor="middle" font-size="12">2</text>
+<text x="907.5" y="678" text-anchor="middle" font-size="12">Offered requests/s · eight-second window</text>
+<circle cx="200" cy="737" r="5" fill="#2563a6"/><text x="212" y="742" font-size="13">f16-serial</text>
+<circle cx="490" cy="737" r="5" fill="#d36a15"/><text x="502" y="742" font-size="13">f16-batched</text>
+<circle cx="780" cy="737" r="5" fill="#13836c"/><text x="792" y="742" font-size="13">q4-batched</text>
+<text x="540" y="778" text-anchor="middle" font-size="12">Conditional latency: successes only. Drops stay visible above. Whiskers are observed min/max.</text></g></svg>

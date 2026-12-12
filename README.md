@@ -19,7 +19,7 @@ completed. F16 and Q4 each passed eight small answer checks. These are local,
 fixed-output measurements; the answer checks do not establish general quality
 parity. [Full results and raw evidence](docs/evidence/day20-metal-study/README.md).
 
-A separate [arrival-rate probe](docs/evidence/day25-metal-offered/README.md) completed
+A separate [arrival-rate report](docs/reports/metal-offered/README.md) covers
 27 cases: 209 successful responses, 43 client rejections and zero request failures.
 It ran on battery; short arrival windows do not establish sustained capacity.
 

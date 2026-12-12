@@ -1,0 +1,96 @@
+{
+  "counts": {
+    "client_inflight_rejections": 43,
+    "comparison_cases": 27,
+    "published_files": 11,
+    "request_failures": 0,
+    "scheduled_arrivals": 252,
+    "scheduler_misses": 0,
+    "server_sessions": 9,
+    "source_artifacts": 311,
+    "successful_completions": 209,
+    "warmups": 108
+  },
+  "file_sha256": {
+    "README.md": "c9aeea483e2f09349445ea618ed658e478091ce78707acff4b3be1afe3b20365",
+    "f16-batched.json": "8c48c7e6693430f334f3b293fd690c82e1eac1fcefe0c23744dedf30fbbbff60",
+    "f16-serial.json": "41a7f3a7f1f1800744ce24949bd6508b3fa51d39be6c39c9802bf841caab377e",
+    "manifest.json": "f91744a457f8a9a1360eb10550c960780bd075c0d93a62b07ca0f473a986bee7",
+    "metadata.json": "a6205de197551c3483bc9a2668b180cc09d209c9b8929f9c0616c3c623882601",
+    "q4-batched.json": "b9117d3ca08c5e2b07c0829f9177d39da51d9b1ecd1e755aff31beae0e1154c8",
+    "results.csv": "4f036416651df80f1d5ae287ef2037da65575febb87189726fc949385f87e0cf",
+    "server-logs.log": "980f60e590f7f069a0f2ca8a0f8be0c063f1b70a2e3de4841a75055508b314bf",
+    "servers.json": "4fe20d9fc2c9135420b044232bb61fa5ab66aeecc3681fb3aa9515f09cca1e60",
+    "summary.json": "6b871ce26bea3486190dcf521e1a85ac150896c938a1da09d39a0632e1e1493d",
+    "verification.json": "00c15ce58c06a4f995064efb91569580ac289acf9a75e7e9422f86dd264a59a9"
+  },
+  "integrity_scope": "Published bytes, complete source mapping, reconstructed redacted source serialization, byte-counted logs, request journals, controls and recomputed summaries. Original archive identities remain recorded; no independent authenticity claim.",
+  "limits": [
+    "Eight-second arrival windows and three repetitions are a short probe, not sustained capacity or production SLO guarantees.",
+    "The Apple M4 / 16 GB host ran on battery, 79% to 74%; thermals, power and background load were uncontrolled.",
+    "Successful-response latency is conditional on admission and success. Client rejections and scheduler misses are separate outcomes, not zero-latency responses or server failures.",
+    "The client caps unfinished work at four. Synchronous journal flush/fsync occurs before worker release and affects admission, occupancy and drain throughput.",
+    "Whiskers show observed min/max of three run values. Latency points are medians of per-run p95 values, not pooled percentiles or confidence intervals.",
+    "Throughput at low offered rates is demand-limited. Profiles change slots, batching and total context together; comparisons do not isolate a single causal toggle.",
+    "Parsed client responses and source/log integrity are checked offline; unsigned hashes do not independently authenticate the measurements. No new answer-quality evaluation was run.",
+    "Native Apple Metal and GGUF Q4_K_M results remain separate from the closed-loop study and CPU Kubernetes check. NVIDIA/vLLM, AWQ and GPU Kubernetes remain unverified."
+  ],
+  "power": {
+    "after": {
+      "argv": [
+        "pmset",
+        "-g",
+        "batt"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t74%; discharging; 7:37 remaining present: true\n"
+    },
+    "before": {
+      "argv": [
+        "pmset",
+        "-g",
+        "batt"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t79%; discharging; 9:27 remaining present: true\n"
+    },
+    "case_sources": [
+      "battery"
+    ]
+  },
+  "provenance": {
+    "host": {
+      "chip": "Apple M4",
+      "macos": "27.0.1",
+      "memory": "16 GB",
+      "python": "3.12.14"
+    },
+    "identities": {
+      "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+      "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+      "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+      "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+      "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44"
+    },
+    "original_archive_sha256": "1b657f97416e681d2fe4ebf3b6c63a62cea2a5a56413da3f3d71796727e90964",
+    "source_files": {
+      "configs/local-offered-study.json": "f7762714c1614effec23b6e4ac642a9b817b91a184216b486a38beae7e139fd8",
+      "configs/local-runtime-lock.json": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "configs/local-study.json": "879e91a8552874fc75f45b1481fd27574c0b7f056d4b88d32c4d644e5b52853d",
+      "scripts/local-inference.py": "2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13",
+      "scripts/local-offered-study.py": "d0ec3285acbfa4b40d4f27f3779f70d63a7ecce6f79ca26f664aedd7347c6f7b",
+      "scripts/local-study.py": "4e602cf09b78cfb7c3d24c1d52b1b6cb97460138c0cc6cceed4b81bd28647d8c",
+      "src/inference_lab/benchmark.py": "621f8cd764e4473a0a958cb414fba237ce90992475697e4bd995c8e9cfc3b464",
+      "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+      "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98",
+      "src/inference_lab/offered_load.py": "3f03cac63f4f810aa03a0089b5c26c3ab4b06ad094d54bf71528a3257fdd14ef"
+    }
+  },
+  "schema_version": 1,
+  "session_duration_s": 393.77278,
+  "status": "pass"
+}
