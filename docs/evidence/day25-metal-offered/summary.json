@@ -1,0 +1,1973 @@
+[
+  {
+    "repeat": 1,
+    "profile": "f16-serial",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.0175908750097733,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 64.56175050334423,
+        "p50": 64.45291750424076,
+        "p95": 66.87453315316816,
+        "p99": 67.14177303147153
+      },
+      "arrival_e2e_ms": {
+        "mean": 2002.4051777545537,
+        "p50": 2000.0114175054478,
+        "p95": 2011.2860983070277,
+        "p99": 2012.5752532681508
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.017590875009773,
+      "requests_per_second": 0.49890298249910686,
+      "output_tokens_per_second": 31.92979087994284,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 62.31866674716002,
+        "p50": 62.363229000766296,
+        "p95": 62.48462938965531,
+        "p99": 62.50065946864197
+      },
+      "e2e_ms": {
+        "mean": 2000.1620939983695,
+        "p50": 1998.673145993962,
+        "p95": 2006.9612857027096,
+        "p99": 2007.8402907439158
+      },
+      "tpot_ms": {
+        "mean": 30.75941948017793,
+        "p50": 30.736492722228704,
+        "p95": 30.86619309693878,
+        "p99": 30.880400003608507
+      },
+      "chunk_gap_ms": {
+        "mean": 30.75823181348997,
+        "p50": 30.649208507384174,
+        "p95": 31.4285246990039,
+        "p99": 32.02781000349205
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.49890298249910686
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-f16-serial-rps0.5/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "f16-serial",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 7,
+      "successful": 7,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 1,
+      "window_s": 8.0,
+      "drain_s": 6.162424125010148,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 0.875,
+      "arrival_ttft_ms": {
+        "mean": 3010.218660864796,
+        "p50": 3178.841083019506,
+        "p95": 5199.01804580586,
+        "p99": 5199.865275565535
+      },
+      "arrival_e2e_ms": {
+        "mean": 4969.875017860822,
+        "p50": 5128.153624013066,
+        "p95": 7146.398908201081,
+        "p99": 7149.237248040445
+      }
+    },
+    "admitted_summary": {
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0,
+      "duration_s": 14.162424125010148,
+      "requests_per_second": 0.4942656665420959,
+      "output_tokens_per_second": 31.63300265869414,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 3006.3703275747166,
+        "p50": 3173.7797500099987,
+        "p95": 5193.942762601364,
+        "p99": 5194.806152520177
+      },
+      "e2e_ms": {
+        "mean": 4966.026684570742,
+        "p50": 5123.092291003559,
+        "p95": 7141.323624996585,
+        "p99": 7144.178124995087
+      },
+      "tpot_ms": {
+        "mean": 31.105656460254366,
+        "p50": 30.92218715871226,
+        "p95": 31.93038479198188,
+        "p99": 32.26640923769631
+      },
+      "chunk_gap_ms": {
+        "mean": 31.103848167729424,
+        "p50": 30.77524999389425,
+        "p95": 32.178459005081095,
+        "p99": 37.48540840169882
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 1,
+        "goodput_requests_per_second": 0.07060938093458513
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-f16-serial-rps1/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "f16-serial",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 7,
+      "successful": 7,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 9,
+      "window_s": 8.0,
+      "drain_s": 6.096442291003768,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 0.875,
+      "arrival_ttft_ms": {
+        "mean": 3798.537035572476,
+        "p50": 4574.910250012181,
+        "p95": 5948.770920498646,
+        "p99": 6056.354250499862
+      },
+      "arrival_e2e_ms": {
+        "mean": 5748.205493711534,
+        "p50": 6522.426125011407,
+        "p95": 7895.650732894137,
+        "p99": 8002.511612974049
+      }
+    },
+    "admitted_summary": {
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0,
+      "duration_s": 14.096442291003768,
+      "requests_per_second": 0.4965791974665367,
+      "output_tokens_per_second": 31.78106863785835,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 3794.6570835733187,
+        "p50": 4569.849667008384,
+        "p95": 5943.71267509996,
+        "p99": 6051.311235019239
+      },
+      "e2e_ms": {
+        "mean": 5744.325541712377,
+        "p50": 6517.36554200761,
+        "p95": 7890.592487495451,
+        "p99": 7997.4685974934255
+      },
+      "tpot_ms": {
+        "mean": 30.947118383159655,
+        "p50": 30.888519841172393,
+        "p95": 31.238924531683708,
+        "p99": 31.34268119833284
+      },
+      "chunk_gap_ms": {
+        "mean": 30.945534104269626,
+        "p50": 30.809125004452653,
+        "p95": 31.40529099619016,
+        "p99": 32.39304959715811
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 1,
+        "goodput_requests_per_second": 0.0709398853523624
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-f16-serial-rps2/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "f16-batched",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.0677240829973016,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 86.80950000780285,
+        "p50": 90.32672901230399,
+        "p95": 102.38541690487182,
+        "p99": 103.44631698419107
+      },
+      "arrival_e2e_ms": {
+        "mean": 2054.441333257273,
+        "p50": 2044.9194375105435,
+        "p95": 2096.581433049141,
+        "p99": 2102.213853008434
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.067724082997302,
+      "requests_per_second": 0.4958027764521577,
+      "output_tokens_per_second": 31.731377692938093,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 84.19195850365213,
+        "p50": 85.2284375068848,
+        "p95": 101.45657315006247,
+        "p99": 103.09954822965665
+      },
+      "e2e_ms": {
+        "mean": 2051.8237917531224,
+        "p50": 2042.2464585062698,
+        "p95": 2092.257151792728,
+        "p99": 2097.307496751746
+      },
+      "tpot_ms": {
+        "mean": 31.23225132142016,
+        "p50": 31.06670700799441,
+        "p95": 31.772274404624664,
+        "p99": 31.862407261732088
+      },
+      "chunk_gap_ms": {
+        "mean": 31.230967757899577,
+        "p50": 30.884854000760242,
+        "p95": 31.504660042992327,
+        "p99": 33.10107942394097
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.4958027764521577
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-f16-batched-rps0.5/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "f16-batched",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 8,
+      "successful": 8,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 1.7224478749994887,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 1.0,
+      "arrival_ttft_ms": {
+        "mean": 127.64397362298041,
+        "p50": 121.08204149990343,
+        "p95": 184.9880936453701,
+        "p99": 186.92528512823628
+      },
+      "arrival_e2e_ms": {
+        "mean": 2675.491312120357,
+        "p50": 2704.247541492805,
+        "p95": 3131.904661947192,
+        "p99": 3148.9996651887486
+      }
+    },
+    "admitted_summary": {
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0,
+      "duration_s": 9.722447874999489,
+      "requests_per_second": 0.8228380447861666,
+      "output_tokens_per_second": 52.661634866314664,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 124.43168237405189,
+        "p50": 117.63237549894257,
+        "p95": 182.96067489791312,
+        "p99": 186.22650138058816
+      },
+      "e2e_ms": {
+        "mean": 2672.2790208714287,
+        "p50": 2699.123124992184,
+        "p95": 3129.7184709488647,
+        "p99": 3147.1519941888982
+      },
+      "tpot_ms": {
+        "mean": 40.442021245990105,
+        "p50": 40.67687433324329,
+        "p95": 47.73149513572525,
+        "p99": 48.02299161128873
+      },
+      "chunk_gap_ms": {
+        "mean": 40.44081596822209,
+        "p50": 33.61137449974194,
+        "p95": 64.9800652085105,
+        "p99": 94.3770452287572
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 8,
+        "goodput_requests_per_second": 0.8228380447861666
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-f16-batched-rps1/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "f16-batched",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 12,
+      "successful": 12,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 4,
+      "window_s": 8.0,
+      "drain_s": 2.71693958400283,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 1.5,
+      "arrival_ttft_ms": {
+        "mean": 133.80088916164823,
+        "p50": 122.0878964959411,
+        "p95": 192.84409098981996,
+        "p99": 193.44865098959417
+      },
+      "arrival_e2e_ms": {
+        "mean": 2826.5835315784593,
+        "p50": 2826.074458491348,
+        "p95": 3248.934256943903,
+        "p99": 3292.411884988105
+      }
+    },
+    "admitted_summary": {
+      "attempted": 12,
+      "successful": 12,
+      "failed": 0,
+      "duration_s": 10.71693958400283,
+      "requests_per_second": 1.1197226508500984,
+      "output_tokens_per_second": 71.6622496544063,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 130.0752951647155,
+        "p50": 117.54712549736723,
+        "p95": 187.78887224616483,
+        "p99": 188.39590724557638
+      },
+      "e2e_ms": {
+        "mean": 2822.8579375815266,
+        "p50": 2820.9571249972214,
+        "p95": 3243.8304400980996,
+        "p99": 3287.304621620133
+      },
+      "tpot_ms": {
+        "mean": 42.742581625663675,
+        "p50": 42.95714781746649,
+        "p95": 49.62525254683449,
+        "p99": 50.30028965863509
+      },
+      "chunk_gap_ms": {
+        "mean": 42.74138861644022,
+        "p50": 33.747146000678185,
+        "p95": 66.6911147418432,
+        "p99": 124.32449389671092
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 12,
+        "goodput_requests_per_second": 1.1197226508500984
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-f16-batched-rps2/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "q4-batched",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.005225375003647059,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 76.09388575292542,
+        "p50": 79.78245850972598,
+        "p95": 80.762798251817,
+        "p99": 80.86229325155728
+      },
+      "arrival_e2e_ms": {
+        "mean": 830.1271147502121,
+        "p50": 834.2605420039035,
+        "p95": 848.9235813030973,
+        "p99": 850.8165162638761
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.005225375003647,
+      "requests_per_second": 0.4996736272397799,
+      "output_tokens_per_second": 31.979112143345915,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 72.72635424669716,
+        "p50": 75.33058350236388,
+        "p95": 76.25679379270878,
+        "p99": 76.35155875177588
+      },
+      "e2e_ms": {
+        "mean": 826.7595832439838,
+        "p50": 829.3941044976236,
+        "p95": 844.997964342474,
+        "p99": 847.0851592620602
+      },
+      "tpot_ms": {
+        "mean": 11.968781412655343,
+        "p50": 11.969262238019997,
+        "p95": 12.202240802377224,
+        "p99": 12.233866674766416
+      },
+      "chunk_gap_ms": {
+        "mean": 11.967731976227018,
+        "p50": 11.689042003126815,
+        "p95": 13.211121206404641,
+        "p99": 14.605757492681738
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.4996736272397799
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-q4-batched-rps0.5/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "q4-batched",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 8,
+      "successful": 8,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.003366332995938137,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 1.0,
+      "arrival_ttft_ms": {
+        "mean": 77.57477075028874,
+        "p50": 79.59464550367557,
+        "p95": 80.10436875265441,
+        "p99": 80.1079737515829
+      },
+      "arrival_e2e_ms": {
+        "mean": 833.2033071237674,
+        "p50": 834.9269790051039,
+        "p95": 849.9690579912567,
+        "p99": 855.9712779910478
+      }
+    },
+    "admitted_summary": {
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0,
+      "duration_s": 8.003366332995938,
+      "requests_per_second": 0.9995793853666226,
+      "output_tokens_per_second": 63.97308066346385,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 73.72439075152215,
+        "p50": 74.77210450451821,
+        "p95": 76.64850404689787,
+        "p99": 76.78680080774939
+      },
+      "e2e_ms": {
+        "mean": 829.3529271250009,
+        "p50": 829.7739795016241,
+        "p95": 844.6473749965662,
+        "p99": 850.6470749975415
+      },
+      "tpot_ms": {
+        "mean": 11.99410375195998,
+        "p50": 11.982015214305157,
+        "p95": 12.233830845960055,
+        "p99": 12.33477992157633
+      },
+      "chunk_gap_ms": {
+        "mean": 11.992783482128289,
+        "p50": 11.721791997842956,
+        "p95": 12.949901854881318,
+        "p99": 15.937911992077717
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 8,
+        "goodput_requests_per_second": 0.9995793853666226
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-q4-batched-rps1/raw.json"
+  },
+  {
+    "repeat": 1,
+    "profile": "q4-batched",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 16,
+      "successful": 16,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.46982145799847785,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 2.0,
+      "arrival_ttft_ms": {
+        "mean": 91.03561725623877,
+        "p50": 88.04400001099566,
+        "p95": 112.84617726414581,
+        "p99": 113.40090185767622
+      },
+      "arrival_e2e_ms": {
+        "mean": 1287.4711588783612,
+        "p50": 1321.2558540108148,
+        "p95": 1480.1646457526658,
+        "p99": 1485.4621963553654
+      }
+    },
+    "admitted_summary": {
+      "attempted": 16,
+      "successful": 16,
+      "failed": 0,
+      "duration_s": 8.469821457998478,
+      "requests_per_second": 1.8890598909721286,
+      "output_tokens_per_second": 120.89983302221623,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 87.03339843941649,
+        "p50": 83.96966650616378,
+        "p95": 110.87306250556139,
+        "p99": 112.84781250724336
+      },
+      "e2e_ms": {
+        "mean": 1283.468940061539,
+        "p50": 1317.6275205041748,
+        "p95": 1475.0705417500285,
+        "p99": 1480.369841952779
+      },
+      "tpot_ms": {
+        "mean": 18.991040343208294,
+        "p50": 19.660397484138173,
+        "p95": 22.112492559475836,
+        "p99": 22.189046130912924
+      },
+      "chunk_gap_ms": {
+        "mean": 18.989828374013463,
+        "p50": 15.953791997162625,
+        "p95": 27.24784779420588,
+        "p99": 79.10933063074481
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 16,
+        "goodput_requests_per_second": 1.8890598909721286
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r1-q4-batched-rps2/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "f16-batched",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 8,
+      "successful": 8,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 1.6821024590026354,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 1.0,
+      "arrival_ttft_ms": {
+        "mean": 128.3900887501659,
+        "p50": 120.87089600390755,
+        "p95": 183.17426754802,
+        "p99": 188.0226543097524
+      },
+      "arrival_e2e_ms": {
+        "mean": 2659.16204199857,
+        "p50": 2700.5990839970764,
+        "p95": 3111.557787851052,
+        "p99": 3131.3825575720693
+      }
+    },
+    "admitted_summary": {
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0,
+      "duration_s": 9.682102459002635,
+      "requests_per_second": 0.8262668189966758,
+      "output_tokens_per_second": 52.88107641578725,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 125.29546862788266,
+        "p50": 119.02574950363487,
+        "p95": 179.0251608566905,
+        "p99": 183.10369937869837
+      },
+      "e2e_ms": {
+        "mean": 2656.067421876287,
+        "p50": 2697.4926045004395,
+        "p95": 3107.9626271981397,
+        "p99": 3126.584225439292
+      },
+      "tpot_ms": {
+        "mean": 40.17098338489531,
+        "p50": 40.46599074596695,
+        "p95": 47.471448581696706,
+        "p99": 47.78655320837205
+      },
+      "chunk_gap_ms": {
+        "mean": 40.16991567654519,
+        "p50": 33.26972899958491,
+        "p95": 64.29784999636468,
+        "p99": 94.18674823493349
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 8,
+        "goodput_requests_per_second": 0.8262668189966758
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-f16-batched-rps1/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "f16-batched",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 12,
+      "successful": 12,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 4,
+      "window_s": 8.0,
+      "drain_s": 2.6946634579944657,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 1.5,
+      "arrival_ttft_ms": {
+        "mean": 124.63309324205814,
+        "p50": 120.09193699486786,
+        "p95": 190.24430189165287,
+        "p99": 194.57216037553735
+      },
+      "arrival_e2e_ms": {
+        "mean": 2800.9120237426637,
+        "p50": 2800.0297074977425,
+        "p95": 3233.4244494450104,
+        "p99": 3277.5216898742656
+      }
+    },
+    "admitted_summary": {
+      "attempted": 12,
+      "successful": 12,
+      "failed": 0,
+      "duration_s": 10.694663457994466,
+      "requests_per_second": 1.1220549433025655,
+      "output_tokens_per_second": 71.81151637136419,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 120.56768383263261,
+        "p50": 114.97133300144924,
+        "p95": 185.19656250136904,
+        "p99": 189.57621250418015
+      },
+      "e2e_ms": {
+        "mean": 2796.8466143332384,
+        "p50": 2794.927145499969,
+        "p95": 3229.4790413019655,
+        "p99": 3274.7048082533
+      },
+      "tpot_ms": {
+        "mean": 42.48061794445406,
+        "p50": 42.83419973817506,
+        "p95": 49.29772777782452,
+        "p99": 49.96345825389163
+      },
+      "chunk_gap_ms": {
+        "mean": 42.479571981506304,
+        "p50": 33.58504149946384,
+        "p95": 65.28694750886643,
+        "p99": 124.48853125679307
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 12,
+        "goodput_requests_per_second": 1.1220549433025655
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-f16-batched-rps2/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "f16-batched",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.0005912920023547485,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 65.26486499933526,
+        "p50": 65.70804250077344,
+        "p95": 67.79727329630987,
+        "p99": 67.81118825616431
+      },
+      "arrival_e2e_ms": {
+        "mean": 1992.609469249146,
+        "p50": 1992.8033340038382,
+        "p95": 1994.8197089877794,
+        "p99": 1994.8980089867837
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.000591292002355,
+      "requests_per_second": 0.4999630469811059,
+      "output_tokens_per_second": 31.997635006790777,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 62.38526049855864,
+        "p50": 62.52127100015059,
+        "p95": 62.700966941338265,
+        "p99": 62.71532698025112
+      },
+      "e2e_ms": {
+        "mean": 1989.7298647483694,
+        "p50": 1989.8413124974468,
+        "p95": 1990.037050009414,
+        "p99": 1990.0614100098028
+      },
+      "tpot_ms": {
+        "mean": 30.592771496028746,
+        "p50": 30.593992722205016,
+        "p95": 30.603425565930102,
+        "p99": 30.604303106871185
+      },
+      "chunk_gap_ms": {
+        "mean": 30.59176074199809,
+        "p50": 30.55350000067847,
+        "p95": 30.8430166929611,
+        "p99": 31.22354191917111
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.4999630469811059
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-f16-batched-rps0.5/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "q4-batched",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 8,
+      "successful": 8,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.004046625006594695,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 1.0,
+      "arrival_ttft_ms": {
+        "mean": 80.5517916323879,
+        "p50": 82.66750001348555,
+        "p95": 83.16595430369489,
+        "p99": 83.17395726335235
+      },
+      "arrival_e2e_ms": {
+        "mean": 829.8012500072218,
+        "p50": 833.9813130151015,
+        "p95": 838.8080500051728,
+        "p99": 840.4445100060548
+      }
+    },
+    "admitted_summary": {
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0,
+      "duration_s": 8.004046625006595,
+      "requests_per_second": 0.9994944276069118,
+      "output_tokens_per_second": 63.96764336684235,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 75.8884998758731,
+        "p50": 77.35785400291206,
+        "p95": 77.85478299338138,
+        "p99": 77.85562299162848
+      },
+      "e2e_ms": {
+        "mean": 825.137958250707,
+        "p50": 828.671667004528,
+        "p95": 833.4828352963086,
+        "p99": 835.1233670546208
+      },
+      "tpot_ms": {
+        "mean": 11.892848545632283,
+        "p50": 11.925616079390728,
+        "p95": 11.999104634927038,
+        "p99": 12.021124634960119
+      },
+      "chunk_gap_ms": {
+        "mean": 11.891524968242654,
+        "p50": 11.620166500506457,
+        "p95": 12.83041074711946,
+        "p99": 15.791154464532157
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 8,
+        "goodput_requests_per_second": 0.9994944276069118
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-q4-batched-rps1/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "q4-batched",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 16,
+      "successful": 16,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.6927033749961993,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 2.0,
+      "arrival_ttft_ms": {
+        "mean": 99.07390350053902,
+        "p50": 101.89987500052666,
+        "p95": 113.36598999332637,
+        "p99": 115.43096438981593
+      },
+      "arrival_e2e_ms": {
+        "mean": 1437.6837135014284,
+        "p50": 1419.0336454994394,
+        "p95": 1705.5853439960629,
+        "p99": 1759.7660688101314
+      }
+    },
+    "admitted_summary": {
+      "attempted": 16,
+      "successful": 16,
+      "failed": 0,
+      "duration_s": 8.6927033749962,
+      "requests_per_second": 1.8406241775168126,
+      "output_tokens_per_second": 117.79994736107601,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 95.69040343740198,
+        "p50": 98.69937499752268,
+        "p95": 110.17323899432085,
+        "p99": 110.7080141955521
+      },
+      "e2e_ms": {
+        "mean": 1434.3002134382914,
+        "p50": 1414.1897494992008,
+        "p95": 1702.6169479977398,
+        "p99": 1756.663623208442
+      },
+      "tpot_ms": {
+        "mean": 21.24777476191888,
+        "p50": 20.82573974609933,
+        "p95": 25.646483805411705,
+        "p99": 26.602679834156465
+      },
+      "chunk_gap_ms": {
+        "mean": 21.246574777785373,
+        "p50": 16.122812499816064,
+        "p95": 27.32151030722889,
+        "p99": 89.33158642801573
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 16,
+        "goodput_requests_per_second": 1.8406241775168126
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-q4-batched-rps2/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "q4-batched",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.003908166996552609,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 76.76303125117556,
+        "p50": 81.13583350495901,
+        "p95": 81.28846244871966,
+        "p99": 81.30609248808469
+      },
+      "arrival_e2e_ms": {
+        "mean": 822.3884062499565,
+        "p50": 829.4267085002502,
+        "p95": 832.1295813046163,
+        "p99": 832.3281162645435
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.003908166996553,
+      "requests_per_second": 0.49975585883077295,
+      "output_tokens_per_second": 31.98437496516947,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 72.94641650150879,
+        "p50": 75.90589600295061,
+        "p95": 76.46437859875732,
+        "p99": 76.52910851829802
+      },
+      "e2e_ms": {
+        "mean": 818.5717915002897,
+        "p50": 824.1233125008876,
+        "p95": 827.4087080499157,
+        "p99": 827.689308009576
+      },
+      "tpot_ms": {
+        "mean": 11.835323412679061,
+        "p50": 11.876466928538681,
+        "p95": 11.920227351601214,
+        "p99": 11.92327298779717
+      },
+      "chunk_gap_ms": {
+        "mean": 11.834131948345448,
+        "p50": 11.63474999339087,
+        "p95": 12.580816300032893,
+        "p99": 14.336046416865447
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.49975585883077295
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-q4-batched-rps0.5/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "f16-serial",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 7,
+      "successful": 7,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 1,
+      "window_s": 8.0,
+      "drain_s": 6.025907000002917,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 0.875,
+      "arrival_ttft_ms": {
+        "mean": 2939.312095290266,
+        "p50": 3087.8868750151014,
+        "p95": 5084.990600107994,
+        "p99": 5085.438820029667
+      },
+      "arrival_e2e_ms": {
+        "mean": 4879.337470290401,
+        "p50": 5028.627583014895,
+        "p95": 7019.921078909829,
+        "p99": 7022.161348591035
+      }
+    },
+    "admitted_summary": {
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0,
+      "duration_s": 14.025907000002917,
+      "requests_per_second": 0.4990764590124934,
+      "output_tokens_per_second": 31.94089337679958,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 2935.278131000814,
+        "p50": 3082.7649170096265,
+        "p95": 5080.855575004534,
+        "p99": 5080.92241500708
+      },
+      "e2e_ms": {
+        "mean": 4875.303506000949,
+        "p50": 5023.50562500942,
+        "p95": 7015.786053806369,
+        "p99": 7017.644943568448
+      },
+      "tpot_ms": {
+        "mean": 30.79405357143071,
+        "p50": 30.748738746051604,
+        "p95": 30.998076388930222,
+        "p99": 31.027493055628995
+      },
+      "chunk_gap_ms": {
+        "mean": 30.79216581855213,
+        "p50": 30.60795899364166,
+        "p95": 31.66770799725782,
+        "p99": 34.587057997123374
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 1,
+        "goodput_requests_per_second": 0.07129663700178478
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-f16-serial-rps1/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "f16-serial",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 7,
+      "successful": 7,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 9,
+      "window_s": 8.0,
+      "drain_s": 6.086359959008405,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 0.875,
+      "arrival_ttft_ms": {
+        "mean": 3929.1270778568496,
+        "p50": 4534.306708999793,
+        "p95": 6143.517308903392,
+        "p99": 6144.372228982393
+      },
+      "arrival_e2e_ms": {
+        "mean": 5878.628917001021,
+        "p50": 6466.235792002408,
+        "p95": 8081.762508796237,
+        "p99": 8083.074368958769
+      }
+    },
+    "admitted_summary": {
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0,
+      "duration_s": 14.086359959008405,
+      "requests_per_second": 0.4969346247270511,
+      "output_tokens_per_second": 31.80381598253127,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 3926.1125119997555,
+        "p50": 4531.472709000809,
+        "p95": 6139.562287500303,
+        "p99": 6139.583857500402
+      },
+      "e2e_ms": {
+        "mean": 5875.614351143928,
+        "p50": 6463.401792003424,
+        "p95": 8079.227129393257,
+        "p99": 8081.419659473468
+      },
+      "tpot_ms": {
+        "mean": 30.94447363720908,
+        "p50": 30.665541000041507,
+        "p95": 32.03659477296733,
+        "p99": 32.449802548226366
+      },
+      "chunk_gap_ms": {
+        "mean": 30.942951437647352,
+        "p50": 30.58812499511987,
+        "p95": 32.224583002971485,
+        "p99": 37.73090019531083
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 1,
+        "goodput_requests_per_second": 0.07099066067529301
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-f16-serial-rps2/raw.json"
+  },
+  {
+    "repeat": 2,
+    "profile": "f16-serial",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.005072874992038123,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 66.26932300059707,
+        "p50": 67.05985450389562,
+        "p95": 68.49939110325067,
+        "p99": 68.65451102305087
+      },
+      "arrival_e2e_ms": {
+        "mean": 1998.254718750104,
+        "p50": 1998.6726454953896,
+        "p95": 2002.1617669037369,
+        "p99": 2002.5048869849707
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.005072874992038,
+      "requests_per_second": 0.4996831462329415,
+      "output_tokens_per_second": 31.979721358908257,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 62.7034272547462,
+        "p50": 62.51508350396762,
+        "p95": 63.46678940972197,
+        "p99": 63.57012429027236
+      },
+      "e2e_ms": {
+        "mean": 1994.6888230042532,
+        "p50": 1996.0596875025658,
+        "p95": 1997.5294687545102,
+        "p99": 1997.5356937547622
+      },
+      "tpot_ms": {
+        "mean": 30.666434853166777,
+        "p50": 30.68434987295722,
+        "p95": 30.719455911169042,
+        "p99": 30.719759956890133
+      },
+      "chunk_gap_ms": {
+        "mean": 30.665449567413095,
+        "p50": 30.565562497940846,
+        "p95": 31.12237049790565,
+        "p99": 32.64430749506574
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.4996831462329415
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r2-f16-serial-rps0.5/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "q4-batched",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 16,
+      "successful": 16,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.7931457919912646,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 2.0,
+      "arrival_ttft_ms": {
+        "mean": 95.77616668411792,
+        "p50": 95.64660399337299,
+        "p95": 113.01097924661008,
+        "p99": 114.372629448917
+      },
+      "arrival_e2e_ms": {
+        "mean": 1452.555497371577,
+        "p50": 1402.9297289962415,
+        "p95": 1769.2774579954857,
+        "p99": 1772.296458803612
+      }
+    },
+    "admitted_summary": {
+      "attempted": 16,
+      "successful": 16,
+      "failed": 0,
+      "duration_s": 8.793145791991265,
+      "requests_per_second": 1.819599080749086,
+      "output_tokens_per_second": 116.45434116794151,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 92.03059637366096,
+        "p50": 92.97331199923065,
+        "p95": 107.94740624623955,
+        "p99": 109.29268124818918
+      },
+      "e2e_ms": {
+        "mean": 1448.80992706112,
+        "p50": 1397.8328329976648,
+        "p95": 1767.291166503128,
+        "p99": 1767.8229669058055
+      },
+      "tpot_ms": {
+        "mean": 21.536179852181892,
+        "p50": 20.526941793615975,
+        "p95": 26.640391869203462,
+        "p99": 26.727925992957946
+      },
+      "chunk_gap_ms": {
+        "mean": 21.534985119066572,
+        "p50": 16.260896001767833,
+        "p95": 27.53875000489643,
+        "p99": 89.05702125150128
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 16,
+        "goodput_requests_per_second": 1.819599080749086
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-q4-batched-rps2/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "q4-batched",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.002630041999509558,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 75.75445874681463,
+        "p50": 79.44416699319845,
+        "p95": 80.21240454909275,
+        "p99": 80.2889145106019
+      },
+      "arrival_e2e_ms": {
+        "mean": 827.435916999093,
+        "p50": 827.8571459959494,
+        "p95": 839.2108625026594,
+        "p99": 840.735672502633
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.00263004199951,
+      "requests_per_second": 0.4998356763972777,
+      "output_tokens_per_second": 31.989483289425774,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 73.03144824982155,
+        "p50": 74.74100049876142,
+        "p95": 78.28932510092272,
+        "p99": 78.75266502072918
+      },
+      "e2e_ms": {
+        "mean": 824.7129065020999,
+        "p50": 822.6088960000197,
+        "p95": 838.1187875551404,
+        "p99": 840.2377575152786
+      },
+      "tpot_ms": {
+        "mean": 11.931451718290134,
+        "p50": 11.882485119078034,
+        "p95": 12.06313978260686,
+        "p99": 12.087535893088134
+      },
+      "chunk_gap_ms": {
+        "mean": 11.930232805579656,
+        "p50": 11.657021001155954,
+        "p95": 12.937408308062004,
+        "p99": 15.157043339131633
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.4998356763972777
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-q4-batched-rps0.5/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "q4-batched",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 8,
+      "successful": 8,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.0032829580013640225,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 1.0,
+      "arrival_ttft_ms": {
+        "mean": 74.3697811376478,
+        "p50": 74.77177050895989,
+        "p95": 79.87612107317545,
+        "p99": 81.74215783321415
+      },
+      "arrival_e2e_ms": {
+        "mean": 821.2790156376286,
+        "p50": 822.4312295133132,
+        "p95": 830.6851772140362,
+        "p99": 831.596635452297
+      }
+    },
+    "admitted_summary": {
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0,
+      "duration_s": 8.003282958001364,
+      "requests_per_second": 0.999589798584082,
+      "output_tokens_per_second": 63.97374710938125,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 71.54371350407018,
+        "p50": 71.89641650620615,
+        "p95": 75.78886886112741,
+        "p99": 76.71740738020162
+      },
+      "e2e_ms": {
+        "mean": 818.452948004051,
+        "p50": 820.0471455056686,
+        "p95": 825.8402334518905,
+        "p99": 826.420346689265
+      },
+      "tpot_ms": {
+        "mean": 11.85570213492033,
+        "p50": 11.863931880927542,
+        "p95": 11.950744743669583,
+        "p99": 11.955825672540369
+      },
+      "chunk_gap_ms": {
+        "mean": 11.854452384882496,
+        "p50": 11.654041496512946,
+        "p95": 12.437278548168251,
+        "p99": 15.419993235555017
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 8,
+        "goodput_requests_per_second": 0.999589798584082
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-q4-batched-rps1/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "f16-serial",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 7,
+      "successful": 7,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 9,
+      "window_s": 8.0,
+      "drain_s": 6.53056004201062,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 0.875,
+      "arrival_ttft_ms": {
+        "mean": 4092.2516844335146,
+        "p50": 5032.025334003265,
+        "p95": 6432.861749791482,
+        "p99": 6547.380349950108
+      },
+      "arrival_e2e_ms": {
+        "mean": 6105.397077150493,
+        "p50": 7014.121209009318,
+        "p95": 8374.920970395033,
+        "p99": 8490.57116047159
+      }
+    },
+    "admitted_summary": {
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0,
+      "duration_s": 14.53056004201062,
+      "requests_per_second": 0.4817433037516562,
+      "output_tokens_per_second": 30.831571440105996,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 4087.0488212863816,
+        "p50": 5029.141709004762,
+        "p95": 6422.781095489336,
+        "p99": 6537.291185487702
+      },
+      "e2e_ms": {
+        "mean": 6100.19421400336,
+        "p50": 7011.237584010814,
+        "p95": 8365.635228491738,
+        "p99": 8480.640978488955
+      },
+      "tpot_ms": {
+        "mean": 31.954688773285376,
+        "p50": 31.047876984100892,
+        "p95": 34.89729668737189,
+        "p99": 35.38108525501143
+      },
+      "chunk_gap_ms": {
+        "mean": 31.952934526111623,
+        "p50": 30.826917005470023,
+        "p95": 37.16879199782852,
+        "p99": 38.1612416007556
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 1,
+        "goodput_requests_per_second": 0.0688204719645223
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-f16-serial-rps2/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "f16-serial",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.016061957998317666,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 67.7575000008801,
+        "p50": 66.55802049499471,
+        "p95": 74.5649089491053,
+        "p99": 75.49954898961005
+      },
+      "arrival_e2e_ms": {
+        "mean": 2006.3298857494374,
+        "p50": 2004.81764649885,
+        "p95": 2013.4958732574887,
+        "p99": 2014.4038082576299
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.016061957998318,
+      "requests_per_second": 0.498998139106055,
+      "output_tokens_per_second": 31.93588090278752,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 65.50820825214032,
+        "p50": 65.04414549999638,
+        "p95": 69.47141694909078,
+        "p99": 69.76381698870682
+      },
+      "e2e_ms": {
+        "mean": 2004.0805940006976,
+        "p50": 2001.5973545014276,
+        "p95": 2012.6779670528776,
+        "p99": 2014.181727013638
+      },
+      "tpot_ms": {
+        "mean": 30.7709902499771,
+        "p50": 30.718317801536557,
+        "p95": 30.9518226911822,
+        "p99": 30.98338094450781
+      },
+      "chunk_gap_ms": {
+        "mean": 30.769697754005882,
+        "p50": 30.644437501905486,
+        "p95": 31.170229493727675,
+        "p99": 32.379046830610605
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.498998139106055
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-f16-serial-rps0.5/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "f16-serial",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 7,
+      "successful": 7,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 1,
+      "window_s": 8.0,
+      "drain_s": 6.001538582990179,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 0.875,
+      "arrival_ttft_ms": {
+        "mean": 3055.7996784212132,
+        "p50": 3048.621166992234,
+        "p95": 5761.306270690693,
+        "p99": 6001.880720530462
+      },
+      "arrival_e2e_ms": {
+        "mean": 4993.695017704989,
+        "p50": 4994.8363339935895,
+        "p95": 7696.702266285138,
+        "p99": 7935.239286045253
+      }
+    },
+    "admitted_summary": {
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0,
+      "duration_s": 14.001538582990179,
+      "requests_per_second": 0.4999450566457015,
+      "output_tokens_per_second": 31.996483625324895,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 3049.53183942832,
+        "p50": 3045.7204169942997,
+        "p95": 5751.203279498441,
+        "p99": 5991.790889498952
+      },
+      "e2e_ms": {
+        "mean": 4987.427178712096,
+        "p50": 4991.935583995655,
+        "p95": 7686.599275092885,
+        "p99": 7925.149455013743
+      },
+      "tpot_ms": {
+        "mean": 30.76024348069486,
+        "p50": 30.77503769831281,
+        "p95": 30.87664173811116,
+        "p99": 30.889171738115635
+      },
+      "chunk_gap_ms": {
+        "mean": 30.75859410204669,
+        "p50": 30.65762500045821,
+        "p95": 31.358334003016353,
+        "p99": 32.08796639810316
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 1,
+        "goodput_requests_per_second": 0.07142072237795735
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-f16-serial-rps1/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "f16-batched",
+    "rate_rps": 2.0,
+    "arrival_summary": {
+      "scheduled": 16,
+      "admitted": 11,
+      "successful": 11,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 5,
+      "window_s": 8.0,
+      "drain_s": 1.854715417008265,
+      "offered_requests_per_second": 2.0,
+      "admitted_requests_per_second": 1.375,
+      "arrival_ttft_ms": {
+        "mean": 141.27770827458747,
+        "p50": 141.7866659903666,
+        "p95": 208.74277049733792,
+        "p99": 219.7028205060633
+      },
+      "arrival_e2e_ms": {
+        "mean": 2830.276586911747,
+        "p50": 2853.582916999585,
+        "p95": 3086.4031665041693,
+        "p99": 3131.260166906577
+      }
+    },
+    "admitted_summary": {
+      "attempted": 11,
+      "successful": 11,
+      "failed": 0,
+      "duration_s": 9.854715417008265,
+      "requests_per_second": 1.1162169108420004,
+      "output_tokens_per_second": 71.43788229388802,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 135.14131436055652,
+        "p50": 134.0631659986684,
+        "p95": 199.8419164956431,
+        "p99": 210.74704970087623
+      },
+      "e2e_ms": {
+        "mean": 2824.140192997716,
+        "p50": 2847.024499991676,
+        "p95": 3076.930437498959,
+        "p99": 3122.190021100687
+      },
+      "tpot_ms": {
+        "mean": 42.68252188312952,
+        "p50": 43.1254708888619,
+        "p95": 46.35993948405874,
+        "p99": 46.368124925287525
+      },
+      "chunk_gap_ms": {
+        "mean": 42.67862836796637,
+        "p50": 36.04891699797008,
+        "p95": 69.84514179057442,
+        "p99": 131.14980528713204
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 11,
+        "goodput_requests_per_second": 1.1162169108420004
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-f16-batched-rps2/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "f16-batched",
+    "rate_rps": 0.5,
+    "arrival_summary": {
+      "scheduled": 4,
+      "admitted": 4,
+      "successful": 4,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 0.00205199999618344,
+      "offered_requests_per_second": 0.5,
+      "admitted_requests_per_second": 0.5,
+      "arrival_ttft_ms": {
+        "mean": 66.19331199544831,
+        "p50": 66.82810350321233,
+        "p95": 69.0796579416201,
+        "p99": 69.28469797960133
+      },
+      "arrival_e2e_ms": {
+        "mean": 2003.7280827491486,
+        "p50": 2004.1398949979339,
+        "p95": 2007.5586704013404,
+        "p99": 2007.9770004807506
+      }
+    },
+    "admitted_summary": {
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0,
+      "duration_s": 8.002051999996183,
+      "requests_per_second": 0.4998717828879277,
+      "output_tokens_per_second": 31.991794104827374,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 62.62095824422431,
+        "p50": 62.226853995525744,
+        "p95": 64.17770614134497,
+        "p99": 64.38014122002642
+      },
+      "e2e_ms": {
+        "mean": 2000.1557289979246,
+        "p50": 2001.682020498265,
+        "p95": 2003.5508686945832,
+        "p99": 2003.6006737344724
+      },
+      "tpot_ms": {
+        "mean": 30.754520170693652,
+        "p50": 30.78587996031505,
+        "p95": 30.820410644486806,
+        "p99": 30.8231704845047
+      },
+      "chunk_gap_ms": {
+        "mean": 30.753289019880217,
+        "p50": 30.638249998446554,
+        "p95": 31.430068747431505,
+        "p99": 32.26700308485306
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 4,
+        "goodput_requests_per_second": 0.4998717828879277
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-f16-batched-rps0.5/raw.json"
+  },
+  {
+    "repeat": 3,
+    "profile": "f16-batched",
+    "rate_rps": 1.0,
+    "arrival_summary": {
+      "scheduled": 8,
+      "admitted": 8,
+      "successful": 8,
+      "failed": 0,
+      "scheduler_missed": 0,
+      "client_inflight_rejected": 0,
+      "window_s": 8.0,
+      "drain_s": 1.17203270799655,
+      "offered_requests_per_second": 1.0,
+      "admitted_requests_per_second": 1.0,
+      "arrival_ttft_ms": {
+        "mean": 129.68339037433907,
+        "p50": 135.94239499798277,
+        "p95": 161.81793300493155,
+        "p99": 168.83585300121922
+      },
+      "arrival_e2e_ms": {
+        "mean": 2648.1720777483133,
+        "p50": 2489.828124496853,
+        "p95": 3325.5469141484355,
+        "p99": 3334.0314156297245
+      }
+    },
+    "admitted_summary": {
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0,
+      "duration_s": 9.17203270799655,
+      "requests_per_second": 0.8722166890034393,
+      "output_tokens_per_second": 55.821868096220115,
+      "error_rate": 0.0,
+      "ttft_ms": {
+        "mean": 122.55221362829616,
+        "p50": 126.33524999546353,
+        "p95": 155.5328228030703,
+        "p99": 164.18196456012083
+      },
+      "e2e_ms": {
+        "mean": 2641.0409010022704,
+        "p50": 2483.8697079976555,
+        "p95": 3317.321731254924,
+        "p99": 3324.3199462560005
+      },
+      "tpot_ms": {
+        "mean": 39.97601091069801,
+        "p50": 37.10459060317907,
+        "p95": 50.79136736265297,
+        "p99": 50.8029327359968
+      },
+      "chunk_gap_ms": {
+        "mean": 39.97476231742194,
+        "p50": 33.21627049444942,
+        "p95": 64.93063129819348,
+        "p99": 123.73451801453484
+      },
+      "slo": {
+        "ttft_ms": 500.0,
+        "e2e_ms": 5000.0,
+        "good_requests": 8,
+        "goodput_requests_per_second": 0.8722166890034393
+      }
+    },
+    "power_observations": {
+      "before": "battery",
+      "after": "battery"
+    },
+    "artifact": "comparisons/r3-f16-batched-rps1/raw.json"
+  }
+]

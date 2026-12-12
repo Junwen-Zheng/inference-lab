@@ -1,0 +1,2786 @@
+{
+  "files": {
+    "checksums.json": {
+      "comparisons/r1-f16-batched-rps0.5/case-config.json": "dfad75ad1b37c18be42b9df68fb69e086dd64aa97e3e858bcbbaba44807af55f",
+      "comparisons/r1-f16-batched-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r1-f16-batched-rps0.5/power-after.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-batched-rps0.5/power-before.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-batched-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r1-f16-batched-rps0.5/raw.json": "5351f1af085f8027566a4142dabe5f99cb3fb63ecd50b402aff2734767feb7c3",
+      "comparisons/r1-f16-batched-rps0.5/requests.jsonl": "6d6931815871856c081ac783001855f52c2dcc6105bf8312450a8ad7e79a824d",
+      "comparisons/r1-f16-batched-rps0.5/warmups.json": "1db749641d9a554c8d4ba3564a62f8471234906016f9fc9af3501b1988f0ce24",
+      "comparisons/r1-f16-batched-rps1/case-config.json": "780dd33553b0e68569d69b1c7d50fb3c80bebcb09324c89177c5c4634ef9dd09",
+      "comparisons/r1-f16-batched-rps1/journal-state.json": "c12f994f96815d6bcbbcc1f610566ed38fb7f2261014631db40d680cbf0d4f70",
+      "comparisons/r1-f16-batched-rps1/power-after.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-batched-rps1/power-before.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-batched-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r1-f16-batched-rps1/raw.json": "0a30dcff809c5ab254f34605fb913839b51af492cac628a865610fa3d331500e",
+      "comparisons/r1-f16-batched-rps1/requests.jsonl": "8ebae3ff983bbf1582fbd3b38fb713b67c16f47abed33faf41fea20d7efe8ffe",
+      "comparisons/r1-f16-batched-rps1/warmups.json": "004734398729576478eb13cdf11ba34b98c53bb6f3e7d3369d27b4a4e71a8d88",
+      "comparisons/r1-f16-batched-rps2/case-config.json": "c3a1a7694f4a42ccdb551474646bddf9ecf9c340f8e9e63bda0e5f5a14e7de0a",
+      "comparisons/r1-f16-batched-rps2/journal-state.json": "6fa188c80524b9a612f32c5c947691dc304622fa3995db5da05ef6162bc2a623",
+      "comparisons/r1-f16-batched-rps2/power-after.json": "e0c1f24086dd0e998e32e965b80746164e757263e3c65b22227607659c1fd946",
+      "comparisons/r1-f16-batched-rps2/power-before.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-batched-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r1-f16-batched-rps2/raw.json": "db094a4ad487cbf3c35eb8071092e238480405c507e44e15b26c96a813e3c686",
+      "comparisons/r1-f16-batched-rps2/requests.jsonl": "41091581201f8734e66eb0f6446d4859a1d8eca0b415e70d2b7f3ef0fe6df4d2",
+      "comparisons/r1-f16-batched-rps2/warmups.json": "2aa3e860c9d80488cf008ee4fa337af840ce731ce752e0e185fa9519d3651ee2",
+      "comparisons/r1-f16-serial-rps0.5/case-config.json": "7f653266854c71d44356d360ba71d632b94c6f04e895b2fbe23f2c6f830992f0",
+      "comparisons/r1-f16-serial-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r1-f16-serial-rps0.5/power-after.json": "4dbaa3fab0064643a75539bd6a2f12b5b23cad28f22121329fa8d8bd94fe7b86",
+      "comparisons/r1-f16-serial-rps0.5/power-before.json": "4dbaa3fab0064643a75539bd6a2f12b5b23cad28f22121329fa8d8bd94fe7b86",
+      "comparisons/r1-f16-serial-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r1-f16-serial-rps0.5/raw.json": "e2fb46b7ab6a6226fe2ccdf9c6b5b3ac85b1d0f36305870e894459b44f639f94",
+      "comparisons/r1-f16-serial-rps0.5/requests.jsonl": "9b84dd975f61bb23da4cb19c65ac7fab99b0f16d8c441f809655f3db275bd7e3",
+      "comparisons/r1-f16-serial-rps0.5/warmups.json": "2a96d60ed315dc04de9277e74a45f1968f2b910a80d902f68f35a216b45c9ba3",
+      "comparisons/r1-f16-serial-rps1/case-config.json": "03912b1c11dc96584ce75a4a601f14410a036c6420db0286b568bd3bfef28e10",
+      "comparisons/r1-f16-serial-rps1/journal-state.json": "70ecaf992fb003fe07fcedf21a4be02e0c77f64f5e1a5a3e8aaa03a2df5ab481",
+      "comparisons/r1-f16-serial-rps1/power-after.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-serial-rps1/power-before.json": "4dbaa3fab0064643a75539bd6a2f12b5b23cad28f22121329fa8d8bd94fe7b86",
+      "comparisons/r1-f16-serial-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r1-f16-serial-rps1/raw.json": "a40a154ccd931c33db736d2223159bbc532460539a6c6417f98c6d7cde6c2603",
+      "comparisons/r1-f16-serial-rps1/requests.jsonl": "3d41c1d50e18ace7ca7b6a33eb191856867d8b9907d7e3e154f7020aebf021c0",
+      "comparisons/r1-f16-serial-rps1/warmups.json": "9dbf53e6bee69957204c41e8d2b95395c81d857b21b2b7f096ce637d35b582e9",
+      "comparisons/r1-f16-serial-rps2/case-config.json": "5aac847d38e66cf7c3253875e8776a0d68f2036e5f30b6f63ce2f23bb0ea45d9",
+      "comparisons/r1-f16-serial-rps2/journal-state.json": "70ecaf992fb003fe07fcedf21a4be02e0c77f64f5e1a5a3e8aaa03a2df5ab481",
+      "comparisons/r1-f16-serial-rps2/power-after.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-serial-rps2/power-before.json": "433c479ed61144ec1e37d9dbf68e741e96b5b71124479c0517ea84b20c9788da",
+      "comparisons/r1-f16-serial-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r1-f16-serial-rps2/raw.json": "cbbe2523beb632cc24f260d58207526e4d10bddbaad34006557e756a6132e411",
+      "comparisons/r1-f16-serial-rps2/requests.jsonl": "d26a8ce067f7b0953ea1e018fdafa202b6c437d77421acae14c8e438eee48e47",
+      "comparisons/r1-f16-serial-rps2/warmups.json": "4990954a2e8f853c00b0c9153eeb4e7b9261a7bb585b36b8ea21861d756d330c",
+      "comparisons/r1-q4-batched-rps0.5/case-config.json": "b773355dc414c5b9ce86ede30a1136b3246887ec5b23e53847be4b108ae20f82",
+      "comparisons/r1-q4-batched-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r1-q4-batched-rps0.5/power-after.json": "e0c1f24086dd0e998e32e965b80746164e757263e3c65b22227607659c1fd946",
+      "comparisons/r1-q4-batched-rps0.5/power-before.json": "e0c1f24086dd0e998e32e965b80746164e757263e3c65b22227607659c1fd946",
+      "comparisons/r1-q4-batched-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r1-q4-batched-rps0.5/raw.json": "9619bda67a5ea40d7605190706c2a04c3724f2bb46b8da4b04f9a2a4b7a9e6a1",
+      "comparisons/r1-q4-batched-rps0.5/requests.jsonl": "90bb56e5757accb61efd6020fcbb789719668f2ee42e89c30b635e997b9cd75d",
+      "comparisons/r1-q4-batched-rps0.5/warmups.json": "dda713f39d56b151981a981049052e823a76523df1210a72495d2899b529038f",
+      "comparisons/r1-q4-batched-rps1/case-config.json": "cc034d8a3f0516ad5a4aa7321f471bb7ff86e59558606f7d46ac70c1c43753fd",
+      "comparisons/r1-q4-batched-rps1/journal-state.json": "c12f994f96815d6bcbbcc1f610566ed38fb7f2261014631db40d680cbf0d4f70",
+      "comparisons/r1-q4-batched-rps1/power-after.json": "e0c1f24086dd0e998e32e965b80746164e757263e3c65b22227607659c1fd946",
+      "comparisons/r1-q4-batched-rps1/power-before.json": "e0c1f24086dd0e998e32e965b80746164e757263e3c65b22227607659c1fd946",
+      "comparisons/r1-q4-batched-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r1-q4-batched-rps1/raw.json": "fb61cb2e7d9929f29922bf8b36a5204c42bd3a8ff25bf32f43b60804dc5e0d90",
+      "comparisons/r1-q4-batched-rps1/requests.jsonl": "0bfabb1ecb84e261f2c191ded5355b60987590674b92caebe19e23cbc26ed091",
+      "comparisons/r1-q4-batched-rps1/warmups.json": "0cdce7024c7614b98b8b127fa22f5710f3a9ad567c43533668a5eaef4eb922e1",
+      "comparisons/r1-q4-batched-rps2/case-config.json": "eebee44c5f968a259df9bfc2342395385b71be445750bed7edc0d6cb2bd2460b",
+      "comparisons/r1-q4-batched-rps2/journal-state.json": "cce4c8091081d9966ccefe666319090d31b3efba0dbe8fb8c7929a942e308754",
+      "comparisons/r1-q4-batched-rps2/power-after.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r1-q4-batched-rps2/power-before.json": "e0c1f24086dd0e998e32e965b80746164e757263e3c65b22227607659c1fd946",
+      "comparisons/r1-q4-batched-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r1-q4-batched-rps2/raw.json": "2875bb25daf0f5414f02b3d47d475191efa529e8b731caf4b4eb35e88b44be0d",
+      "comparisons/r1-q4-batched-rps2/requests.jsonl": "1d4fa06247aa8fb15347517dadd78c71d375bcdabf2fbdaab5e06900856299ee",
+      "comparisons/r1-q4-batched-rps2/warmups.json": "5baeb7c20eed637eea77c239eca3e78f983f77850f2393545532d2ecb28fc73e",
+      "comparisons/r2-f16-batched-rps0.5/case-config.json": "8a5d58d6950bcad4710f4c7724bdeb0f6711c33e5a2c6eb732549183a7fa56dd",
+      "comparisons/r2-f16-batched-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r2-f16-batched-rps0.5/power-after.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-f16-batched-rps0.5/power-before.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-f16-batched-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r2-f16-batched-rps0.5/raw.json": "1861b0dbc4abb164ac672cd603be028125f94ec38509b497a1a909ebdb6a3b7e",
+      "comparisons/r2-f16-batched-rps0.5/requests.jsonl": "6369ec59b276c93b14ad1c921a7266c9eececbf575016aaf8763f2e3c7f57f5b",
+      "comparisons/r2-f16-batched-rps0.5/warmups.json": "df098b4db6627a75a18da1ef1ab5d4daf07a484157baddebcc247970efefa82a",
+      "comparisons/r2-f16-batched-rps1/case-config.json": "3b1e0627da269a32250ece9dcb4de3c080ba5f6060d806c8da5b517b2ef30de5",
+      "comparisons/r2-f16-batched-rps1/journal-state.json": "c12f994f96815d6bcbbcc1f610566ed38fb7f2261014631db40d680cbf0d4f70",
+      "comparisons/r2-f16-batched-rps1/power-after.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-f16-batched-rps1/power-before.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-f16-batched-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r2-f16-batched-rps1/raw.json": "94879da0336fe456ca1050c35953e7b108a6783ff8dd618c92ea025c42e90d13",
+      "comparisons/r2-f16-batched-rps1/requests.jsonl": "85a30f5dd1e1e0962da5a52673b947618c48be5200316b6bce7d67aa85ed01ff",
+      "comparisons/r2-f16-batched-rps1/warmups.json": "5aaece0adc1aff322b29bf4905ef1d2efe468a22a576db355b68fa7ad2db95f3",
+      "comparisons/r2-f16-batched-rps2/case-config.json": "4d44a025a3fe87a065118bc32bb0c3178b17a8b392cbd124013fc0a76b505b09",
+      "comparisons/r2-f16-batched-rps2/journal-state.json": "6fa188c80524b9a612f32c5c947691dc304622fa3995db5da05ef6162bc2a623",
+      "comparisons/r2-f16-batched-rps2/power-after.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-f16-batched-rps2/power-before.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-f16-batched-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r2-f16-batched-rps2/raw.json": "c930be38a31c2c93e221921192fdd6ee3eff0b66b12c1af243880970f6de3e7b",
+      "comparisons/r2-f16-batched-rps2/requests.jsonl": "636a104e664bf69768ecadc4163fd618d077561447d50bb6ce00f95e76f14a67",
+      "comparisons/r2-f16-batched-rps2/warmups.json": "2aff8bb18ca3208606f96d10940b8352959c01a31fbf1ecbae5403f123114013",
+      "comparisons/r2-f16-serial-rps0.5/case-config.json": "368dab8d261654b58c9ff82fe3423bc71d09f875115a9e23b98ace05efd21828",
+      "comparisons/r2-f16-serial-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r2-f16-serial-rps0.5/power-after.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r2-f16-serial-rps0.5/power-before.json": "3b9d5de874d0f0c067e892c6793027a7076a5fd92e4e3a4236f9beba503e6e5f",
+      "comparisons/r2-f16-serial-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r2-f16-serial-rps0.5/raw.json": "2ebe19d5b38a65d8164b0cdc2304f723498f044a05a567664697c1fe78c46903",
+      "comparisons/r2-f16-serial-rps0.5/requests.jsonl": "12c7421879e80ea46c73db52e7e5ba5726d9dd21f337146f9792b423e3129d01",
+      "comparisons/r2-f16-serial-rps0.5/warmups.json": "91af14f3c5eedf1607bc5a05a3437301ebe048bb8cf5cf8826057b70a13d5163",
+      "comparisons/r2-f16-serial-rps1/case-config.json": "80d360e1121b022eb1bb458e1746118b23237985697883bd2a11a486f0a9424e",
+      "comparisons/r2-f16-serial-rps1/journal-state.json": "70ecaf992fb003fe07fcedf21a4be02e0c77f64f5e1a5a3e8aaa03a2df5ab481",
+      "comparisons/r2-f16-serial-rps1/power-after.json": "3b9d5de874d0f0c067e892c6793027a7076a5fd92e4e3a4236f9beba503e6e5f",
+      "comparisons/r2-f16-serial-rps1/power-before.json": "3b9d5de874d0f0c067e892c6793027a7076a5fd92e4e3a4236f9beba503e6e5f",
+      "comparisons/r2-f16-serial-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r2-f16-serial-rps1/raw.json": "55f7b535643456e8b4eb4761fc674b6dbbd82c1ec52723afe9e2665eaaaccb75",
+      "comparisons/r2-f16-serial-rps1/requests.jsonl": "acddf95bbaee74fcd15c6edf85eae5edbd136e90c7b38a075aa515e9c09bb253",
+      "comparisons/r2-f16-serial-rps1/warmups.json": "af885e43bb627d775141f16c36d595c13bd01b180412d83810805533863d17e9",
+      "comparisons/r2-f16-serial-rps2/case-config.json": "00f5d646e93bf3ac9419c6deb44153569776b3dcedd320b89452c18d56d9365c",
+      "comparisons/r2-f16-serial-rps2/journal-state.json": "70ecaf992fb003fe07fcedf21a4be02e0c77f64f5e1a5a3e8aaa03a2df5ab481",
+      "comparisons/r2-f16-serial-rps2/power-after.json": "3b9d5de874d0f0c067e892c6793027a7076a5fd92e4e3a4236f9beba503e6e5f",
+      "comparisons/r2-f16-serial-rps2/power-before.json": "3b9d5de874d0f0c067e892c6793027a7076a5fd92e4e3a4236f9beba503e6e5f",
+      "comparisons/r2-f16-serial-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r2-f16-serial-rps2/raw.json": "33d38a6314dd73745af150b146b44b9006de6f2811d6c2f8b6b767ac7aed5279",
+      "comparisons/r2-f16-serial-rps2/requests.jsonl": "4c80c74c242498463c73723de85df74b829656e0a6eb7dd594a782b02adcdf60",
+      "comparisons/r2-f16-serial-rps2/warmups.json": "3d7a28f985f921c2b34011f346ce1298a4b0da1f2068f191bd762127d3d26792",
+      "comparisons/r2-q4-batched-rps0.5/case-config.json": "fce64764ec25d42197525d55d2512ca3cc6a18b8cb8d9264e183ab20639eecd5",
+      "comparisons/r2-q4-batched-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r2-q4-batched-rps0.5/power-after.json": "3b9d5de874d0f0c067e892c6793027a7076a5fd92e4e3a4236f9beba503e6e5f",
+      "comparisons/r2-q4-batched-rps0.5/power-before.json": "1f47ecf273207b88af0e46bfdfd78407a47b5de5c30a44e04ca698470cb1abbd",
+      "comparisons/r2-q4-batched-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r2-q4-batched-rps0.5/raw.json": "cb203bfc986b360d02d4cda315195f7cda40be839b218e6394a3e9ceaef7d2ed",
+      "comparisons/r2-q4-batched-rps0.5/requests.jsonl": "f02408397f3551e76ea9b03073a3e45d6c226d8bd9ea51c5a91665467804e750",
+      "comparisons/r2-q4-batched-rps0.5/warmups.json": "104b6a4a3a6adf1b3dc68ac02e97660dfa666067f1d56eed4f8648b13cc1e232",
+      "comparisons/r2-q4-batched-rps1/case-config.json": "a4e50ed5aab7e083bcde7e70077ac845e001167fd3a77b2cd9d9b75ce4848688",
+      "comparisons/r2-q4-batched-rps1/journal-state.json": "c12f994f96815d6bcbbcc1f610566ed38fb7f2261014631db40d680cbf0d4f70",
+      "comparisons/r2-q4-batched-rps1/power-after.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-q4-batched-rps1/power-before.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-q4-batched-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r2-q4-batched-rps1/raw.json": "7f94aef7713e64050526952650965714255f9c09b18e089666cb3c7dd424f5fb",
+      "comparisons/r2-q4-batched-rps1/requests.jsonl": "445d3e01b6ab9e8db01d7e6f1ea96d4623cb9583b369c46981a4ef9a09d96569",
+      "comparisons/r2-q4-batched-rps1/warmups.json": "c935f4a2c0c23c59c3a48dc92fa13d5f691eb2b76508cb424b4832c075d35782",
+      "comparisons/r2-q4-batched-rps2/case-config.json": "d18caf573de0e0e08aa280b4ba3257ae3ced9c7b1b7264e2e1df8525c5e70ec4",
+      "comparisons/r2-q4-batched-rps2/journal-state.json": "cce4c8091081d9966ccefe666319090d31b3efba0dbe8fb8c7929a942e308754",
+      "comparisons/r2-q4-batched-rps2/power-after.json": "1f47ecf273207b88af0e46bfdfd78407a47b5de5c30a44e04ca698470cb1abbd",
+      "comparisons/r2-q4-batched-rps2/power-before.json": "37dec7fc2fc5b89819b330e3419e8d1ef74e5674edc395a420e58af6733c3dba",
+      "comparisons/r2-q4-batched-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r2-q4-batched-rps2/raw.json": "b46e69f40e2d00b2795ddb11212ad29ef1c55e3dc6b902ca75d69a4a2e7a40e5",
+      "comparisons/r2-q4-batched-rps2/requests.jsonl": "bf0eb189b4c1b4fc55db8ab765fbbff19a7c983641b1a642c72859b95b961853",
+      "comparisons/r2-q4-batched-rps2/warmups.json": "475393b1b524e52e3b8e548b5351199e5c3cfabf070a0f3d517053e9e20585ad",
+      "comparisons/r3-f16-batched-rps0.5/case-config.json": "b15770e118a0dc5a3ad11721004486c461218bf871ed427582c519e6888be706",
+      "comparisons/r3-f16-batched-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r3-f16-batched-rps0.5/power-after.json": "8ce3bb1d809a15f168bcb8c42a64ed9151e3fabfed0545d9fe479ef519274d49",
+      "comparisons/r3-f16-batched-rps0.5/power-before.json": "8ce3bb1d809a15f168bcb8c42a64ed9151e3fabfed0545d9fe479ef519274d49",
+      "comparisons/r3-f16-batched-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r3-f16-batched-rps0.5/raw.json": "74f9f7b206456f7f87d300ff442b2305321050e996f3287689c90263960c792e",
+      "comparisons/r3-f16-batched-rps0.5/requests.jsonl": "fd83ebc90e674a8d1721d69b03ccf8c73d6ec47a0b3d3dbc0f46ca1dc975e614",
+      "comparisons/r3-f16-batched-rps0.5/warmups.json": "f520dd967ce02f1da4e757e8ab79569bd21669480044a4360efb6a34660982cd",
+      "comparisons/r3-f16-batched-rps1/case-config.json": "79cc92c4b8a4148077806e0c072af5ef65b6066a5b969c56d8188abd6f2dc446",
+      "comparisons/r3-f16-batched-rps1/journal-state.json": "c12f994f96815d6bcbbcc1f610566ed38fb7f2261014631db40d680cbf0d4f70",
+      "comparisons/r3-f16-batched-rps1/power-after.json": "b33cfb7f4294d6ca2af4ff1814ee37e7d11ae24984e7555a13083ee6ca5f7420",
+      "comparisons/r3-f16-batched-rps1/power-before.json": "8ce3bb1d809a15f168bcb8c42a64ed9151e3fabfed0545d9fe479ef519274d49",
+      "comparisons/r3-f16-batched-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r3-f16-batched-rps1/raw.json": "2748b1ab537daf880e2ea4261c5f7718698dcf6a74da9237a1e3924c4817801d",
+      "comparisons/r3-f16-batched-rps1/requests.jsonl": "13b94d169edbaf7b037b68427e05c820e959137c854aa9a6784ad3d57af24721",
+      "comparisons/r3-f16-batched-rps1/warmups.json": "6e85d059e556a42a9d60a3cabe8c081d8056ddd20d5e9df640cc4e00cee2483c",
+      "comparisons/r3-f16-batched-rps2/case-config.json": "f41f8321b6fce04e1342fcb790b6ed9f4d4c2e604aabff976e350202b76822de",
+      "comparisons/r3-f16-batched-rps2/journal-state.json": "571c43d821a520a6a3385c60fe797a74d28aead27da0a779d49a58145d3baa1d",
+      "comparisons/r3-f16-batched-rps2/power-after.json": "8ce3bb1d809a15f168bcb8c42a64ed9151e3fabfed0545d9fe479ef519274d49",
+      "comparisons/r3-f16-batched-rps2/power-before.json": "8ce3bb1d809a15f168bcb8c42a64ed9151e3fabfed0545d9fe479ef519274d49",
+      "comparisons/r3-f16-batched-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r3-f16-batched-rps2/raw.json": "3fa8266e28f390fdc445ae60d9b363e38490b55c5d243b32d4deabd05716d00a",
+      "comparisons/r3-f16-batched-rps2/requests.jsonl": "edf61cd03d2bb0efdb670b0cc293fb06857b848208baf92229b7853c3926ce43",
+      "comparisons/r3-f16-batched-rps2/warmups.json": "1111d0ff46d56cbc7209070d4fcb26f5a56058d4b7bd792713389ef12f78b251",
+      "comparisons/r3-f16-serial-rps0.5/case-config.json": "9ab118d0f2cbbd6d2fd0393ae865f77b04be8d4d829e2a9f191becd174709ba5",
+      "comparisons/r3-f16-serial-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r3-f16-serial-rps0.5/power-after.json": "7979ac1a2d206a3669c0e4733cb5bda4e3e2bb7b1b7c2f4724124fe20a1f9663",
+      "comparisons/r3-f16-serial-rps0.5/power-before.json": "7979ac1a2d206a3669c0e4733cb5bda4e3e2bb7b1b7c2f4724124fe20a1f9663",
+      "comparisons/r3-f16-serial-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r3-f16-serial-rps0.5/raw.json": "d5f78f36dc729b2410e3997cc6ae7e830aed8788e292f89ecf7e3d40363828a5",
+      "comparisons/r3-f16-serial-rps0.5/requests.jsonl": "1e38211b77816b630d283f210dccdaa873580c7fc5e65cdd1575296b9c524b20",
+      "comparisons/r3-f16-serial-rps0.5/warmups.json": "4a5c9ece9cc572f00b70a3311c834ddccf3462233618c20c5439a643b9fabe73",
+      "comparisons/r3-f16-serial-rps1/case-config.json": "b01f6268b3765538717233023a30e82e452b51417bed3543d70ca1ddc59af0c2",
+      "comparisons/r3-f16-serial-rps1/journal-state.json": "70ecaf992fb003fe07fcedf21a4be02e0c77f64f5e1a5a3e8aaa03a2df5ab481",
+      "comparisons/r3-f16-serial-rps1/power-after.json": "8ce3bb1d809a15f168bcb8c42a64ed9151e3fabfed0545d9fe479ef519274d49",
+      "comparisons/r3-f16-serial-rps1/power-before.json": "7979ac1a2d206a3669c0e4733cb5bda4e3e2bb7b1b7c2f4724124fe20a1f9663",
+      "comparisons/r3-f16-serial-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r3-f16-serial-rps1/raw.json": "2cc8f7a992a32abb2e2add9463796f68a4efebaf19554902444f8ac058436543",
+      "comparisons/r3-f16-serial-rps1/requests.jsonl": "7ac99446b2c76892544634910d93df15401b3d6f319b92b216d86af82ace55c7",
+      "comparisons/r3-f16-serial-rps1/warmups.json": "c6896237f2f599c7aeb7f1190361a03ab1177c06ec4282fcd1fcb76a2a5cadd9",
+      "comparisons/r3-f16-serial-rps2/case-config.json": "24018627c80910342ba8d3a3f1187c3ac5b627e7782aeec88ca4a44c1002788f",
+      "comparisons/r3-f16-serial-rps2/journal-state.json": "70ecaf992fb003fe07fcedf21a4be02e0c77f64f5e1a5a3e8aaa03a2df5ab481",
+      "comparisons/r3-f16-serial-rps2/power-after.json": "7979ac1a2d206a3669c0e4733cb5bda4e3e2bb7b1b7c2f4724124fe20a1f9663",
+      "comparisons/r3-f16-serial-rps2/power-before.json": "7979ac1a2d206a3669c0e4733cb5bda4e3e2bb7b1b7c2f4724124fe20a1f9663",
+      "comparisons/r3-f16-serial-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r3-f16-serial-rps2/raw.json": "4e10113650b27a6b58366751442e0ad38acf864fa8bb8acd48ea320049f19ab6",
+      "comparisons/r3-f16-serial-rps2/requests.jsonl": "cf772983c4c5358ab40bb150a6ca044a412d71017ca24242fa5a7f795e8bd76d",
+      "comparisons/r3-f16-serial-rps2/warmups.json": "9b2d092e2f15a14351d3082e1ba168198c920407f68b217d99763e1ebaed67b3",
+      "comparisons/r3-q4-batched-rps0.5/case-config.json": "b6eb68896bb07a235cdfbe7ca4902a30e79c63854ca61d8730e481634a70c226",
+      "comparisons/r3-q4-batched-rps0.5/journal-state.json": "1abba04ba0aadc90e38b38f9eab74808f5778c04dd1fc329c7ae60285156780d",
+      "comparisons/r3-q4-batched-rps0.5/power-after.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r3-q4-batched-rps0.5/power-before.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r3-q4-batched-rps0.5/prompts.json": "2286448a9e7c13dd63d37c96608ece2577e900745eb927ef9d2d407ee37af53a",
+      "comparisons/r3-q4-batched-rps0.5/raw.json": "b2c9c9e5fc7c8282e61a5df376bd0fde273a759ce16c8e7aa731a738c0c59956",
+      "comparisons/r3-q4-batched-rps0.5/requests.jsonl": "1aea48dadf3651cfc440489bf29431d59ed343058238ab8cb286f231d1d59d54",
+      "comparisons/r3-q4-batched-rps0.5/warmups.json": "98780515dec6bd48ac34ea4436e8a74da7e9e0bf8e69d7a007377348d4263bd3",
+      "comparisons/r3-q4-batched-rps1/case-config.json": "d20938c23a432b02d36e85c9925f1d1f8ab53b9bd963cc4bb0132ea2b637b7f2",
+      "comparisons/r3-q4-batched-rps1/journal-state.json": "c12f994f96815d6bcbbcc1f610566ed38fb7f2261014631db40d680cbf0d4f70",
+      "comparisons/r3-q4-batched-rps1/power-after.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r3-q4-batched-rps1/power-before.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r3-q4-batched-rps1/prompts.json": "dbf5580db9da4d58500746b52c28f433fcd446973ed86c86ca6c9d51c2df338c",
+      "comparisons/r3-q4-batched-rps1/raw.json": "4b1f17b3eb97a4811668d226622cc28d3016b3a7c42f48a9d6ef55b56ff987e9",
+      "comparisons/r3-q4-batched-rps1/requests.jsonl": "769b63bfc8c00a0a8d5221625101faf026ac8900848c35f0027e0c731120cd55",
+      "comparisons/r3-q4-batched-rps1/warmups.json": "35d059bfd083cb424dd032ea5d498681c01aedc35128bdc70cea539a938042c5",
+      "comparisons/r3-q4-batched-rps2/case-config.json": "1bfa67e0ae0faed57141d30376018d4d83b18f88dec1f6991b10640b72bf4d2e",
+      "comparisons/r3-q4-batched-rps2/journal-state.json": "cce4c8091081d9966ccefe666319090d31b3efba0dbe8fb8c7929a942e308754",
+      "comparisons/r3-q4-batched-rps2/power-after.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r3-q4-batched-rps2/power-before.json": "d994936e8fc77adefceb449683f8fdd34510552400b2697f876884be6b642805",
+      "comparisons/r3-q4-batched-rps2/prompts.json": "8c97b5dcfa158f2d05877199c8309cdd5cd543bf8ac8c75ccefb0868be58da30",
+      "comparisons/r3-q4-batched-rps2/raw.json": "93c4d1d33291efffa20c84f5a644e83bec602a4b6f1a251437c57fdaa9e197d2",
+      "comparisons/r3-q4-batched-rps2/requests.jsonl": "59a7dfb0df789f8c6374e26dfae1abc8b87733f4c23db7f3427d582e01b48317",
+      "comparisons/r3-q4-batched-rps2/warmups.json": "4d2cb64cd3a51aeebc7ee82a85e69c2f2d2d0a38cefa984b06e3c492f2a05540",
+      "day19-vm.json": "cc2aa25377208ca36a6790647deacd1c54f9d919187ffd8da1bf197e836a760e",
+      "frozen-plan.json": "5553631eab814a6bf50ba9d624de5e0198bcc12d0baebdb660078951f3220031",
+      "host-after.json": "a55bd1d8ba51d20daf2623a0fa62ad9cb2b094a350f09ce1f194619ecc74567e",
+      "host-before.json": "0aee298c1a2a8eb308da7cefc3247e9e38ea40bd19433a1d9e1324507a1bfbb7",
+      "prepared.json": "68017e1ca50401371d705350f07b57ebad7c86766fb844396246a25ee048e708",
+      "progress.json": "6b871ce26bea3486190dcf521e1a85ac150896c938a1da09d39a0632e1e1493d",
+      "runtime-lock.json": "4066afdd35ba2216136daed0bdbfb5e0ff4c60dfbc716d730911ebe077199499",
+      "runtime-version.json": "e01a1aedf17049ce29c8e6d9490cf76c5b6fbf23f7b5f3c49608f6ceccfc2919",
+      "servers/r1-f16-batched/host-after.json": "9352d7c87557fba195286172f24819c2a9ef4cd409916767d30036106e3b1e61",
+      "servers/r1-f16-batched/host-before.json": "6ec267035b46e9ab8e66d33744f5607cd80911b981572e0d1217d4bb39eff2af",
+      "servers/r1-f16-batched/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r1-f16-batched/runtime/command.json": "00eb2a3b13081c3d0fa266135f6701f4702a795a09bdd9123b22df4a8df86460",
+      "servers/r1-f16-batched/runtime/models.json": "8c673928c58dc4050a57e1af1475bf7a93c9a4683f64252f15d2419e5266b883",
+      "servers/r1-f16-batched/runtime/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r1-f16-batched/runtime/props.json": "13d0f29c00434e638c2c841431691ae7bcdb224b4395192a661b6db2edba3a12",
+      "servers/r1-f16-batched/runtime/server.log": "33cad22a060a501d0352d92531a331552fa14804e20588eda8bacb8fcbebad4b",
+      "servers/r1-f16-batched/runtime/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r1-f16-serial/host-after.json": "6ec267035b46e9ab8e66d33744f5607cd80911b981572e0d1217d4bb39eff2af",
+      "servers/r1-f16-serial/host-before.json": "0aee298c1a2a8eb308da7cefc3247e9e38ea40bd19433a1d9e1324507a1bfbb7",
+      "servers/r1-f16-serial/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r1-f16-serial/runtime/command.json": "4193b96da63f95a649002e1c4c153af5d9681ccc0f6f36b1b62176adfcba0ca6",
+      "servers/r1-f16-serial/runtime/models.json": "9ddcffbc780c431643c2da1a28a13b88550d54eeaad3c507f4ed17b012fe70a3",
+      "servers/r1-f16-serial/runtime/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "servers/r1-f16-serial/runtime/props.json": "47f70c5ab9da22e7b1ec2f6b41dc53831c57407e43a3f4d11a4c419bf1e38a6d",
+      "servers/r1-f16-serial/runtime/server.log": "1406658261967c51bd4956486a5dcc1039f02a0339166f15bacee19b7cbf2fbf",
+      "servers/r1-f16-serial/runtime/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "servers/r1-q4-batched/host-after.json": "0374324339ef2ee725d942870a6f8d415b07711250b30f3a951630bc6aed361a",
+      "servers/r1-q4-batched/host-before.json": "9352d7c87557fba195286172f24819c2a9ef4cd409916767d30036106e3b1e61",
+      "servers/r1-q4-batched/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r1-q4-batched/runtime/command.json": "95eb5e29ffc24eef460f34d19c6e589e5adaa0ccc2598e5fa5e2d8375b8a4aee",
+      "servers/r1-q4-batched/runtime/models.json": "c10511515aa1d68ce28a4c46ca40d56e21179b017012c635bf3811f9f24d9188",
+      "servers/r1-q4-batched/runtime/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r1-q4-batched/runtime/props.json": "fef2584020fcabe01a341d0f05361d5eb44f823a44b33989cd90ea43482e0134",
+      "servers/r1-q4-batched/runtime/server.log": "f2780b8b8ea13fa5527fb61717e66137cb8d3e79121c5a0335f910878d717690",
+      "servers/r1-q4-batched/runtime/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r2-f16-batched/host-after.json": "0374324339ef2ee725d942870a6f8d415b07711250b30f3a951630bc6aed361a",
+      "servers/r2-f16-batched/host-before.json": "0374324339ef2ee725d942870a6f8d415b07711250b30f3a951630bc6aed361a",
+      "servers/r2-f16-batched/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r2-f16-batched/runtime/command.json": "12d1f13b180fc104328cc4b3e86240e34dcff14364ec2d3122ecf65298d3c991",
+      "servers/r2-f16-batched/runtime/models.json": "75b92fa754030d2be33d27e328ee44d4b1319178c03002b410442fadf6f29523",
+      "servers/r2-f16-batched/runtime/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r2-f16-batched/runtime/props.json": "b3988ad139371b7166dcd78faf565860483caecbba1e270f07e3256bc9f2c7c1",
+      "servers/r2-f16-batched/runtime/server.log": "05ba9977abe3c8869423c5b03cb86e1cf1d9909ac21365033a77dacadb2532b6",
+      "servers/r2-f16-batched/runtime/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r2-f16-serial/host-after.json": "6d591e22462b339f63603ca4aab2fddf22ab62c4f3cf9030b7322dd0ea516a04",
+      "servers/r2-f16-serial/host-before.json": "45c911fcba0793323be2389cb61438b65910d4c5775e8b52251511b6af8eb6fa",
+      "servers/r2-f16-serial/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r2-f16-serial/runtime/command.json": "149b1242d68d06a94c2e213d27e4d8638bb5fbf7934e172bdc18c84be35e1da6",
+      "servers/r2-f16-serial/runtime/models.json": "d97f85ecc55b0066e89f8507d7681d76749e773d8b223a9baf35cff2cce8d9ce",
+      "servers/r2-f16-serial/runtime/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "servers/r2-f16-serial/runtime/props.json": "c87ffaeddf446723e6631264cede406489b686677060590e04147e50071d1605",
+      "servers/r2-f16-serial/runtime/server.log": "e5be418eb97e6d860e8ab35ddd36269fa1641e6aa633e8d0d23896e0c018faea",
+      "servers/r2-f16-serial/runtime/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "servers/r2-q4-batched/host-after.json": "45c911fcba0793323be2389cb61438b65910d4c5775e8b52251511b6af8eb6fa",
+      "servers/r2-q4-batched/host-before.json": "0374324339ef2ee725d942870a6f8d415b07711250b30f3a951630bc6aed361a",
+      "servers/r2-q4-batched/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r2-q4-batched/runtime/command.json": "14fd33777ac5e8fdcff3037d78f42cea3ea4b8f41145ef463c2764530d9ae97f",
+      "servers/r2-q4-batched/runtime/models.json": "c44d60558f7c9f1968fc561a9a4a13d75fd42df3aa86bfe63d15f8fe52c1c9bd",
+      "servers/r2-q4-batched/runtime/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r2-q4-batched/runtime/props.json": "0fa4e9ded667ccc65deb4a392dd0a71b763a787cf5957e0d211128cb6cbfa778",
+      "servers/r2-q4-batched/runtime/server.log": "c400a4d9ad97710836f69b9cb8d662f9fb1627145baeaf0fbe6c525b248ce217",
+      "servers/r2-q4-batched/runtime/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r3-f16-batched/host-after.json": "a55bd1d8ba51d20daf2623a0fa62ad9cb2b094a350f09ce1f194619ecc74567e",
+      "servers/r3-f16-batched/host-before.json": "5aba70a79014271e92e7d967585e71bc9910788070b269a2feb7aa41b21f04f1",
+      "servers/r3-f16-batched/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r3-f16-batched/runtime/command.json": "a3fb3d2c6a8c8c5d795f1f7e86bc72fea007e05ad3d16a6288e5fd0ae284f9d4",
+      "servers/r3-f16-batched/runtime/models.json": "44e5c32d1a31dd453e5cd49e02c56816cb76af1608d2b02bfe20e654dca8defa",
+      "servers/r3-f16-batched/runtime/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r3-f16-batched/runtime/props.json": "5abd4e3fff63d04f553c82d46c82cbe2d64adbadd5b35005e0e900bd1bc95cf2",
+      "servers/r3-f16-batched/runtime/server.log": "aeeeea834793c354f251596cd4d18b7ee9616c2a9c150e8b3386d2b8f9271f81",
+      "servers/r3-f16-batched/runtime/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "servers/r3-f16-serial/host-after.json": "5aba70a79014271e92e7d967585e71bc9910788070b269a2feb7aa41b21f04f1",
+      "servers/r3-f16-serial/host-before.json": "6d591e22462b339f63603ca4aab2fddf22ab62c4f3cf9030b7322dd0ea516a04",
+      "servers/r3-f16-serial/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r3-f16-serial/runtime/command.json": "898ef5c7e7fa194e1172304c0b70632763305e4e703fa0a199faa20f292e7c5e",
+      "servers/r3-f16-serial/runtime/models.json": "68e394912cd441e71ec836954900c5ec4535c5709eec643d2d75a7b8b32e7e98",
+      "servers/r3-f16-serial/runtime/observation.json": "7ccfdc50562473ee4d4f8ec4c7e85397c3d25a51095523058c210b313172e302",
+      "servers/r3-f16-serial/runtime/props.json": "3ead760949cb7ff36cf78c85bc8da7b017db829f7a17abc724a9bd112c8b7591",
+      "servers/r3-f16-serial/runtime/server.log": "a6bace5c9c506549d8bfa4c2bb315c19dd86df59c2470d8d23ba43dc3d1593b8",
+      "servers/r3-f16-serial/runtime/slots.json": "0fd039847833dd72e6f819bc2494b5acb475d390b8cad9fa56c580047ad19eb9",
+      "servers/r3-q4-batched/host-after.json": "6d591e22462b339f63603ca4aab2fddf22ab62c4f3cf9030b7322dd0ea516a04",
+      "servers/r3-q4-batched/host-before.json": "6d591e22462b339f63603ca4aab2fddf22ab62c4f3cf9030b7322dd0ea516a04",
+      "servers/r3-q4-batched/runtime/cleanup.json": "5a9fb4e50306c1767ce5495becc161e1287609674ad35b8fec008d0b10984575",
+      "servers/r3-q4-batched/runtime/command.json": "11d27e7ca72a35cc4507bd1b6d8996f533f38879609397a75e20198d2e4074bf",
+      "servers/r3-q4-batched/runtime/models.json": "cc906d101998525c504d0751039f2fc2df1ecbadc1347827da0149f93ce4fdb0",
+      "servers/r3-q4-batched/runtime/observation.json": "910b1a50746334ec9c1f53a9fe3348bb2b3716dc8c43b513f268f8f176733dde",
+      "servers/r3-q4-batched/runtime/props.json": "91f61deac856c02e7b6fa16a0868669d04919312d6aae4a136bebbc46543fdad",
+      "servers/r3-q4-batched/runtime/server.log": "3d3150d7e327d2b2b0ea771c4ad7ec5adcc931be719cdc0e65ca137c89ee13d0",
+      "servers/r3-q4-batched/runtime/slots.json": "ed7b2bdfcbc843f48e4b93d62f766d30363e3f52dce51788ed92bc80c54541b0",
+      "source-files.json": "941ecb01f8075f4d36735cb774c3b09431306c646b9c59ac5238769526d5982c",
+      "study-config.json": "8bc078fc650114068fa489772850bf80eaa387f0bcdd0a44a8e0b2b6971bd2c3",
+      "summary.json": "6b871ce26bea3486190dcf521e1a85ac150896c938a1da09d39a0632e1e1493d",
+      "verification.json": "00c15ce58c06a4f995064efb91569580ac289acf9a75e7e9422f86dd264a59a9",
+      "workload.jsonl": "2de55699312824a34d1242aa974fb0f759f891e54192f525e5a315eea4eb72d3"
+    },
+    "day19-vm.json": {
+      "argv": [
+        "colima",
+        "--profile",
+        "inference-lab-day19",
+        "status",
+        "--json"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "time=\"2026-12-13T01:23:19+11:00\" level=fatal msg=\"colima [profile=inference-lab-day19] is not running\"\n"
+    },
+    "frozen-plan.json": {
+      "schema_version": 1,
+      "comparison_group": "day25-native-metal-offered-output",
+      "order": [
+        {
+          "repeat": 1,
+          "profile": "f16-serial",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-serial",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-serial",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-batched",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-batched",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 1,
+          "profile": "f16-batched",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 1,
+          "profile": "q4-batched",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 1,
+          "profile": "q4-batched",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 1,
+          "profile": "q4-batched",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-batched",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-batched",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-batched",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 2,
+          "profile": "q4-batched",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 2,
+          "profile": "q4-batched",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 2,
+          "profile": "q4-batched",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-serial",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-serial",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 2,
+          "profile": "f16-serial",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 3,
+          "profile": "q4-batched",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 3,
+          "profile": "q4-batched",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 3,
+          "profile": "q4-batched",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-serial",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-serial",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-serial",
+          "rate_rps": 1.0
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-batched",
+          "rate_rps": 2.0
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-batched",
+          "rate_rps": 0.5
+        },
+        {
+          "repeat": 3,
+          "profile": "f16-batched",
+          "rate_rps": 1.0
+        }
+      ],
+      "window_s": 8,
+      "max_inflight": 4,
+      "arrivals_per_rate": {
+        "0.5": 4,
+        "1.0": 8,
+        "2.0": 16
+      },
+      "scheduled_arrivals": 252,
+      "warmups_per_case": 4,
+      "total_warmup_requests": 108,
+      "max_tokens": 64,
+      "ignore_eos": true,
+      "cache_prompt": false,
+      "temperature": 0,
+      "seed": 42,
+      "power_policy": "record_observations; AC recommended, battery allowed",
+      "downloads": false,
+      "builds": false,
+      "vm_start": false,
+      "scope": "Native Apple Metal offered-load measurements; separate from the closed-loop study. No CUDA, AWQ or GPU Kubernetes claim.",
+      "workload_sha256": "2de55699312824a34d1242aa974fb0f759f891e54192f525e5a315eea4eb72d3",
+      "config_sha256": "8bc078fc650114068fa489772850bf80eaa387f0bcdd0a44a8e0b2b6971bd2c3",
+      "prompts_by_rate": {
+        "0.5": [
+          {
+            "request_id": 0,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: bdd640fb06671ad1<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 1,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: 392456de3eb13b90<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 2,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: 1a3d1fa7bc8960a9<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 3,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 6c031199972a8469<|im_end|>\n<|im_start|>assistant\n"
+          }
+        ],
+        "1.0": [
+          {
+            "request_id": 0,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: bdd640fb06671ad1<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 1,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: 392456de3eb13b90<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 2,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: 1a3d1fa7bc8960a9<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 3,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 6c031199972a8469<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 4,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 17fc695a07a0ca6e<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 5,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: 815ef6d13b8faa18<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 6,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 32e706298fadc1a6<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 7,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nGive three practical reasons to measure software performance repeatedly.\nRequest tag: 72ff5d2a386ecbe0<|im_end|>\n<|im_start|>assistant\n"
+          }
+        ],
+        "2.0": [
+          {
+            "request_id": 0,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: bdd640fb06671ad1<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 1,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: 392456de3eb13b90<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 2,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: 1a3d1fa7bc8960a9<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 3,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 6c031199972a8469<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 4,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 17fc695a07a0ca6e<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 5,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: 815ef6d13b8faa18<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 6,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: 32e706298fadc1a6<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 7,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nGive three practical reasons to measure software performance repeatedly.\nRequest tag: 72ff5d2a386ecbe0<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 8,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: de8a774bcf36d58b<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 9,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain why the Moon has phases in three short sentences.\nRequest tag: ce4a2bbdc241330b<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 10,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: 6c307511b2b9437a<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 11,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: 27cd813047229389<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 12,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nDescribe how a queue helps an inference server handle requests.\nRequest tag: c37459eef50bea63<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 13,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: 17be31111a2a73ed<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 14,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nGive three practical reasons to measure software performance repeatedly.\nRequest tag: 5be6128e18c26797<|im_end|>\n<|im_start|>assistant\n"
+          },
+          {
+            "request_id": 15,
+            "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nExplain the difference between latency and throughput with an example.\nRequest tag: 43b7a3a69a8dca03<|im_end|>\n<|im_start|>assistant\n"
+          }
+        ]
+      }
+    },
+    "host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t74%; discharging; 7:37 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t79%; discharging; 9:27 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "prepared.json": {
+      "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+      "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+      "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+      "runtime_version": "version: 1.1.1-dev (build 1, commit 1579b02)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64",
+      "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+      "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "model_revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "quantization": {
+        "parent_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+        "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "quantization": "Q4_K_M",
+        "argv": [
+          "<CACHE>/build/bin/llama-quantize",
+          "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+          "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.part.gguf",
+          "Q4_K_M",
+          "4"
+        ],
+        "sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f"
+      }
+    },
+    "progress.json": [
+      {
+        "repeat": 1,
+        "profile": "f16-serial",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.0175908750097733,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 64.56175050334423,
+            "p50": 64.45291750424076,
+            "p95": 66.87453315316816,
+            "p99": 67.14177303147153
+          },
+          "arrival_e2e_ms": {
+            "mean": 2002.4051777545537,
+            "p50": 2000.0114175054478,
+            "p95": 2011.2860983070277,
+            "p99": 2012.5752532681508
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.017590875009773,
+          "requests_per_second": 0.49890298249910686,
+          "output_tokens_per_second": 31.92979087994284,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.31866674716002,
+            "p50": 62.363229000766296,
+            "p95": 62.48462938965531,
+            "p99": 62.50065946864197
+          },
+          "e2e_ms": {
+            "mean": 2000.1620939983695,
+            "p50": 1998.673145993962,
+            "p95": 2006.9612857027096,
+            "p99": 2007.8402907439158
+          },
+          "tpot_ms": {
+            "mean": 30.75941948017793,
+            "p50": 30.736492722228704,
+            "p95": 30.86619309693878,
+            "p99": 30.880400003608507
+          },
+          "chunk_gap_ms": {
+            "mean": 30.75823181348997,
+            "p50": 30.649208507384174,
+            "p95": 31.4285246990039,
+            "p99": 32.02781000349205
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.49890298249910686
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-f16-serial-rps0.5/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-serial",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 7,
+          "successful": 7,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 1,
+          "window_s": 8.0,
+          "drain_s": 6.162424125010148,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 0.875,
+          "arrival_ttft_ms": {
+            "mean": 3010.218660864796,
+            "p50": 3178.841083019506,
+            "p95": 5199.01804580586,
+            "p99": 5199.865275565535
+          },
+          "arrival_e2e_ms": {
+            "mean": 4969.875017860822,
+            "p50": 5128.153624013066,
+            "p95": 7146.398908201081,
+            "p99": 7149.237248040445
+          }
+        },
+        "admitted_summary": {
+          "attempted": 7,
+          "successful": 7,
+          "failed": 0,
+          "duration_s": 14.162424125010148,
+          "requests_per_second": 0.4942656665420959,
+          "output_tokens_per_second": 31.63300265869414,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 3006.3703275747166,
+            "p50": 3173.7797500099987,
+            "p95": 5193.942762601364,
+            "p99": 5194.806152520177
+          },
+          "e2e_ms": {
+            "mean": 4966.026684570742,
+            "p50": 5123.092291003559,
+            "p95": 7141.323624996585,
+            "p99": 7144.178124995087
+          },
+          "tpot_ms": {
+            "mean": 31.105656460254366,
+            "p50": 30.92218715871226,
+            "p95": 31.93038479198188,
+            "p99": 32.26640923769631
+          },
+          "chunk_gap_ms": {
+            "mean": 31.103848167729424,
+            "p50": 30.77524999389425,
+            "p95": 32.178459005081095,
+            "p99": 37.48540840169882
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.07060938093458513
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-f16-serial-rps1/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-serial",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 7,
+          "successful": 7,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 9,
+          "window_s": 8.0,
+          "drain_s": 6.096442291003768,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 0.875,
+          "arrival_ttft_ms": {
+            "mean": 3798.537035572476,
+            "p50": 4574.910250012181,
+            "p95": 5948.770920498646,
+            "p99": 6056.354250499862
+          },
+          "arrival_e2e_ms": {
+            "mean": 5748.205493711534,
+            "p50": 6522.426125011407,
+            "p95": 7895.650732894137,
+            "p99": 8002.511612974049
+          }
+        },
+        "admitted_summary": {
+          "attempted": 7,
+          "successful": 7,
+          "failed": 0,
+          "duration_s": 14.096442291003768,
+          "requests_per_second": 0.4965791974665367,
+          "output_tokens_per_second": 31.78106863785835,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 3794.6570835733187,
+            "p50": 4569.849667008384,
+            "p95": 5943.71267509996,
+            "p99": 6051.311235019239
+          },
+          "e2e_ms": {
+            "mean": 5744.325541712377,
+            "p50": 6517.36554200761,
+            "p95": 7890.592487495451,
+            "p99": 7997.4685974934255
+          },
+          "tpot_ms": {
+            "mean": 30.947118383159655,
+            "p50": 30.888519841172393,
+            "p95": 31.238924531683708,
+            "p99": 31.34268119833284
+          },
+          "chunk_gap_ms": {
+            "mean": 30.945534104269626,
+            "p50": 30.809125004452653,
+            "p95": 31.40529099619016,
+            "p99": 32.39304959715811
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.0709398853523624
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-f16-serial-rps2/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-batched",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.0677240829973016,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 86.80950000780285,
+            "p50": 90.32672901230399,
+            "p95": 102.38541690487182,
+            "p99": 103.44631698419107
+          },
+          "arrival_e2e_ms": {
+            "mean": 2054.441333257273,
+            "p50": 2044.9194375105435,
+            "p95": 2096.581433049141,
+            "p99": 2102.213853008434
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.067724082997302,
+          "requests_per_second": 0.4958027764521577,
+          "output_tokens_per_second": 31.731377692938093,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 84.19195850365213,
+            "p50": 85.2284375068848,
+            "p95": 101.45657315006247,
+            "p99": 103.09954822965665
+          },
+          "e2e_ms": {
+            "mean": 2051.8237917531224,
+            "p50": 2042.2464585062698,
+            "p95": 2092.257151792728,
+            "p99": 2097.307496751746
+          },
+          "tpot_ms": {
+            "mean": 31.23225132142016,
+            "p50": 31.06670700799441,
+            "p95": 31.772274404624664,
+            "p99": 31.862407261732088
+          },
+          "chunk_gap_ms": {
+            "mean": 31.230967757899577,
+            "p50": 30.884854000760242,
+            "p95": 31.504660042992327,
+            "p99": 33.10107942394097
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.4958027764521577
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-f16-batched-rps0.5/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-batched",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 8,
+          "successful": 8,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 1.7224478749994887,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 1.0,
+          "arrival_ttft_ms": {
+            "mean": 127.64397362298041,
+            "p50": 121.08204149990343,
+            "p95": 184.9880936453701,
+            "p99": 186.92528512823628
+          },
+          "arrival_e2e_ms": {
+            "mean": 2675.491312120357,
+            "p50": 2704.247541492805,
+            "p95": 3131.904661947192,
+            "p99": 3148.9996651887486
+          }
+        },
+        "admitted_summary": {
+          "attempted": 8,
+          "successful": 8,
+          "failed": 0,
+          "duration_s": 9.722447874999489,
+          "requests_per_second": 0.8228380447861666,
+          "output_tokens_per_second": 52.661634866314664,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 124.43168237405189,
+            "p50": 117.63237549894257,
+            "p95": 182.96067489791312,
+            "p99": 186.22650138058816
+          },
+          "e2e_ms": {
+            "mean": 2672.2790208714287,
+            "p50": 2699.123124992184,
+            "p95": 3129.7184709488647,
+            "p99": 3147.1519941888982
+          },
+          "tpot_ms": {
+            "mean": 40.442021245990105,
+            "p50": 40.67687433324329,
+            "p95": 47.73149513572525,
+            "p99": 48.02299161128873
+          },
+          "chunk_gap_ms": {
+            "mean": 40.44081596822209,
+            "p50": 33.61137449974194,
+            "p95": 64.9800652085105,
+            "p99": 94.3770452287572
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 8,
+            "goodput_requests_per_second": 0.8228380447861666
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-f16-batched-rps1/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "f16-batched",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 12,
+          "successful": 12,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 4,
+          "window_s": 8.0,
+          "drain_s": 2.71693958400283,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 1.5,
+          "arrival_ttft_ms": {
+            "mean": 133.80088916164823,
+            "p50": 122.0878964959411,
+            "p95": 192.84409098981996,
+            "p99": 193.44865098959417
+          },
+          "arrival_e2e_ms": {
+            "mean": 2826.5835315784593,
+            "p50": 2826.074458491348,
+            "p95": 3248.934256943903,
+            "p99": 3292.411884988105
+          }
+        },
+        "admitted_summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 10.71693958400283,
+          "requests_per_second": 1.1197226508500984,
+          "output_tokens_per_second": 71.6622496544063,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 130.0752951647155,
+            "p50": 117.54712549736723,
+            "p95": 187.78887224616483,
+            "p99": 188.39590724557638
+          },
+          "e2e_ms": {
+            "mean": 2822.8579375815266,
+            "p50": 2820.9571249972214,
+            "p95": 3243.8304400980996,
+            "p99": 3287.304621620133
+          },
+          "tpot_ms": {
+            "mean": 42.742581625663675,
+            "p50": 42.95714781746649,
+            "p95": 49.62525254683449,
+            "p99": 50.30028965863509
+          },
+          "chunk_gap_ms": {
+            "mean": 42.74138861644022,
+            "p50": 33.747146000678185,
+            "p95": 66.6911147418432,
+            "p99": 124.32449389671092
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.1197226508500984
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-f16-batched-rps2/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "q4-batched",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.005225375003647059,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 76.09388575292542,
+            "p50": 79.78245850972598,
+            "p95": 80.762798251817,
+            "p99": 80.86229325155728
+          },
+          "arrival_e2e_ms": {
+            "mean": 830.1271147502121,
+            "p50": 834.2605420039035,
+            "p95": 848.9235813030973,
+            "p99": 850.8165162638761
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.005225375003647,
+          "requests_per_second": 0.4996736272397799,
+          "output_tokens_per_second": 31.979112143345915,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 72.72635424669716,
+            "p50": 75.33058350236388,
+            "p95": 76.25679379270878,
+            "p99": 76.35155875177588
+          },
+          "e2e_ms": {
+            "mean": 826.7595832439838,
+            "p50": 829.3941044976236,
+            "p95": 844.997964342474,
+            "p99": 847.0851592620602
+          },
+          "tpot_ms": {
+            "mean": 11.968781412655343,
+            "p50": 11.969262238019997,
+            "p95": 12.202240802377224,
+            "p99": 12.233866674766416
+          },
+          "chunk_gap_ms": {
+            "mean": 11.967731976227018,
+            "p50": 11.689042003126815,
+            "p95": 13.211121206404641,
+            "p99": 14.605757492681738
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.4996736272397799
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-q4-batched-rps0.5/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "q4-batched",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 8,
+          "successful": 8,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.003366332995938137,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 1.0,
+          "arrival_ttft_ms": {
+            "mean": 77.57477075028874,
+            "p50": 79.59464550367557,
+            "p95": 80.10436875265441,
+            "p99": 80.1079737515829
+          },
+          "arrival_e2e_ms": {
+            "mean": 833.2033071237674,
+            "p50": 834.9269790051039,
+            "p95": 849.9690579912567,
+            "p99": 855.9712779910478
+          }
+        },
+        "admitted_summary": {
+          "attempted": 8,
+          "successful": 8,
+          "failed": 0,
+          "duration_s": 8.003366332995938,
+          "requests_per_second": 0.9995793853666226,
+          "output_tokens_per_second": 63.97308066346385,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 73.72439075152215,
+            "p50": 74.77210450451821,
+            "p95": 76.64850404689787,
+            "p99": 76.78680080774939
+          },
+          "e2e_ms": {
+            "mean": 829.3529271250009,
+            "p50": 829.7739795016241,
+            "p95": 844.6473749965662,
+            "p99": 850.6470749975415
+          },
+          "tpot_ms": {
+            "mean": 11.99410375195998,
+            "p50": 11.982015214305157,
+            "p95": 12.233830845960055,
+            "p99": 12.33477992157633
+          },
+          "chunk_gap_ms": {
+            "mean": 11.992783482128289,
+            "p50": 11.721791997842956,
+            "p95": 12.949901854881318,
+            "p99": 15.937911992077717
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 8,
+            "goodput_requests_per_second": 0.9995793853666226
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-q4-batched-rps1/raw.json"
+      },
+      {
+        "repeat": 1,
+        "profile": "q4-batched",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 16,
+          "successful": 16,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.46982145799847785,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 2.0,
+          "arrival_ttft_ms": {
+            "mean": 91.03561725623877,
+            "p50": 88.04400001099566,
+            "p95": 112.84617726414581,
+            "p99": 113.40090185767622
+          },
+          "arrival_e2e_ms": {
+            "mean": 1287.4711588783612,
+            "p50": 1321.2558540108148,
+            "p95": 1480.1646457526658,
+            "p99": 1485.4621963553654
+          }
+        },
+        "admitted_summary": {
+          "attempted": 16,
+          "successful": 16,
+          "failed": 0,
+          "duration_s": 8.469821457998478,
+          "requests_per_second": 1.8890598909721286,
+          "output_tokens_per_second": 120.89983302221623,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 87.03339843941649,
+            "p50": 83.96966650616378,
+            "p95": 110.87306250556139,
+            "p99": 112.84781250724336
+          },
+          "e2e_ms": {
+            "mean": 1283.468940061539,
+            "p50": 1317.6275205041748,
+            "p95": 1475.0705417500285,
+            "p99": 1480.369841952779
+          },
+          "tpot_ms": {
+            "mean": 18.991040343208294,
+            "p50": 19.660397484138173,
+            "p95": 22.112492559475836,
+            "p99": 22.189046130912924
+          },
+          "chunk_gap_ms": {
+            "mean": 18.989828374013463,
+            "p50": 15.953791997162625,
+            "p95": 27.24784779420588,
+            "p99": 79.10933063074481
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 16,
+            "goodput_requests_per_second": 1.8890598909721286
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r1-q4-batched-rps2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-batched",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 8,
+          "successful": 8,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 1.6821024590026354,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 1.0,
+          "arrival_ttft_ms": {
+            "mean": 128.3900887501659,
+            "p50": 120.87089600390755,
+            "p95": 183.17426754802,
+            "p99": 188.0226543097524
+          },
+          "arrival_e2e_ms": {
+            "mean": 2659.16204199857,
+            "p50": 2700.5990839970764,
+            "p95": 3111.557787851052,
+            "p99": 3131.3825575720693
+          }
+        },
+        "admitted_summary": {
+          "attempted": 8,
+          "successful": 8,
+          "failed": 0,
+          "duration_s": 9.682102459002635,
+          "requests_per_second": 0.8262668189966758,
+          "output_tokens_per_second": 52.88107641578725,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 125.29546862788266,
+            "p50": 119.02574950363487,
+            "p95": 179.0251608566905,
+            "p99": 183.10369937869837
+          },
+          "e2e_ms": {
+            "mean": 2656.067421876287,
+            "p50": 2697.4926045004395,
+            "p95": 3107.9626271981397,
+            "p99": 3126.584225439292
+          },
+          "tpot_ms": {
+            "mean": 40.17098338489531,
+            "p50": 40.46599074596695,
+            "p95": 47.471448581696706,
+            "p99": 47.78655320837205
+          },
+          "chunk_gap_ms": {
+            "mean": 40.16991567654519,
+            "p50": 33.26972899958491,
+            "p95": 64.29784999636468,
+            "p99": 94.18674823493349
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 8,
+            "goodput_requests_per_second": 0.8262668189966758
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-f16-batched-rps1/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-batched",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 12,
+          "successful": 12,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 4,
+          "window_s": 8.0,
+          "drain_s": 2.6946634579944657,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 1.5,
+          "arrival_ttft_ms": {
+            "mean": 124.63309324205814,
+            "p50": 120.09193699486786,
+            "p95": 190.24430189165287,
+            "p99": 194.57216037553735
+          },
+          "arrival_e2e_ms": {
+            "mean": 2800.9120237426637,
+            "p50": 2800.0297074977425,
+            "p95": 3233.4244494450104,
+            "p99": 3277.5216898742656
+          }
+        },
+        "admitted_summary": {
+          "attempted": 12,
+          "successful": 12,
+          "failed": 0,
+          "duration_s": 10.694663457994466,
+          "requests_per_second": 1.1220549433025655,
+          "output_tokens_per_second": 71.81151637136419,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 120.56768383263261,
+            "p50": 114.97133300144924,
+            "p95": 185.19656250136904,
+            "p99": 189.57621250418015
+          },
+          "e2e_ms": {
+            "mean": 2796.8466143332384,
+            "p50": 2794.927145499969,
+            "p95": 3229.4790413019655,
+            "p99": 3274.7048082533
+          },
+          "tpot_ms": {
+            "mean": 42.48061794445406,
+            "p50": 42.83419973817506,
+            "p95": 49.29772777782452,
+            "p99": 49.96345825389163
+          },
+          "chunk_gap_ms": {
+            "mean": 42.479571981506304,
+            "p50": 33.58504149946384,
+            "p95": 65.28694750886643,
+            "p99": 124.48853125679307
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 12,
+            "goodput_requests_per_second": 1.1220549433025655
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-f16-batched-rps2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-batched",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.0005912920023547485,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 65.26486499933526,
+            "p50": 65.70804250077344,
+            "p95": 67.79727329630987,
+            "p99": 67.81118825616431
+          },
+          "arrival_e2e_ms": {
+            "mean": 1992.609469249146,
+            "p50": 1992.8033340038382,
+            "p95": 1994.8197089877794,
+            "p99": 1994.8980089867837
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.000591292002355,
+          "requests_per_second": 0.4999630469811059,
+          "output_tokens_per_second": 31.997635006790777,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.38526049855864,
+            "p50": 62.52127100015059,
+            "p95": 62.700966941338265,
+            "p99": 62.71532698025112
+          },
+          "e2e_ms": {
+            "mean": 1989.7298647483694,
+            "p50": 1989.8413124974468,
+            "p95": 1990.037050009414,
+            "p99": 1990.0614100098028
+          },
+          "tpot_ms": {
+            "mean": 30.592771496028746,
+            "p50": 30.593992722205016,
+            "p95": 30.603425565930102,
+            "p99": 30.604303106871185
+          },
+          "chunk_gap_ms": {
+            "mean": 30.59176074199809,
+            "p50": 30.55350000067847,
+            "p95": 30.8430166929611,
+            "p99": 31.22354191917111
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.4999630469811059
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-f16-batched-rps0.5/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "q4-batched",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 8,
+          "successful": 8,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.004046625006594695,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 1.0,
+          "arrival_ttft_ms": {
+            "mean": 80.5517916323879,
+            "p50": 82.66750001348555,
+            "p95": 83.16595430369489,
+            "p99": 83.17395726335235
+          },
+          "arrival_e2e_ms": {
+            "mean": 829.8012500072218,
+            "p50": 833.9813130151015,
+            "p95": 838.8080500051728,
+            "p99": 840.4445100060548
+          }
+        },
+        "admitted_summary": {
+          "attempted": 8,
+          "successful": 8,
+          "failed": 0,
+          "duration_s": 8.004046625006595,
+          "requests_per_second": 0.9994944276069118,
+          "output_tokens_per_second": 63.96764336684235,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 75.8884998758731,
+            "p50": 77.35785400291206,
+            "p95": 77.85478299338138,
+            "p99": 77.85562299162848
+          },
+          "e2e_ms": {
+            "mean": 825.137958250707,
+            "p50": 828.671667004528,
+            "p95": 833.4828352963086,
+            "p99": 835.1233670546208
+          },
+          "tpot_ms": {
+            "mean": 11.892848545632283,
+            "p50": 11.925616079390728,
+            "p95": 11.999104634927038,
+            "p99": 12.021124634960119
+          },
+          "chunk_gap_ms": {
+            "mean": 11.891524968242654,
+            "p50": 11.620166500506457,
+            "p95": 12.83041074711946,
+            "p99": 15.791154464532157
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 8,
+            "goodput_requests_per_second": 0.9994944276069118
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-q4-batched-rps1/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "q4-batched",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 16,
+          "successful": 16,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.6927033749961993,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 2.0,
+          "arrival_ttft_ms": {
+            "mean": 99.07390350053902,
+            "p50": 101.89987500052666,
+            "p95": 113.36598999332637,
+            "p99": 115.43096438981593
+          },
+          "arrival_e2e_ms": {
+            "mean": 1437.6837135014284,
+            "p50": 1419.0336454994394,
+            "p95": 1705.5853439960629,
+            "p99": 1759.7660688101314
+          }
+        },
+        "admitted_summary": {
+          "attempted": 16,
+          "successful": 16,
+          "failed": 0,
+          "duration_s": 8.6927033749962,
+          "requests_per_second": 1.8406241775168126,
+          "output_tokens_per_second": 117.79994736107601,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 95.69040343740198,
+            "p50": 98.69937499752268,
+            "p95": 110.17323899432085,
+            "p99": 110.7080141955521
+          },
+          "e2e_ms": {
+            "mean": 1434.3002134382914,
+            "p50": 1414.1897494992008,
+            "p95": 1702.6169479977398,
+            "p99": 1756.663623208442
+          },
+          "tpot_ms": {
+            "mean": 21.24777476191888,
+            "p50": 20.82573974609933,
+            "p95": 25.646483805411705,
+            "p99": 26.602679834156465
+          },
+          "chunk_gap_ms": {
+            "mean": 21.246574777785373,
+            "p50": 16.122812499816064,
+            "p95": 27.32151030722889,
+            "p99": 89.33158642801573
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 16,
+            "goodput_requests_per_second": 1.8406241775168126
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-q4-batched-rps2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "q4-batched",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.003908166996552609,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 76.76303125117556,
+            "p50": 81.13583350495901,
+            "p95": 81.28846244871966,
+            "p99": 81.30609248808469
+          },
+          "arrival_e2e_ms": {
+            "mean": 822.3884062499565,
+            "p50": 829.4267085002502,
+            "p95": 832.1295813046163,
+            "p99": 832.3281162645435
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.003908166996553,
+          "requests_per_second": 0.49975585883077295,
+          "output_tokens_per_second": 31.98437496516947,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 72.94641650150879,
+            "p50": 75.90589600295061,
+            "p95": 76.46437859875732,
+            "p99": 76.52910851829802
+          },
+          "e2e_ms": {
+            "mean": 818.5717915002897,
+            "p50": 824.1233125008876,
+            "p95": 827.4087080499157,
+            "p99": 827.689308009576
+          },
+          "tpot_ms": {
+            "mean": 11.835323412679061,
+            "p50": 11.876466928538681,
+            "p95": 11.920227351601214,
+            "p99": 11.92327298779717
+          },
+          "chunk_gap_ms": {
+            "mean": 11.834131948345448,
+            "p50": 11.63474999339087,
+            "p95": 12.580816300032893,
+            "p99": 14.336046416865447
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.49975585883077295
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-q4-batched-rps0.5/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-serial",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 7,
+          "successful": 7,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 1,
+          "window_s": 8.0,
+          "drain_s": 6.025907000002917,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 0.875,
+          "arrival_ttft_ms": {
+            "mean": 2939.312095290266,
+            "p50": 3087.8868750151014,
+            "p95": 5084.990600107994,
+            "p99": 5085.438820029667
+          },
+          "arrival_e2e_ms": {
+            "mean": 4879.337470290401,
+            "p50": 5028.627583014895,
+            "p95": 7019.921078909829,
+            "p99": 7022.161348591035
+          }
+        },
+        "admitted_summary": {
+          "attempted": 7,
+          "successful": 7,
+          "failed": 0,
+          "duration_s": 14.025907000002917,
+          "requests_per_second": 0.4990764590124934,
+          "output_tokens_per_second": 31.94089337679958,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 2935.278131000814,
+            "p50": 3082.7649170096265,
+            "p95": 5080.855575004534,
+            "p99": 5080.92241500708
+          },
+          "e2e_ms": {
+            "mean": 4875.303506000949,
+            "p50": 5023.50562500942,
+            "p95": 7015.786053806369,
+            "p99": 7017.644943568448
+          },
+          "tpot_ms": {
+            "mean": 30.79405357143071,
+            "p50": 30.748738746051604,
+            "p95": 30.998076388930222,
+            "p99": 31.027493055628995
+          },
+          "chunk_gap_ms": {
+            "mean": 30.79216581855213,
+            "p50": 30.60795899364166,
+            "p95": 31.66770799725782,
+            "p99": 34.587057997123374
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.07129663700178478
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-f16-serial-rps1/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-serial",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 7,
+          "successful": 7,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 9,
+          "window_s": 8.0,
+          "drain_s": 6.086359959008405,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 0.875,
+          "arrival_ttft_ms": {
+            "mean": 3929.1270778568496,
+            "p50": 4534.306708999793,
+            "p95": 6143.517308903392,
+            "p99": 6144.372228982393
+          },
+          "arrival_e2e_ms": {
+            "mean": 5878.628917001021,
+            "p50": 6466.235792002408,
+            "p95": 8081.762508796237,
+            "p99": 8083.074368958769
+          }
+        },
+        "admitted_summary": {
+          "attempted": 7,
+          "successful": 7,
+          "failed": 0,
+          "duration_s": 14.086359959008405,
+          "requests_per_second": 0.4969346247270511,
+          "output_tokens_per_second": 31.80381598253127,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 3926.1125119997555,
+            "p50": 4531.472709000809,
+            "p95": 6139.562287500303,
+            "p99": 6139.583857500402
+          },
+          "e2e_ms": {
+            "mean": 5875.614351143928,
+            "p50": 6463.401792003424,
+            "p95": 8079.227129393257,
+            "p99": 8081.419659473468
+          },
+          "tpot_ms": {
+            "mean": 30.94447363720908,
+            "p50": 30.665541000041507,
+            "p95": 32.03659477296733,
+            "p99": 32.449802548226366
+          },
+          "chunk_gap_ms": {
+            "mean": 30.942951437647352,
+            "p50": 30.58812499511987,
+            "p95": 32.224583002971485,
+            "p99": 37.73090019531083
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.07099066067529301
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-f16-serial-rps2/raw.json"
+      },
+      {
+        "repeat": 2,
+        "profile": "f16-serial",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.005072874992038123,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 66.26932300059707,
+            "p50": 67.05985450389562,
+            "p95": 68.49939110325067,
+            "p99": 68.65451102305087
+          },
+          "arrival_e2e_ms": {
+            "mean": 1998.254718750104,
+            "p50": 1998.6726454953896,
+            "p95": 2002.1617669037369,
+            "p99": 2002.5048869849707
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.005072874992038,
+          "requests_per_second": 0.4996831462329415,
+          "output_tokens_per_second": 31.979721358908257,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.7034272547462,
+            "p50": 62.51508350396762,
+            "p95": 63.46678940972197,
+            "p99": 63.57012429027236
+          },
+          "e2e_ms": {
+            "mean": 1994.6888230042532,
+            "p50": 1996.0596875025658,
+            "p95": 1997.5294687545102,
+            "p99": 1997.5356937547622
+          },
+          "tpot_ms": {
+            "mean": 30.666434853166777,
+            "p50": 30.68434987295722,
+            "p95": 30.719455911169042,
+            "p99": 30.719759956890133
+          },
+          "chunk_gap_ms": {
+            "mean": 30.665449567413095,
+            "p50": 30.565562497940846,
+            "p95": 31.12237049790565,
+            "p99": 32.64430749506574
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.4996831462329415
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r2-f16-serial-rps0.5/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "q4-batched",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 16,
+          "successful": 16,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.7931457919912646,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 2.0,
+          "arrival_ttft_ms": {
+            "mean": 95.77616668411792,
+            "p50": 95.64660399337299,
+            "p95": 113.01097924661008,
+            "p99": 114.372629448917
+          },
+          "arrival_e2e_ms": {
+            "mean": 1452.555497371577,
+            "p50": 1402.9297289962415,
+            "p95": 1769.2774579954857,
+            "p99": 1772.296458803612
+          }
+        },
+        "admitted_summary": {
+          "attempted": 16,
+          "successful": 16,
+          "failed": 0,
+          "duration_s": 8.793145791991265,
+          "requests_per_second": 1.819599080749086,
+          "output_tokens_per_second": 116.45434116794151,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 92.03059637366096,
+            "p50": 92.97331199923065,
+            "p95": 107.94740624623955,
+            "p99": 109.29268124818918
+          },
+          "e2e_ms": {
+            "mean": 1448.80992706112,
+            "p50": 1397.8328329976648,
+            "p95": 1767.291166503128,
+            "p99": 1767.8229669058055
+          },
+          "tpot_ms": {
+            "mean": 21.536179852181892,
+            "p50": 20.526941793615975,
+            "p95": 26.640391869203462,
+            "p99": 26.727925992957946
+          },
+          "chunk_gap_ms": {
+            "mean": 21.534985119066572,
+            "p50": 16.260896001767833,
+            "p95": 27.53875000489643,
+            "p99": 89.05702125150128
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 16,
+            "goodput_requests_per_second": 1.819599080749086
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-q4-batched-rps2/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "q4-batched",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.002630041999509558,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 75.75445874681463,
+            "p50": 79.44416699319845,
+            "p95": 80.21240454909275,
+            "p99": 80.2889145106019
+          },
+          "arrival_e2e_ms": {
+            "mean": 827.435916999093,
+            "p50": 827.8571459959494,
+            "p95": 839.2108625026594,
+            "p99": 840.735672502633
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.00263004199951,
+          "requests_per_second": 0.4998356763972777,
+          "output_tokens_per_second": 31.989483289425774,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 73.03144824982155,
+            "p50": 74.74100049876142,
+            "p95": 78.28932510092272,
+            "p99": 78.75266502072918
+          },
+          "e2e_ms": {
+            "mean": 824.7129065020999,
+            "p50": 822.6088960000197,
+            "p95": 838.1187875551404,
+            "p99": 840.2377575152786
+          },
+          "tpot_ms": {
+            "mean": 11.931451718290134,
+            "p50": 11.882485119078034,
+            "p95": 12.06313978260686,
+            "p99": 12.087535893088134
+          },
+          "chunk_gap_ms": {
+            "mean": 11.930232805579656,
+            "p50": 11.657021001155954,
+            "p95": 12.937408308062004,
+            "p99": 15.157043339131633
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.4998356763972777
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-q4-batched-rps0.5/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "q4-batched",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 8,
+          "successful": 8,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.0032829580013640225,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 1.0,
+          "arrival_ttft_ms": {
+            "mean": 74.3697811376478,
+            "p50": 74.77177050895989,
+            "p95": 79.87612107317545,
+            "p99": 81.74215783321415
+          },
+          "arrival_e2e_ms": {
+            "mean": 821.2790156376286,
+            "p50": 822.4312295133132,
+            "p95": 830.6851772140362,
+            "p99": 831.596635452297
+          }
+        },
+        "admitted_summary": {
+          "attempted": 8,
+          "successful": 8,
+          "failed": 0,
+          "duration_s": 8.003282958001364,
+          "requests_per_second": 0.999589798584082,
+          "output_tokens_per_second": 63.97374710938125,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 71.54371350407018,
+            "p50": 71.89641650620615,
+            "p95": 75.78886886112741,
+            "p99": 76.71740738020162
+          },
+          "e2e_ms": {
+            "mean": 818.452948004051,
+            "p50": 820.0471455056686,
+            "p95": 825.8402334518905,
+            "p99": 826.420346689265
+          },
+          "tpot_ms": {
+            "mean": 11.85570213492033,
+            "p50": 11.863931880927542,
+            "p95": 11.950744743669583,
+            "p99": 11.955825672540369
+          },
+          "chunk_gap_ms": {
+            "mean": 11.854452384882496,
+            "p50": 11.654041496512946,
+            "p95": 12.437278548168251,
+            "p99": 15.419993235555017
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 8,
+            "goodput_requests_per_second": 0.999589798584082
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-q4-batched-rps1/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-serial",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 7,
+          "successful": 7,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 9,
+          "window_s": 8.0,
+          "drain_s": 6.53056004201062,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 0.875,
+          "arrival_ttft_ms": {
+            "mean": 4092.2516844335146,
+            "p50": 5032.025334003265,
+            "p95": 6432.861749791482,
+            "p99": 6547.380349950108
+          },
+          "arrival_e2e_ms": {
+            "mean": 6105.397077150493,
+            "p50": 7014.121209009318,
+            "p95": 8374.920970395033,
+            "p99": 8490.57116047159
+          }
+        },
+        "admitted_summary": {
+          "attempted": 7,
+          "successful": 7,
+          "failed": 0,
+          "duration_s": 14.53056004201062,
+          "requests_per_second": 0.4817433037516562,
+          "output_tokens_per_second": 30.831571440105996,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 4087.0488212863816,
+            "p50": 5029.141709004762,
+            "p95": 6422.781095489336,
+            "p99": 6537.291185487702
+          },
+          "e2e_ms": {
+            "mean": 6100.19421400336,
+            "p50": 7011.237584010814,
+            "p95": 8365.635228491738,
+            "p99": 8480.640978488955
+          },
+          "tpot_ms": {
+            "mean": 31.954688773285376,
+            "p50": 31.047876984100892,
+            "p95": 34.89729668737189,
+            "p99": 35.38108525501143
+          },
+          "chunk_gap_ms": {
+            "mean": 31.952934526111623,
+            "p50": 30.826917005470023,
+            "p95": 37.16879199782852,
+            "p99": 38.1612416007556
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.0688204719645223
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-f16-serial-rps2/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-serial",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.016061957998317666,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 67.7575000008801,
+            "p50": 66.55802049499471,
+            "p95": 74.5649089491053,
+            "p99": 75.49954898961005
+          },
+          "arrival_e2e_ms": {
+            "mean": 2006.3298857494374,
+            "p50": 2004.81764649885,
+            "p95": 2013.4958732574887,
+            "p99": 2014.4038082576299
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.016061957998318,
+          "requests_per_second": 0.498998139106055,
+          "output_tokens_per_second": 31.93588090278752,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 65.50820825214032,
+            "p50": 65.04414549999638,
+            "p95": 69.47141694909078,
+            "p99": 69.76381698870682
+          },
+          "e2e_ms": {
+            "mean": 2004.0805940006976,
+            "p50": 2001.5973545014276,
+            "p95": 2012.6779670528776,
+            "p99": 2014.181727013638
+          },
+          "tpot_ms": {
+            "mean": 30.7709902499771,
+            "p50": 30.718317801536557,
+            "p95": 30.9518226911822,
+            "p99": 30.98338094450781
+          },
+          "chunk_gap_ms": {
+            "mean": 30.769697754005882,
+            "p50": 30.644437501905486,
+            "p95": 31.170229493727675,
+            "p99": 32.379046830610605
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.498998139106055
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-f16-serial-rps0.5/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-serial",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 7,
+          "successful": 7,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 1,
+          "window_s": 8.0,
+          "drain_s": 6.001538582990179,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 0.875,
+          "arrival_ttft_ms": {
+            "mean": 3055.7996784212132,
+            "p50": 3048.621166992234,
+            "p95": 5761.306270690693,
+            "p99": 6001.880720530462
+          },
+          "arrival_e2e_ms": {
+            "mean": 4993.695017704989,
+            "p50": 4994.8363339935895,
+            "p95": 7696.702266285138,
+            "p99": 7935.239286045253
+          }
+        },
+        "admitted_summary": {
+          "attempted": 7,
+          "successful": 7,
+          "failed": 0,
+          "duration_s": 14.001538582990179,
+          "requests_per_second": 0.4999450566457015,
+          "output_tokens_per_second": 31.996483625324895,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 3049.53183942832,
+            "p50": 3045.7204169942997,
+            "p95": 5751.203279498441,
+            "p99": 5991.790889498952
+          },
+          "e2e_ms": {
+            "mean": 4987.427178712096,
+            "p50": 4991.935583995655,
+            "p95": 7686.599275092885,
+            "p99": 7925.149455013743
+          },
+          "tpot_ms": {
+            "mean": 30.76024348069486,
+            "p50": 30.77503769831281,
+            "p95": 30.87664173811116,
+            "p99": 30.889171738115635
+          },
+          "chunk_gap_ms": {
+            "mean": 30.75859410204669,
+            "p50": 30.65762500045821,
+            "p95": 31.358334003016353,
+            "p99": 32.08796639810316
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 1,
+            "goodput_requests_per_second": 0.07142072237795735
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-f16-serial-rps1/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-batched",
+        "rate_rps": 2.0,
+        "arrival_summary": {
+          "scheduled": 16,
+          "admitted": 11,
+          "successful": 11,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 5,
+          "window_s": 8.0,
+          "drain_s": 1.854715417008265,
+          "offered_requests_per_second": 2.0,
+          "admitted_requests_per_second": 1.375,
+          "arrival_ttft_ms": {
+            "mean": 141.27770827458747,
+            "p50": 141.7866659903666,
+            "p95": 208.74277049733792,
+            "p99": 219.7028205060633
+          },
+          "arrival_e2e_ms": {
+            "mean": 2830.276586911747,
+            "p50": 2853.582916999585,
+            "p95": 3086.4031665041693,
+            "p99": 3131.260166906577
+          }
+        },
+        "admitted_summary": {
+          "attempted": 11,
+          "successful": 11,
+          "failed": 0,
+          "duration_s": 9.854715417008265,
+          "requests_per_second": 1.1162169108420004,
+          "output_tokens_per_second": 71.43788229388802,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 135.14131436055652,
+            "p50": 134.0631659986684,
+            "p95": 199.8419164956431,
+            "p99": 210.74704970087623
+          },
+          "e2e_ms": {
+            "mean": 2824.140192997716,
+            "p50": 2847.024499991676,
+            "p95": 3076.930437498959,
+            "p99": 3122.190021100687
+          },
+          "tpot_ms": {
+            "mean": 42.68252188312952,
+            "p50": 43.1254708888619,
+            "p95": 46.35993948405874,
+            "p99": 46.368124925287525
+          },
+          "chunk_gap_ms": {
+            "mean": 42.67862836796637,
+            "p50": 36.04891699797008,
+            "p95": 69.84514179057442,
+            "p99": 131.14980528713204
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 11,
+            "goodput_requests_per_second": 1.1162169108420004
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-f16-batched-rps2/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-batched",
+        "rate_rps": 0.5,
+        "arrival_summary": {
+          "scheduled": 4,
+          "admitted": 4,
+          "successful": 4,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 0.00205199999618344,
+          "offered_requests_per_second": 0.5,
+          "admitted_requests_per_second": 0.5,
+          "arrival_ttft_ms": {
+            "mean": 66.19331199544831,
+            "p50": 66.82810350321233,
+            "p95": 69.0796579416201,
+            "p99": 69.28469797960133
+          },
+          "arrival_e2e_ms": {
+            "mean": 2003.7280827491486,
+            "p50": 2004.1398949979339,
+            "p95": 2007.5586704013404,
+            "p99": 2007.9770004807506
+          }
+        },
+        "admitted_summary": {
+          "attempted": 4,
+          "successful": 4,
+          "failed": 0,
+          "duration_s": 8.002051999996183,
+          "requests_per_second": 0.4998717828879277,
+          "output_tokens_per_second": 31.991794104827374,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 62.62095824422431,
+            "p50": 62.226853995525744,
+            "p95": 64.17770614134497,
+            "p99": 64.38014122002642
+          },
+          "e2e_ms": {
+            "mean": 2000.1557289979246,
+            "p50": 2001.682020498265,
+            "p95": 2003.5508686945832,
+            "p99": 2003.6006737344724
+          },
+          "tpot_ms": {
+            "mean": 30.754520170693652,
+            "p50": 30.78587996031505,
+            "p95": 30.820410644486806,
+            "p99": 30.8231704845047
+          },
+          "chunk_gap_ms": {
+            "mean": 30.753289019880217,
+            "p50": 30.638249998446554,
+            "p95": 31.430068747431505,
+            "p99": 32.26700308485306
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 4,
+            "goodput_requests_per_second": 0.4998717828879277
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-f16-batched-rps0.5/raw.json"
+      },
+      {
+        "repeat": 3,
+        "profile": "f16-batched",
+        "rate_rps": 1.0,
+        "arrival_summary": {
+          "scheduled": 8,
+          "admitted": 8,
+          "successful": 8,
+          "failed": 0,
+          "scheduler_missed": 0,
+          "client_inflight_rejected": 0,
+          "window_s": 8.0,
+          "drain_s": 1.17203270799655,
+          "offered_requests_per_second": 1.0,
+          "admitted_requests_per_second": 1.0,
+          "arrival_ttft_ms": {
+            "mean": 129.68339037433907,
+            "p50": 135.94239499798277,
+            "p95": 161.81793300493155,
+            "p99": 168.83585300121922
+          },
+          "arrival_e2e_ms": {
+            "mean": 2648.1720777483133,
+            "p50": 2489.828124496853,
+            "p95": 3325.5469141484355,
+            "p99": 3334.0314156297245
+          }
+        },
+        "admitted_summary": {
+          "attempted": 8,
+          "successful": 8,
+          "failed": 0,
+          "duration_s": 9.17203270799655,
+          "requests_per_second": 0.8722166890034393,
+          "output_tokens_per_second": 55.821868096220115,
+          "error_rate": 0.0,
+          "ttft_ms": {
+            "mean": 122.55221362829616,
+            "p50": 126.33524999546353,
+            "p95": 155.5328228030703,
+            "p99": 164.18196456012083
+          },
+          "e2e_ms": {
+            "mean": 2641.0409010022704,
+            "p50": 2483.8697079976555,
+            "p95": 3317.321731254924,
+            "p99": 3324.3199462560005
+          },
+          "tpot_ms": {
+            "mean": 39.97601091069801,
+            "p50": 37.10459060317907,
+            "p95": 50.79136736265297,
+            "p99": 50.8029327359968
+          },
+          "chunk_gap_ms": {
+            "mean": 39.97476231742194,
+            "p50": 33.21627049444942,
+            "p95": 64.93063129819348,
+            "p99": 123.73451801453484
+          },
+          "slo": {
+            "ttft_ms": 500.0,
+            "e2e_ms": 5000.0,
+            "good_requests": 8,
+            "goodput_requests_per_second": 0.8722166890034393
+          }
+        },
+        "power_observations": {
+          "before": "battery",
+          "after": "battery"
+        },
+        "artifact": "comparisons/r3-f16-batched-rps1/raw.json"
+      }
+    ],
+    "runtime-lock.json": {
+      "schema_version": 1,
+      "runtime": {
+        "repository": "https://github.com/ggml-org/llama.cpp.git",
+        "version": "1.1.1",
+        "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "cmake_flags": [
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DCMAKE_OSX_ARCHITECTURES=arm64",
+          "-DBUILD_SHARED_LIBS=OFF",
+          "-DGGML_METAL=ON",
+          "-DGGML_METAL_EMBED_LIBRARY=ON",
+          "-DLLAMA_BUILD_TESTS=OFF",
+          "-DLLAMA_BUILD_EXAMPLES=OFF",
+          "-DLLAMA_BUILD_APP=OFF",
+          "-DLLAMA_BUILD_SERVER=ON",
+          "-DLLAMA_BUILD_UI=OFF",
+          "-DLLAMA_USE_PREBUILT_UI=OFF",
+          "-DLLAMA_OPENSSL=OFF"
+        ]
+      },
+      "model": {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+        "filename": "qwen2.5-1.5b-instruct-fp16.gguf",
+        "sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "bytes": 3560416288,
+        "quantization": "Q4_K_M",
+        "provenance": "Official Qwen F16 GGUF; Q4_K_M is derived locally from this exact file. Original safetensors conversion revision was not independently established."
+      },
+      "serving": {
+        "alias": "inference-model",
+        "context_per_slot": 2048,
+        "threads": 4,
+        "batch_size": 512,
+        "ubatch_size": 128
+      },
+      "profiles": [
+        {
+          "name": "f16-serial",
+          "slots": 1,
+          "quantization": "F16"
+        },
+        {
+          "name": "f16-batched",
+          "slots": 4,
+          "quantization": "F16"
+        },
+        {
+          "name": "q4-batched",
+          "slots": 4,
+          "quantization": "Q4_K_M"
+        }
+      ],
+      "budgets_s": {
+        "git": 180,
+        "configure": 120,
+        "build": 600,
+        "download": 1800,
+        "quantize": 300,
+        "startup": 120,
+        "request": 30,
+        "case": 120,
+        "verify": 600
+      }
+    },
+    "runtime-version.json": {
+      "argv": [
+        "<CACHE>/build/bin/llama-server",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "version: 1.1.1-dev (build 1, commit 1579b02)\nbuilt with AppleClang 21.0.0.21000334 for Darwin arm64\n"
+    },
+    "source-files.json": {
+      "scripts/local-offered-study.py": "d0ec3285acbfa4b40d4f27f3779f70d63a7ecce6f79ca26f664aedd7347c6f7b",
+      "scripts/local-study.py": "4e602cf09b78cfb7c3d24c1d52b1b6cb97460138c0cc6cceed4b81bd28647d8c",
+      "scripts/local-inference.py": "2fd2eaf244152751170af7d71ec611ad0b7bcfadf5612b2a0769289944fdfa13",
+      "configs/local-offered-study.json": "f7762714c1614effec23b6e4ac642a9b817b91a184216b486a38beae7e139fd8",
+      "configs/local-runtime-lock.json": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+      "src/inference_lab/offered_load.py": "3f03cac63f4f810aa03a0089b5c26c3ab4b06ad094d54bf71528a3257fdd14ef",
+      "configs/local-study.json": "879e91a8552874fc75f45b1481fd27574c0b7f056d4b88d32c4d644e5b52853d",
+      "src/inference_lab/benchmark.py": "621f8cd764e4473a0a958cb414fba237ce90992475697e4bd995c8e9cfc3b464",
+      "src/inference_lab/client.py": "3d66a2ea79d3e6572bd4fc24591317195f3f292d9b8754e13f3805a468288498",
+      "src/inference_lab/metrics.py": "5ed9c8a8c313f2714183de592de371e80859f3d2c4156f2655a85e4f58b0de98"
+    },
+    "study-config.json": {
+      "schema_version": 1,
+      "repetitions": 3,
+      "rate_rps": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "window_s": 8,
+      "max_inflight": 4,
+      "warmup_requests": 4,
+      "max_tokens": 64,
+      "seed": 42,
+      "budgets_s": {
+        "overall": 900,
+        "startup": 120,
+        "case": 50,
+        "request": 20
+      },
+      "identities": {
+        "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+        "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+        "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+        "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+        "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+        "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+        "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f"
+      },
+      "prompts": [
+        "Explain why the Moon has phases in three short sentences.",
+        "Describe how a queue helps an inference server handle requests.",
+        "Explain the difference between latency and throughput with an example.",
+        "Give three practical reasons to measure software performance repeatedly."
+      ]
+    },
+    "workload.jsonl": [
+      {
+        "prompt": "Explain why the Moon has phases in three short sentences."
+      },
+      {
+        "prompt": "Describe how a queue helps an inference server handle requests."
+      },
+      {
+        "prompt": "Explain the difference between latency and throughput with an example."
+      },
+      {
+        "prompt": "Give three practical reasons to measure software performance repeatedly."
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "repetitions": 3,
+  "rate_rps": [0.5, 1.0, 2.0],
+  "window_s": 8,
+  "max_inflight": 4,
+  "warmup_requests": 4,
+  "max_tokens": 64,
+  "seed": 42,
+  "budgets_s": {"overall": 900, "startup": 120, "case": 50, "request": 20},
+  "identities": {
+    "runtime_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "source_archive_sha256": "a15e6b9c11dee1126643d1434870089dc977a858de5ea2266f2fabf2367bbd44",
+    "lock_sha256": "9edc7c7b319f659ce5c77e7a9c8da0f71a416950f00121b65b001cb893982906",
+    "server_sha256": "9c092971162a5e467a001795395ecbc44e4c15f9add7d51769a704f6f9b47c40",
+    "quantizer_sha256": "25a97896bb5391b3a9e7893ba82fd72cc31dc0a37ee02d24b0dcbeacd3d0fe25",
+    "f16_sha256": "fc89e330deb3fd8fa560f1c0f35a1e2b8da96d59e13445559ed190307a6f5649",
+    "q4_sha256": "93bca95df5e97f277ffabf7a7dbd075c35aa5d7b8e4780dc7e13acc119ce144f"
+  },
+  "prompts": [
+    "Explain why the Moon has phases in three short sentences.",
+    "Describe how a queue helps an inference server handle requests.",
+    "Explain the difference between latency and throughput with an example.",
+    "Give three practical reasons to measure software performance repeatedly."
+  ]
+}

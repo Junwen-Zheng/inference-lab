@@ -16,7 +16,7 @@ QUALITY_CANDIDATE ?= results/quality-awq/quality.json
 QUALITY_REPORT_DIR ?= results/quality-comparison
 export PYTHONPATH := $(CURDIR)/src:$(PYTHONPATH)
 
-.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check offered-plan offered-load offered-smoke
+.PHONY: ci check test smoke mock benchmark sweep sweep-summary report gpu-plan k8s-render monitoring-render monitoring-check quality quality-report unit local-prepare local-verify local-k8s-plan local-k8s-verify local-study-plan local-study study-report study-slo study-check offered-plan offered-load offered-smoke local-offered-plan local-offered-study
 check:
 	$(PYTHON) -m compileall -q src tests scripts
 	$(PYTHON) -c "import inference_lab; print('Package import passed')"
@@ -27,6 +27,7 @@ test:
 
 ci:
 	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day25.command
 	bash -n verify-day21.command
 	bash -n verify-day20.command
 	bash -n verify-day19.command
@@ -78,6 +79,7 @@ quality-report:
 
 unit:
 	sh -n deploy/local-k8s/install-packages.sh
+	bash -n verify-day25.command
 	bash -n verify-day21.command
 	bash -n verify-day20.command
 	bash -n verify-day19.command
@@ -109,6 +111,7 @@ unit:
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_slo.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_study_check.py' -v
 	$(PYTHON) -m unittest discover -s tests -p 'test_offered_load.py' -v
+	$(PYTHON) -m unittest discover -s tests -p 'test_local_offered_study.py' -v
 
 local-prepare:
 	$(PYTHON) scripts/local-inference.py prepare
@@ -145,3 +148,9 @@ offered-load:
 
 offered-smoke:
 	$(PYTHON) scripts/offered-smoke.py
+
+local-offered-plan:
+	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) scripts/local-offered-study.py plan
+
+local-offered-study:
+	$(PYTHON) scripts/local-offered-study.py run

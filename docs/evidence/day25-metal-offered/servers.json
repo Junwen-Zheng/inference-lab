@@ -1,0 +1,2407 @@
+{
+  "files": {
+    "servers/r1-f16-batched/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t78%; discharging; 8:57 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r1-f16-batched/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t78%; discharging; 9:07 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r1-f16-batched/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r1-f16-batched/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58609",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "8192",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r1-f16-batched/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085467,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 3554465792,
+            "ftype": "F16"
+          }
+        }
+      ]
+    },
+    "servers/r1-f16-batched/runtime/observation.json": {
+      "total_slots": 4,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r1-f16-batched/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 4,
+      "model_alias": "inference-model",
+      "model_ftype": "F16",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_l3iUSdnK2Kh4vnI9QMflsqcauz9WXnoW__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r1-f16-batched/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 1,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 2,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 3,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r1-f16-serial/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t78%; discharging; 9:07 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r1-f16-serial/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t79%; discharging; 9:27 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r1-f16-serial/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r1-f16-serial/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58544",
+      "--parallel",
+      "1",
+      "--ctx-size",
+      "2048",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--no-cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r1-f16-serial/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085405,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 3554465792,
+            "ftype": "F16"
+          }
+        }
+      ]
+    },
+    "servers/r1-f16-serial/runtime/observation.json": {
+      "total_slots": 1,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r1-f16-serial/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 1,
+      "model_alias": "inference-model",
+      "model_ftype": "F16",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_HZQ4VuakpxSkLj2EYNSF9Af4JVpFL68r__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r1-f16-serial/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r1-q4-batched/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t77%; discharging; 8:47 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r1-q4-batched/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t78%; discharging; 8:57 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r1-q4-batched/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r1-q4-batched/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58659",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "8192",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r1-q4-batched/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085504,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 1111370240,
+            "ftype": "Q4_K - Medium"
+          }
+        }
+      ]
+    },
+    "servers/r1-q4-batched/runtime/observation.json": {
+      "total_slots": 4,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r1-q4-batched/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 4,
+      "model_alias": "inference-model",
+      "model_ftype": "Q4_K - Medium",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_sS4ZDvXR2LvkTqkbCosSNdEQUqUCxPtj__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r1-q4-batched/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 1,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 2,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 3,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r2-f16-batched/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t77%; discharging; 8:47 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r2-f16-batched/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t77%; discharging; 8:47 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r2-f16-batched/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r2-f16-batched/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58716",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "8192",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r2-f16-batched/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085535,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 3554465792,
+            "ftype": "F16"
+          }
+        }
+      ]
+    },
+    "servers/r2-f16-batched/runtime/observation.json": {
+      "total_slots": 4,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r2-f16-batched/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 4,
+      "model_alias": "inference-model",
+      "model_ftype": "F16",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_IP1Q2zjxACRTOVHmTDQt4rakM53LFPYS__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r2-f16-batched/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 1,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 2,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 3,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r2-f16-serial/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t76%; discharging; 8:17 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r2-f16-serial/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t76%; discharging; 8:27 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r2-f16-serial/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r2-f16-serial/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58830",
+      "--parallel",
+      "1",
+      "--ctx-size",
+      "2048",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--no-cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r2-f16-serial/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085603,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 3554465792,
+            "ftype": "F16"
+          }
+        }
+      ]
+    },
+    "servers/r2-f16-serial/runtime/observation.json": {
+      "total_slots": 1,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r2-f16-serial/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 1,
+      "model_alias": "inference-model",
+      "model_ftype": "F16",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_Z7LRzZQPPXUx0PSefxmB5NpaIygcf4dd__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r2-f16-serial/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r2-q4-batched/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t76%; discharging; 8:27 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r2-q4-batched/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t77%; discharging; 8:47 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r2-q4-batched/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r2-q4-batched/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58772",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "8192",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r2-q4-batched/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085572,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 1111370240,
+            "ftype": "Q4_K - Medium"
+          }
+        }
+      ]
+    },
+    "servers/r2-q4-batched/runtime/observation.json": {
+      "total_slots": 4,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r2-q4-batched/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 4,
+      "model_alias": "inference-model",
+      "model_ftype": "Q4_K - Medium",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_TuD1Txc6VYoHXJXIWi7yqx8Fs4RhQcWy__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r2-q4-batched/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 1,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 2,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 3,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r3-f16-batched/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t74%; discharging; 7:37 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r3-f16-batched/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t75%; discharging; 7:57 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r3-f16-batched/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r3-f16-batched/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58998",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "8192",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r3-f16-batched/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085758,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 3554465792,
+            "ftype": "F16"
+          }
+        }
+      ]
+    },
+    "servers/r3-f16-batched/runtime/observation.json": {
+      "total_slots": 4,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r3-f16-batched/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 4,
+      "model_alias": "inference-model",
+      "model_ftype": "F16",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_kjIb2RJnJtGOeov1mo6vi4ytOD4rFAVm__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r3-f16-batched/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 1,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 2,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 3,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r3-f16-serial/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t75%; discharging; 7:57 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r3-f16-serial/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t76%; discharging; 8:17 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r3-f16-serial/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r3-f16-serial/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58940",
+      "--parallel",
+      "1",
+      "--ctx-size",
+      "2048",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--no-cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r3-f16-serial/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085696,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 3554465792,
+            "ftype": "F16"
+          }
+        }
+      ]
+    },
+    "servers/r3-f16-serial/runtime/observation.json": {
+      "total_slots": 1,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r3-f16-serial/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 1,
+      "model_alias": "inference-model",
+      "model_ftype": "F16",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-fp16.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_yLcZBZH0IKkMz6f6qmjdbhrOYfAYRT8f__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r3-f16-serial/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ],
+    "servers/r3-q4-batched/host-after.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t76%; discharging; 8:17 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r3-q4-batched/host-before.json": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "macos": "27.0.1",
+      "python": "3.12.14",
+      "chip": "Apple M4",
+      "memory": "16 GB",
+      "processors": "proc 10:0:4:6",
+      "power": {
+        "argv": [
+          "pmset",
+          "-g",
+          "batt"
+        ],
+        "returncode": 0,
+        "stdout": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=redacted)\t76%; discharging; 8:17 remaining present: true\n",
+        "stderr": ""
+      },
+      "power_source": "battery"
+    },
+    "servers/r3-q4-batched/runtime/cleanup.json": {
+      "owned_server_stopped": true,
+      "returncode": 0
+    },
+    "servers/r3-q4-batched/runtime/command.json": [
+      "<CACHE>/build/bin/llama-server",
+      "--model",
+      "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "--alias",
+      "inference-model",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "58886",
+      "--parallel",
+      "4",
+      "--ctx-size",
+      "8192",
+      "--kv-unified-per-slot",
+      "2048",
+      "--threads",
+      "4",
+      "--threads-batch",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "128",
+      "--gpu-layers",
+      "all",
+      "--fit",
+      "off",
+      "--cont-batching",
+      "--cache-ram",
+      "0",
+      "--slots",
+      "--no-webui",
+      "--metrics",
+      "--log-verbosity",
+      "4",
+      "--seed",
+      "42",
+      "--no-context-shift"
+    ],
+    "servers/r3-q4-batched/runtime/models.json": {
+      "models": [
+        {
+          "name": "inference-model",
+          "model": "inference-model",
+          "modified_at": "",
+          "size": "",
+          "digest": "",
+          "type": "model",
+          "description": "",
+          "tags": [
+            ""
+          ],
+          "capabilities": [
+            "completion"
+          ],
+          "parameters": "",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "",
+            "families": [
+              ""
+            ],
+            "parameter_size": "",
+            "quantization_level": ""
+          }
+        }
+      ],
+      "object": "list",
+      "data": [
+        {
+          "id": "inference-model",
+          "aliases": [
+            "inference-model"
+          ],
+          "tags": [],
+          "object": "model",
+          "architecture": {
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "created": 1797085665,
+          "owned_by": "llamacpp",
+          "meta": {
+            "vocab_type": 2,
+            "n_vocab": 151936,
+            "n_ctx": 2048,
+            "n_ctx_train": 8192,
+            "n_embd": 1536,
+            "n_params": 1777088000,
+            "size": 1111370240,
+            "ftype": "Q4_K - Medium"
+          }
+        }
+      ]
+    },
+    "servers/r3-q4-batched/runtime/observation.json": {
+      "total_slots": 4,
+      "context_per_slot": 2048,
+      "offloaded_layers": 29,
+      "model_layers": 29,
+      "alias": "inference-model",
+      "accelerator": "Apple Metal"
+    },
+    "servers/r3-q4-batched/runtime/props.json": {
+      "default_generation_settings": {
+        "params": {
+          "seed": 42,
+          "temperature": 0.800000011920929,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 40,
+          "top_p": 0.949999988079071,
+          "min_p": 0.05000000074505806,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 64,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "max_tokens": -1,
+          "n_predict": -1,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "n_probs": 0,
+          "min_keep": 0,
+          "chat_format": "Content-only",
+          "reasoning_format": "none",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "dry",
+            "top_n_sigma",
+            "top_k",
+            "typ_p",
+            "top_p",
+            "min_p",
+            "xtc",
+            "temperature"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": false,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "n_ctx": 2048
+      },
+      "total_slots": 4,
+      "model_alias": "inference-model",
+      "model_ftype": "Q4_K - Medium",
+      "model_path": "<CACHE>/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "modalities": {
+        "vision": false,
+        "video": false,
+        "audio": false
+      },
+      "media_marker": "<__media_ZYVvl9SyZWAZwK8UXB2ZXw1gbx90gc6x__>",
+      "endpoint_slots": true,
+      "endpoint_props": false,
+      "endpoint_metrics": true,
+      "ui": false,
+      "ui_settings": {},
+      "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}",
+      "chat_template_caps": {
+        "supports_object_arguments": true,
+        "supports_parallel_tool_calls": true,
+        "supports_preserve_reasoning": false,
+        "supports_reasoning_effort": false,
+        "supports_string_content": true,
+        "supports_system_role": true,
+        "supports_tool_calls": true,
+        "supports_tools": true,
+        "supports_typed_content": false,
+        "reasoning_effort_levels": [],
+        "reasoning_effort_rejected": []
+      },
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|im_end|>",
+      "build_info": "b1-1579b02",
+      "is_sleeping": false,
+      "cors_proxy_enabled": false,
+      "ui_agent": false
+    },
+    "servers/r3-q4-batched/runtime/slots.json": [
+      {
+        "id": 0,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 1,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 2,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      },
+      {
+        "id": 3,
+        "n_ctx": 2048,
+        "speculative": false,
+        "is_processing": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "started_at": "2026-12-12T14:23:19.654822+00:00",
+  "evidence": {
+    "comparison_cases": 27,
+    "scheduled_arrivals": 252,
+    "warmups": 108,
+    "power_policy": "record_observations; AC recommended, battery allowed",
+    "power_sources_observed": [
+      "battery"
+    ],
+    "scope": "Native Apple Metal offered-load measurements; separate from the closed-loop study. No CUDA, AWQ or GPU Kubernetes claim."
+  },
+  "finished_at": "2026-12-12T14:29:53.427602+00:00"
+}

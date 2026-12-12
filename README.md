@@ -19,6 +19,10 @@ completed. F16 and Q4 each passed eight small answer checks. These are local,
 fixed-output measurements; the answer checks do not establish general quality
 parity. [Full results and raw evidence](docs/evidence/day20-metal-study/README.md).
 
+A separate [arrival-rate probe](docs/evidence/day25-metal-offered/README.md) completed
+27 cases: 209 successful responses, 43 client rejections and zero request failures.
+It ran on battery; short arrival windows do not establish sustained capacity.
+
 CPU model serving through a Kubernetes Service was also
 [verified locally](docs/evidence/day19-kubernetes-cpu/README.md). NVIDIA/vLLM,
 AWQ and GPU Kubernetes execution remain unverified.
@@ -39,10 +43,17 @@ Day 18 model cache. See [local setup](docs/day18-local.md) and
 ## Documentation
 
 - [Study report](docs/reports/metal-study/README.md) and [latency targets](docs/reports/metal-study/slo/README.md)
-- [Benchmark commands and metrics](docs/benchmarking.md) and [fixed-rate loads](docs/day24-offered-load.md)
+- [Benchmark commands and metrics](docs/benchmarking.md), [fixed-rate loads](docs/day24-offered-load.md) and [Metal arrival probe](docs/day25-metal-offered.md)
 - [Repeated sweeps and reports](docs/sweeps.md)
 - [Docker serving](docs/local-serving.md) and [Kubernetes profiles](docs/kubernetes.md)
 - [Prometheus monitoring](docs/monitoring.md)
 - [Experiment design](docs/experiment.md)
+
+## Development
+
+My estimate of overall project effort is 80% personal work and 20% AI assistance.
+This is a self-reported effort estimate, not a code-authorship measurement. I set
+the project direction, ran the local experiments and published the work; AI
+assisted with code generation, tests, troubleshooting and documentation.
 
 MIT licensed. Model weights and runtime components retain their own licences.
